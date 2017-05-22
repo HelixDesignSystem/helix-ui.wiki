@@ -24,7 +24,11 @@ HelixUI should be built in a way that any element provided can be use in any web
   * Grayscale defaults, overridable via Custom Properties
 * Avoid modifying state in the parent document.
 * **Element input**: properties and attributes
+  * Provides a "configuration" and interaction API of sorts for the element.
+  * Avoid using methods to modify element state. Use properties instead.
+    * e.g. `MyDatePicker.open = true;` vs. `MyDatePicker.open();`
 * **Element output**: DOM Events
+  * Provides "callback-like" logic to attach custom event listeners in consuming application source code.
 
 ## JavaScript Development
 * ES5 Compatibility
