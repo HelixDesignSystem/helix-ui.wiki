@@ -1,6 +1,12 @@
 # Web Components
 Below are research notes around the consumption of the Web Component technologies.
 
+## HTML Templates
+
+API    | Chrome | Opera | Safari | Firefox | Edge
+----- | -------- | ------ | ------ | ------- | -----
+HTML Templates | [26+](https://www.chromestatus.com/feature/5207287069147136) | [15+](https://www.chromestatus.com/feature/5207287069147136) | 7.1+ (Mavericks) | [22+](https://platform-status.mozilla.org/#html-templates) | [Build 10547+](https://developer.microsoft.com/en-us/microsoft-edge/platform/status/templateelement/)
+
 ## Custom Elements (v1)
 API | Chrome | Opera | Safari | Firefox | Edge
 ----- | ----- | ----- | ----- | ----- | -----
@@ -121,10 +127,10 @@ The `my-element.bar` tag will have red text, because CSS Variables only override
 * [ShadowDOM CSS Cheat Sheet](http://robdodson.me/shadow-dom-css-cheat-sheet/)
 
 
-## Custom Properties
+### Custom Properties
 API    | Chrome | Opera | Safari | Firefox | Edge
 ----- | -------- | ------ | ------ | ------- | -----
-CSS3 Variables | 49+ | 36+ | 9.1+ | 31+ | In Development
+CSS3 Variables | 49+ | 36+ | 9.1+ | 31+ | 15+
 
 Custom properties (a.k.a. *"CSS Variables"*) are your interfaces to theming the ShadowDOM.
 
@@ -147,8 +153,25 @@ Custom properties (a.k.a. *"CSS Variables"*) are your interfaces to theming the 
 ```
 
 
-## CSS Development
+## HTML Imports
 
+API    | Chrome | Opera | Safari | Firefox | Edge
+----- | -------- | ------ | ------ | ------- | -----
+HTML Imports | [36+](https://www.chromestatus.com/feature/5144752345317376) | [23+](https://www.chromestatus.com/feature/5144752345317376) | N/A\* | N/A\* | N/A\*
+
+<small>\* See ["Polyfills"](#polyfills)</small>
+
+* Import an HTML document similar to how other programming languages do.
+
+```html
+<head>
+    <link rel="import" href="path/to/some/file.html" />
+</head>
+```
+
+
+
+## CSS Development
 * CSS Flexbox Grid (https://github.com/rackerlabs/encore-ui/blob/master/src/elements/FlexboxGrid/styles/grid.less)
   * IE11 and evergreen browser compatible
   * Flexbox-based
