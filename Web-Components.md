@@ -73,6 +73,8 @@ ShadowDOM | [53+](https://www.chromestatus.com/feature/4667415417847808) | [40+]
 <small>\* See ["Polyfills"](#polyfills)</small>
 
 * Isolates custom element markup and styles.
+* Provides template insertion points via the `<slot>` element.
+* https://hayato.io/2016/shadowdomv1/
 
 ### Styling
 * External CSS Stylesheets can be used.
