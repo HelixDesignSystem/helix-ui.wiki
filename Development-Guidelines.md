@@ -47,4 +47,4 @@ this.shadowRoot.innerHTML = '<b>Hi!</b>';
   * Flexbox-based
 * [Mobile First Media Queries](https://css-tricks.com/logic-in-media-queries/#article-header-id-6)
 * The `<slot>` element cannot be styled.
-  * Given that it is a placeholder for content, it has no DOM presence to style.
+  * Given that it is a placeholder to redistribute nodes from the LightDOM, it has no DOM presence to style.
