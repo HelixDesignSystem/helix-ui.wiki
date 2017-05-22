@@ -22,6 +22,9 @@ HelixUI should be built in a way that any element provided can be use in any web
   * Behavior and element layout must remain consistent.
 * Theming to be handled in separate stylesheet via Custom Properties (a.k.a. CSS Variables)
   * Grayscale defaults, overridable via Custom Properties
+* Avoid modifying state in the parent document.
+* **Element input**: properties and attributes
+* **Element output**: DOM Events
 
 ## JavaScript Development
 * ES5 Compatibility
