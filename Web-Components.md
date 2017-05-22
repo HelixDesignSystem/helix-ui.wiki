@@ -192,7 +192,8 @@ HTML Imports | [36+](https://www.chromestatus.com/feature/5144752345317376) | [2
 * [ShadowDOM CSS Cheat Sheet](http://robdodson.me/shadow-dom-css-cheat-sheet/)
 * [Some stuff that doesn't work between the DOM and Shadow DOM](https://www.paciellogroup.com/blog/2014/03/stuff-doesnt-work-dom-shadow-dom/)
   * Need to verify if points are still valid (written in 2014).
-
+* Prototypes
+  * [Theming](http://output.jsbin.com/hihemo)
 
 
 ### Libraries
