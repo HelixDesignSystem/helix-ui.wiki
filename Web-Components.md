@@ -184,8 +184,6 @@ HTML Imports | [36+](https://www.chromestatus.com/feature/5144752345317376) | [2
   * included in `webcomponents/webcomponentsjs`
 
 ## Resources
-
-## Resources
 * [webcomponents.org](https://www.webcomponents.org/)
 * [Custom Elements v1: Reusable Web Components](https://developers.google.com/web/fundamentals/getting-started/primers/customelements)
 * [SkateJS](https://skatejs.gitbooks.io/skatejs/content/): Library to help with defining custom elements.
