@@ -39,3 +39,12 @@
 this.attachShadow({ mode: 'open' });
 this.shadowRoot.innerHTML = '<b>Hi!</b>';
 ```
+
+
+## CSS Development
+* CSS Flexbox Grid (https://github.com/rackerlabs/encore-ui/blob/master/src/elements/FlexboxGrid/styles/grid.less)
+  * IE11 and evergreen browser compatible
+  * Flexbox-based
+* [Mobile First Media Queries](https://css-tricks.com/logic-in-media-queries/#article-header-id-6)
+* The `<slot>` element cannot be styled.
+  * Given that it is a placeholder for content, it has no DOM presence to style.
