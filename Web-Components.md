@@ -171,12 +171,17 @@ HTML Imports | [36+](https://www.chromestatus.com/feature/5144752345317376) | [2
 </head>
 ```
 
-
-
-## CSS Development
-* CSS Flexbox Grid (https://github.com/rackerlabs/encore-ui/blob/master/src/elements/FlexboxGrid/styles/grid.less)
-  * IE11 and evergreen browser compatible
-  * Flexbox-based
-* [Mobile First Media Queries](https://css-tricks.com/logic-in-media-queries/#article-header-id-6)
-* The `<slot>` element cannot be styled.
-  * Given that it is a placeholder for content, it has no DOM presence to style.
+## Polyfills
+* [webcomponents/webcomponentsjs](https://github.com/webcomponents/webcomponentsjs): v1 APIs
+  * ShadowDOM
+  * HTML Import
+  * HTML Templates
+  * Custom Elements
+    * [Simple Element Test](https://github.com/webcomponents/webcomponentsjs/blob/master/tests/imports/simple-element.html)
+* [ShadyCSS](https://github.com/webcomponents/shadycss)
+  * No IE support: https://github.com/webcomponents/shadycss/issues/29
+  * Provides:
+    * CSS Custom Properties
+    * CSS Mixins with `@apply` support (https://blog.hospodarets.com/css_apply_rule)
+    * ShadowDOM V1 style encapsulation
+  * included in `webcomponents/webcomponentsjs`
