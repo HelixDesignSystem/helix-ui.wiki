@@ -125,10 +125,6 @@ This is one of those behaviors that make sense once you see it, but might trip u
 The `my-element.bar` tag will have red text, because CSS Variables only override _values_ while the `color` property overwrites the _entire property_ definition.
 
 
-### Resources
-* [ShadowDOM CSS Cheat Sheet](http://robdodson.me/shadow-dom-css-cheat-sheet/)
-* [Some stuff that doesn't work between the DOM and Shadow DOM](https://www.paciellogroup.com/blog/2014/03/stuff-doesnt-work-dom-shadow-dom/)
-  * Need to verify if points are still valid (written in 2014).
 
 ### Custom Properties
 API    | Chrome | Opera | Safari | Firefox | Edge
@@ -186,3 +182,20 @@ HTML Imports | [36+](https://www.chromestatus.com/feature/5144752345317376) | [2
     * CSS Mixins with `@apply` support (https://blog.hospodarets.com/css_apply_rule)
     * ShadowDOM V1 style encapsulation
   * included in `webcomponents/webcomponentsjs`
+
+## Resources
+
+## Resources
+* [webcomponents.org](https://www.webcomponents.org/)
+* [Custom Elements v1: Reusable Web Components](https://developers.google.com/web/fundamentals/getting-started/primers/customelements)
+* [SkateJS](https://skatejs.gitbooks.io/skatejs/content/): Library to help with defining custom elements.
+* [ShadowDOM CSS Cheat Sheet](http://robdodson.me/shadow-dom-css-cheat-sheet/)
+* [Some stuff that doesn't work between the DOM and Shadow DOM](https://www.paciellogroup.com/blog/2014/03/stuff-doesnt-work-dom-shadow-dom/)
+  * Need to verify if points are still valid (written in 2014).
+
+
+
+### Libraries
+* [Polymer](https://www.polymer-project.org/)
+  * [Polymer: Browser Compatibility](https://www.polymer-project.org/1.0/docs/browsers)
+* [Skate.js](https://skatejs.gitbooks.io/skatejs/content/)
