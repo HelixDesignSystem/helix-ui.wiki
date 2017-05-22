@@ -29,3 +29,13 @@ To use these custom elements, we take advantage of the modularity of HTML Import
 ```
 
 Once this loads, you may use any custom element distributed in this library.
+
+## Targeted Browsers
+We target the following browsers for functionality of the HelixUI Elements.
+
+* Internet Explorer 11
+* Microsoft Edge 12+
+* Google Chrome (Latest)
+* Mozilla FireFox (Latest)
+* Apple Safari (Latest)
+
