@@ -1,3 +1,28 @@
+## Follow Semantic Versioning
+`<Major>.<Minor>.<Patch>`
+* **Major**: Breaking Change
+  * A developer **_will need to modify_** their application code to consume new APIs.
+* **Minor**: New Feature
+  * Library assets should be backward-compatible with existing application code.
+  * A developer _may need to modify_ their application code to address bug fixes shipped alongside new features.
+* **Patch**: Bug Fixes
+  * A developer _may need to modify_ their application code to address a correction in the library APIs.
+
+## Keep it Generic
+HelixUI should be built in a way that any element provided can be use in any web application.
+
+* Avoid implementing Rackspace-specific business logic
+  * No API calls
+  * No Permission/Authorization logic
+  * No URLs
+  * etc.
+
+## Element Design / Behavior
+* Focus on layout and behavior
+  * Behavior and element layout must remain consistent.
+* Theming to be handled in separate stylesheet via Custom Properties (a.k.a. CSS Variables)
+  * Grayscale defaults, overridable via Custom Properties
+
 ## JavaScript Development
 * ES5 Compatibility
   * Because IE
