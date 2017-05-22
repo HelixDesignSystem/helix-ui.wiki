@@ -1,0 +1,157 @@
+# Web Components
+Below are research notes around the consumption of the Web Component technologies.
+
+## Custom Elements (v1)
+API | Chrome | Opera | Safari | Firefox | Edge
+----- | ----- | ----- | ----- | ----- | -----
+Custom Elements | [54+](https://www.chromestatus.com/feature/4696261944934400) | [41+](https://www.chromestatus.com/feature/4696261944934400) | [10.1+](https://developer.apple.com/library/content/releasenotes/General/WhatsNewInSafari/Articles/Safari_10_1.html) | Polyfill | Polyfill
+
+APIs Handle:
+* Registration
+* Element Lifecycle Methods
+
+### Autonomous Custom Element
+This is what people are talking about most of the time when they refer to a "Custom Element". It is a completely new element that does not extend any existing behavior in the browser.
+
+```javascript
+class FancyTabs extends HTMLElement { 
+  /* ... */
+}
+class FancyTab extends HTMLElement {
+  /* ... */
+}
+```
+
+```html
+<fancy-tabs>
+  <fancy-tab><!-- ... --></fancy-tab>
+  <!-- ... -->
+</fancy-tabs>
+```
+
+### Custom Built-In Element
+A custom built-in element is one that extends the native functionality of existing browser functionality. It allows the developer to apply additional functionality to existing elements.
+
+```javascript
+class FancyButton extends HTMLButton {
+  /* ... */
+}
+```
+
+```html
+<button is="fancy-button">Fancy!</button>
+```
+
+* (2017-04-03) Currently not supported by any browser.
+  * See [the W3C discussion](https://github.com/w3c/webcomponents/issues/509)
+  * See [chromestatus.com](https://www.chromestatus.com/feature/4670146924773376)
+* Extend native elements using the `is` property.
+  * Does not extend `HTMLElement`, but one of its children (e.g. `HTMLButtonElement`, `HTMLInputElement`, etc.)
+* Possible Solution
+  * Wrapping native elements
+    * See [Writing a web component that wraps a standard HTML element might alleviate the need for is="" syntax](https://component.kitchen/blog/posts/writing-a-web-component-that-wraps-a-standard-html-element-might-alleviate-the-need-for-is-syntax)
+  * [basic-web-components](https://github.com/basic-web-components/basic-web-components)
+    * Uses a workaround to extend native elements.
+    * Essentially a proxy to native element classes.
+  * For form controls, injecting a hidden input into LightDOM to keep in sync with custom control state.
+
+
+
+
+## Shadow DOM
+
+API    | Chrome | Opera | Safari | Firefox | Edge
+----- | -------- | ------ | ------ | ------- | -----
+ShadowDOM | [53+](https://www.chromestatus.com/feature/4667415417847808) | [40+](https://dev.opera.com/blog/opera-40/) | [10+](https://developer.apple.com/library/content/releasenotes/General/WhatsNewInSafari/Articles/Safari_10_0.html) (El Capitan) | In Development\* | N/A\*
+
+<small>\* See ["Polyfills"](#polyfills)</small>
+
+* Isolates custom element markup and styles.
+
+### Styling
+* External CSS Stylesheets can be used.
+  * However, does not work with supplemental CSS files (i.e. Font Awesome won't load its web fonts)
+* Web component styles should be encapsulated, so that it does not depend on any external resources to function
+* outside-in (LightDOM to ShadowDOM)
+  * Use documented CSS Variables to apply customization.
+* inside-out (ShadowDOM to LightDOM)
+  * Only use `:host` selectors.
+
+#### AVOID
+Avoid using the following:
+
+* `::shadow` and `/deep/` - these selectors are deprecated. 
+  * Use CSS Variables for styling custom elements.
+* `::slotted` - this selector produces side-effects in the consuming document.
+  * Helix elements should remain inert with respect to styling LightDOM elements.
+* `@apply` - besides Chrome, browser support for `@apply` rules is basically non-existent.
+* `@import` - doesn't allow for us to implement self-contained styles within elements
+* `<link rel="stylesheet”>` - some browsers ignore the use of `<link rel="stylesheet">` tags in the shadow DOM 
+
+#### CSS Properties Override CSS Variables
+This is one of those behaviors that make sense once you see it, but might trip up new devs.
+
+```css
+/* (template for <my-element>) */
+:host {
+  color: var(--my-element-color, black);
+}
+```
+
+```html
+<!-- Using and styling <my-element> in a document. -->
+<style>
+  my-element.foo {
+    --my-element-color: blue;
+  }
+  my-element.bar {
+    color: red;
+    --my-element-color: purple;
+  }
+</style>
+<my-element>I am black!</my-element>
+<my-element class="foo">I am blue!</my-element>
+<my-element class="bar">I am red!</my-element>
+```
+
+The `my-element.bar` tag will have red text, because CSS Variables only override _values_ while the `color` property overwrites the _entire property_ definition.
+
+
+### Resources
+* [ShadowDOM CSS Cheat Sheet](http://robdodson.me/shadow-dom-css-cheat-sheet/)
+
+
+## Custom Properties
+API    | Chrome | Opera | Safari | Firefox | Edge
+----- | -------- | ------ | ------ | ------- | -----
+CSS3 Variables | 49+ | 36+ | 9.1+ | 31+ | In Development
+
+Custom properties (a.k.a. *"CSS Variables"*) are your interfaces to theming the ShadowDOM.
+
+```html
+<template id="my-element.html">
+    <style>
+        /* Refers to the literal <my-element> tag. */
+        :host { 
+            display: block; 
+        }
+        #wrapper {
+            /* if --my-text-color isn't defined, default to #333 */
+            color: var(--my-text-color, #333);
+        }
+    </style>
+    <div id="wrapper">
+        <slot></slot>
+    </div>
+</template>
+```
+
+
+## CSS Development
+
+* CSS Flexbox Grid (https://github.com/rackerlabs/encore-ui/blob/master/src/elements/FlexboxGrid/styles/grid.less)
+  * IE11 and evergreen browser compatible
+  * Flexbox-based
+* [Mobile First Media Queries](https://css-tricks.com/logic-in-media-queries/#article-header-id-6)
+* The `<slot>` element cannot be styled.
+  * Given that it is a placeholder for content, it has no DOM presence to style.
