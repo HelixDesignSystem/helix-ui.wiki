@@ -84,6 +84,8 @@ ShadowDOM | [53+](https://www.chromestatus.com/feature/4667415417847808) | [40+]
   * Use documented CSS Variables to apply customization.
 * inside-out (ShadowDOM to LightDOM)
   * Only use `:host` selectors.
+* Does not provide new breakpoint context. 
+  * `@media` query breakpoints still constrained to document width.
 
 #### AVOID
 Avoid using the following:
