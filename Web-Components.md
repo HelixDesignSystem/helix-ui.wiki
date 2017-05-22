@@ -127,7 +127,8 @@ The `my-element.bar` tag will have red text, because CSS Variables only override
 
 ### Resources
 * [ShadowDOM CSS Cheat Sheet](http://robdodson.me/shadow-dom-css-cheat-sheet/)
-
+* [Some stuff that doesn't work between the DOM and Shadow DOM](https://www.paciellogroup.com/blog/2014/03/stuff-doesnt-work-dom-shadow-dom/)
+  * Need to verify if points are still valid (written in 2014).
 
 ### Custom Properties
 API    | Chrome | Opera | Safari | Firefox | Edge
