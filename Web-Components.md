@@ -170,6 +170,21 @@ HTML Imports | [36+](https://www.chromestatus.com/feature/5144752345317376) | [2
 </head>
 ```
 
+## Data Binding
+Two things required to accomplish this task:
+
+### 1. Variable/State Observation
+ES6 has a Proxy object that would allow us to wire up an observable-like scope context. However, Proxy cannot be polyfilled for older browsers (namely IE), because its functionality has to be built into the javascript engine. Unfortunately, there's no standalone library to consume within a library we write from scratch. Polymer and Skate.js both implement a props or properties interface to do something similar. However, it is not worth the time to reverse engineer.
+
+### 2. Template Rendering
+Polymer and Skate.js implement a render() (or similar) function to update the view based on changes of an element's state. As I continue prototyping, I'm finding it more and more difficult to implement complicated views without some sort of templating library. Without even looking at internal functionality of those libraries, I discovered that I was reimplementing functionality that already exists in 3rd party libraries.
+
+## Polymer vs Skate.js
+Polymer and Skate are like Angular and React. The way you define elements in each is very similar to the library it was originally developed to work with. Polymer was designed to be used with Angular 2, while Skate.js was originally developed to be used with React. Skate.js uses JSX to render its views (same as React), while Polymer has an angular-like syntax for data binding in its views.
+
+While both libraries result in native web components, it's more challenging to adapt Skate.js for use with anything other than React/hyperscript. Additionally, several web components in the wild already make use of Polymer, so HelixUI elements would be more likely to integrate with 3rd party web components if took advantage of Polymer.
+
+
 ## Polyfills
 * [webcomponents/webcomponentsjs](https://github.com/webcomponents/webcomponentsjs): v1 APIs
   * ShadowDOM
@@ -197,6 +212,8 @@ HTML Imports | [36+](https://www.chromestatus.com/feature/5144752345317376) | [2
 
 
 ### Libraries
-* [Polymer](https://www.polymer-project.org/)
+* [Polymer 1.0](https://www.polymer-project.org/)
   * [Polymer: Browser Compatibility](https://www.polymer-project.org/1.0/docs/browsers)
+* [Polymer 2.0](https://www.polymer-project.org/2.0/docs/devguide/feature-overview)
+  * Greatly simplified their API to be more native.
 * [Skate.js](https://skatejs.gitbooks.io/skatejs/content/)
