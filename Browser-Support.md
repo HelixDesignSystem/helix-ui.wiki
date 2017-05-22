@@ -2,10 +2,13 @@
 We target the following browsers for functionality of the HelixUI Elements.
 
 * Internet Explorer 11
-* Microsoft Edge 12+
-* Google Chrome (Latest)
-* Mozilla FireFox (Latest)
-* Apple Safari (Latest)
+* [Microsoft Edge (Latest)](https://developer.microsoft.com/en-us/microsoft-edge/platform/status/)
+* [Google Chrome (Latest)](https://www.chromestatus.com/features)
+* [Mozilla FireFox (Latest)](https://platform-status.mozilla.org/)
+* [Apple Safari (Latest)](https://developer.apple.com/library/content/releasenotes/General/WhatsNewInSafari/Introduction/Introduction.html)
+
+## Resources
+* [WebKit status](https://webkit.org/status/)
 
 ## Updates
 * 2017-03-24: [Edge 15 adds CSS Custom Property support](https://blogs.windows.com/msedgedev/2017/03/24/css-custom-properties/#PXdSEbc4ytWlW3Gs.97)
