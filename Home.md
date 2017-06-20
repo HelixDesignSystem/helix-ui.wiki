@@ -1,8 +1,12 @@
 # Welcome to the helix-ui wiki!
 
+**WORK IN PROGRESS (MAY NOT BE CORRECT)**
+
 ## Installation
 To begin using the custom elements, you must first ensure that the browser can load them (i.e. you have to load the polyfills). To do so, copy and paste the following to your `<head>`.
 
+
+_For HTML Web Components to function:_
 ```html
 <!-- ES5 Adapter -->
 <script src="https://b5dc4e33c725947e6dec-30cf78e7985757466f892e6ab6b08f81.ssl.cf1.rackcdn.com/custom-elements-es5-adapter.js"></script>
@@ -20,12 +24,4 @@ The adapter provides Custom Element v1 API compatibility for legacy browsers tha
 Using feature detection, the loader will automatically determine the minimum polyfills needed for the user's browser. The loader will add the polyfills via an additional `<script>` to the `<head>`. If the browser doesn't need any polyfills, this additional `<script>` will not be added.
 
 ## Usage
-To use these custom elements, we take advantage of the modularity of HTML Imports.
-
-```html
-<head>
-  <link rel="import" href="path/to/ui-elements.html" />
-</head>
-```
-
-Once this loads, you may use any custom element distributed in this library.
+TBD
