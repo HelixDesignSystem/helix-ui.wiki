@@ -1,5 +1,5 @@
 ## Follow Semantic Versioning
-`<Major>.<Minor>.<Patch>`
+`<Major>.<Minor>.<Patch>` (as `<YYYY>.<MM>.<DD>`)
 * **Major**: Breaking Change
   * A developer **_will need to modify_** their application code to consume new APIs.
 * **Minor**: New Feature
