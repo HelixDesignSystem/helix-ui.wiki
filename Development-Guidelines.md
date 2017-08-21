@@ -7,7 +7,7 @@
   * A developer _may need to modify_ their application code to address bug fixes shipped alongside new features.
 * **Patch**: Bug Fixes
   * A developer _may need to modify_ their application code to address a correction in the library APIs.
-* **Revision**: same-day bug fix
+* **Revision**: same-day bug fix _(optional)_
   * A developer _may need to modify_ their application code to address a correction in the library APIs.
 
 ## Keep it Generic
