@@ -78,5 +78,10 @@ this.shadowRoot.innerHTML = '<b>Hi!</b>';
 * The `<slot>` element cannot be styled.
   * Given that it is a placeholder to redistribute nodes from the LightDOM, it has no DOM presence to style.
 
+### Spacing
+* Use `margin` for space **between** elements.
+* Use `padding` for space **within** elements.
+* Use `rem` as the unit. This will ensure that spacing remains equivalent if the base font size changes (change in zoom level).
+
 ### Use default browser `:focus` styles
 As the number of potential focusable elements increases, this becomes more and more difficult to maintain.
