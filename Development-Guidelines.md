@@ -77,8 +77,9 @@ this.shadowRoot.innerHTML = '<b>Hi!</b>';
 
 ## CSS Development
 * [Mobile First Media Queries](https://css-tricks.com/logic-in-media-queries/#article-header-id-6)
-* The `<slot>` element cannot be styled.
-  * Given that it is a placeholder to redistribute nodes from the LightDOM, it has no DOM presence to style.
+
+### Targeting Distributed Elements
+The `<slot>` element itself cannot be styled. It is a placeholder to redistribute nodes from the LightDOM and has no DOM presence to style. However, if you give a `<slot>` an ID (`<slot id="stuff">`), you can target redistributed elements via the `::slotted()` pseudo-element in the ShadowDOM CSS.
 
 ### Spacing
 * Use `margin` for space **between** elements.
