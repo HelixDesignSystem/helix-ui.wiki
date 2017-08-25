@@ -5,11 +5,11 @@ To ensure that SVGs exported from Sketch are at the smallest possible file size,
 
 1. **Download and install the [SVGO Compressor](https://github.com/BohemianCoding/svgo-compressor) plugin**
 2. With Sketch open, go to **Plugins > SVGO Compressor > About SVGO Compressor**
-3. In the modal that appears, click **Edit SVGO Settings...**
-  * This should open the configuration file in a text editor.
+3. In the modal that appears, click **Edit SVGO Settings...**.
+    * This should open the configuration file in a text editor.
 4. **Add the following plugins to the configuration** (if necessary):
-  * `convertShapeToPath`
-  * `convertPathData`
+    * `convertShapeToPath`
+    * `convertPathData`
 5. **Save and close** the configuration.
 
 
@@ -23,11 +23,12 @@ To ensure that the Sketch file remains as tidy as possible, please follow instru
 ## 2. Creating the Symbol
 For each new icon you wish to add:
 
-1. Open Finder to the location of the icon you wish to add.
-2. Click and drag the icon from the Finder window into Page 1 of the sketch document.
+1. **Open Finder to the location of the icon**
+2. **Click and drag the icon from the Finder window into Page 1 of the sketch document**
 3. **Ungroup the imported shape** (⌘⇧G) to reveal the shape within.
+    * Groups sometimes confuse the SVG export algorithm.
 4. **Verify and correct boolean path operations** (union, subtract, etc.)
-    * Sometimes the import doesn't go as smoothly as expected and layers may get rearranged.
+    * Layers may get rearranged in the import.
 5. **Scale** (⌘K) the shape to satisfy the following:
     * Max Height: 32px
     * Max Width: 32px
@@ -35,9 +36,9 @@ For each new icon you wish to add:
 6. With the shape still selected, click **Create Symbol**
 7. **Name the symbol appropriately, beginning with `icon/`**
     * _this will automatically sort the exported SVG into an "icon" directory_
-    * If possible, try to follow the same naming used in [FontAwesome](http://fontawesome.io/cheatsheet/).
-        * This will ease the transition of existing applications, because developers 
-          are already familiar with these icon names.
+      * If possible, try to follow the same naming used in [FontAwesome](http://fontawesome.io/cheatsheet/).
+          * This will ease the transition of existing applications, because developers 
+            are already familiar with these icon names.
 8. **Remove the instance of the symbol from Page 1.**
 
 
