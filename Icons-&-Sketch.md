@@ -18,7 +18,7 @@ To ensure that the Sketch file remains as tidy as possible, please follow instru
 
 
 ## 1. Setup
-1. Open [HelixUI-Icons](https://github.com/rackerlabs/helix-ui/blob/design/src/sketch/HelixUI-Icons.sketch?raw=true) in Sketch
+1. Open [HelixUI-Icons](https://github.com/rackerlabs/helix-ui/raw/design/src/sketch/HelixUI-Icons.sketch) in Sketch
 
 ## 2. Creating the Symbol
 For each new icon you wish to add:
