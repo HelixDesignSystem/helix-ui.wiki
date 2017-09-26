@@ -1,4 +1,11 @@
-# Nunjucks Stuff
+# Authoring Documentation
+Documentation is built using a home-grown process that makes use of Nunjucks, templates, and some variables.
+
+```jinja
+{{variableName}}
+{% nunjuck-tag %}
+{# nunjuck comment #}
+```
 
 ## Variables
 Variable | Description | Type
