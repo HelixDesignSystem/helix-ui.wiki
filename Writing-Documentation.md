@@ -1,4 +1,5 @@
 Documentation is built using a home-grown process that makes use of Nunjucks, templates, and some variables.
+You can read more about Nunjucks functionality in their [documentation](http://mozilla.github.io/nunjucks/templating.html).
 
 ```jinja
 {{variableName}}
@@ -34,3 +35,31 @@ Variable | Description | Type
 **raw** | Raw content of the page markup (including frontmatter) | string
 **path** | URL Path to the current page | string
 **updated** | `mtime` of page | Moment
+
+## Custom Tags
+### code Tag
+The code tag can be used to insert syntax-highlighted code for purposes of displaying snippets.
+
+* Start with `{% code %}` and an optional language type after the tag is closed (e.g. `{% code %}html` or `{% code %}`).
+* End with `{% endcode %}`.
+
+```jinja
+{% code %}html
+<p>This is some html.</p>
+{% endcode %}
+
+{% code %}css
+#idSelector {
+  /* This is some CSS */
+  font-weight: 700;
+}
+{% endcode %}
+```
+
+## Custom Filters
+### toc Filter
+The toc filter generates a list of internal anchor links to deep link to sections of the documentation.
+
+This filter will only create links for headings (h1-h6) that have the `id` attribute (if you want to link directly to the heading) or `data-id` (if you want to link to a different element).
+
+You should limit use of this filter to templates (`source/_templates`).
