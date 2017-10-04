@@ -40,16 +40,16 @@ Variable | Description | Type
 ### code Tag
 The code tag can be used to insert syntax-highlighted code for purposes of displaying snippets.
 
-* Start with `{% code %}` and an optional language type after the tag is closed 
-  * (e.g. `{% code %}html` or `{% code %}`).
+* Start with `{% code %}` with a language argument
+  * e.g. `{% code 'html' %}`, `{% code 'javascript' %}`, etc.
 * End with `{% endcode %}`.
 
 ```jinja
-{% code %}html
+{% code 'html' %}
 <p>This is some html.</p>
 {% endcode %}
 
-{% code %}css
+{% code 'css' %}
 #idSelector {
   /* This is some CSS */
   font-weight: 700;
