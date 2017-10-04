@@ -46,14 +46,14 @@ The code tag can be used to insert syntax-highlighted code for purposes of displ
 
 ```jinja
 {% code 'html' %}
-<p>This is some html.</p>
+  <p>This is some html.</p>
 {% endcode %}
 
 {% code 'css' %}
-#idSelector {
-  /* This is some CSS */
-  font-weight: 700;
-}
+  #idSelector {
+    /* This is some CSS */
+    font-weight: 700;
+  }
 {% endcode %}
 ```
 
