@@ -100,3 +100,16 @@ There will be times where we'll need to use `!important` (though it should be
 extremely limited). This layer is where you'd add such styling.
 
 * This is the **ONLY** level where `!important` should be seen.
+
+
+## Theming API
+(in progress)
+
+* Use BEM for custom property names.
+* Use lowerCamelCase of CSS property name as block name
+  * `
+```less
+:root {
+  --backgroundCOlor
+}
+```
