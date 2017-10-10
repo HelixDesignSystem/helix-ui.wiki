@@ -121,7 +121,9 @@ extremely limited). This layer is where you'd add such styling.
 
 ```less
 :root {
-  --backgroundColor: blue;
-  --backgroundColor--hover: 
+  --backgroundColor: black;
+  --backgroundColor--hover: blue;
+  --backgroundColor--active: navy;
+  --backgroundColor--active-focus: cyan;
 }
 ```
