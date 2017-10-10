@@ -114,10 +114,10 @@ extremely limited). This layer is where you'd add such styling.
 ### Guidelines
 * Use lowerCamelCase of CSS property name
   * `backgroundColor` not `background-color`
-* Use Attribute if 
 * Use Modifier for different states
   * Omit for default state
   * `--backgroundColor--hover`, `--backgroundColor--focus`, `--backgroundColor--active`
+
 
 ```less
 :root {
