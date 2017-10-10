@@ -105,11 +105,23 @@ extremely limited). This layer is where you'd add such styling.
 ## Theming API
 (in progress)
 
-* Use BEM for custom property names.
-* Use lowerCamelCase of CSS property name as block name
-  * `
+### ProMo
+* **Pro**perty
+  * `--borderColor`
+* **Mo**difier
+  * `--borderColor--hover`
+
+### Guidelines
+* Use lowerCamelCase of CSS property name
+  * `backgroundColor` not `background-color`
+* Use Attribute if 
+* Use Modifier for different states
+  * Omit for default state
+  * `--backgroundColor--hover`, `--backgroundColor--focus`, `--backgroundColor--active`
+
 ```less
 :root {
-  --backgroundCOlor
+  --backgroundColor: blue;
+  --backgroundColor--hover: 
 }
 ```
