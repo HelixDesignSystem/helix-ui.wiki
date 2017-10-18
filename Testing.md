@@ -54,7 +54,7 @@ git checkout -b changing-less-files
 git commit -am "Changed styles"
 cd test/
 yarn run visreg
-> ? *branch* (master)
+> ? branch (master)
 > ? github PAT:  ****************************************
 ```
 
