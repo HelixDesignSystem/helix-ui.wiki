@@ -55,9 +55,11 @@ git commit -am "Changed styles"
 cd test/
 yarn run visreg
 > ? branch (master)
-> ? github PAT:  ****************************************
+> ? github PAT ****************************************
 ```
 
 A github "Personal Access Token" is required to use this (it creates a *public repository by default* and pushes up your screenshots, as you, up to github).
 
 [More on github personal access tokens here](https://help.github.com/articles/creating-a-personal-access-token-for-the-command-line/).
+
+When using this tool, your `github PAT` is saved to an ignored file, `.github-token`. It should be deleted (or updated) to prompt for another personal access token to use and save.
