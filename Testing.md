@@ -14,3 +14,50 @@ Things I didn't try, but would like to if we have more time:
 3. Testing using scripts that aren't HTML scripts
 
 Overall, I think this could be a viable replacement for Protractor in the Web Components project.
+
+## Visual Regression Testing
+
+#### Introduction
+
+The best introduction to understanding visual regression testing in helix-ui is to study the [previous art](https://github.com/rackerlabs/snappit-mocha-protractor/wiki) used in encore-ui, another component-based UI toolkit.
+
+[This project's visual regression system](https://github.com/rackerlabs/snappit-visual-regression) derived from an off-shoot of the previous visual regression, with a focus on making it easier to use in projects that didn't align with the tech stack we were using in encore-ui.
+
+**This project's visual regression system is entirely manual, e.g., a developer kicks off a visreg job locally.**
+
+#### Setting Up
+
+In your first terminal window, get the project's dependencies installed for both the local development environment, as well as the test codebase's dependencies. Finally, use the test directory's `yarn run webdriver` command to install and start a webdriver management server. This will allow us to open Firefox and Chrome in an automated fashion.
+
+```
+cd ~/code/helix-ui
+yarn install
+cd test/
+yarn install
+# brew install wget, for macs
+yarn run webdriver
+```
+
+In a second terminal window, start the development server to render the website.
+
+```
+cd ~/code/helix-ui
+yarn start
+```
+
+Finally, a third terminal window can be used to visually inspect the difference between your current branch (where, ideally you've introduced changes to less/js/html files) and another branch where you want the visual before/after comparison to target.
+
+```
+git checkout -b changing-less-files
+# edit less file
+# server re-renders the site
+git commit -am "Changed styles"
+cd test/
+yarn run visreg
+> ? *branch* (master)
+> ? github PAT:  ****************************************
+```
+
+A github "Personal Access Token" is required to use this (it creates a *public repository by default* and pushes up your screenshots, as you, up to github).
+
+[More on github personal access tokens here](https://help.github.com/articles/creating-a-personal-access-token-for-the-command-line/).
