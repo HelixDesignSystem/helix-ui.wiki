@@ -29,7 +29,7 @@ The best introduction to understanding visual regression testing in helix-ui is 
 
 In your first terminal window, get the project's dependencies installed for both the local development environment, as well as the test codebase's dependencies. Finally, use the test directory's `yarn run webdriver` command to install and start a webdriver management server. This will allow us to open Firefox and Chrome in an automated fashion.
 
-```
+```shell
 cd ~/code/helix-ui
 yarn install
 cd test/
@@ -40,14 +40,14 @@ yarn run webdriver
 
 In a second terminal window, start the development server to render the website.
 
-```
+```shell
 cd ~/code/helix-ui
 yarn start
 ```
 
 Finally, a third terminal window can be used to visually inspect the difference between your current branch (where, ideally you've introduced changes to less/js/html files) and another branch where you want the visual before/after comparison to target.
 
-```
+```shell
 git checkout -b changing-less-files
 # edit less file
 # server re-renders the site
