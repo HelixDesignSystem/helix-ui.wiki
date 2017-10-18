@@ -21,9 +21,9 @@ Overall, I think this could be a viable replacement for Protractor in the Web Co
 
 The best introduction to understanding visual regression testing in helix-ui is to study the [previous art](https://github.com/rackerlabs/snappit-mocha-protractor/wiki) used in encore-ui, another component-based UI toolkit.
 
-[This project's visual regression system](https://github.com/rackerlabs/snappit-visual-regression) derived from an off-shoot of the previous visual regression, with a focus on making it easier to use in projects that didn't align with the tech stack we were using in encore-ui.
+[This project's visual regression system](https://github.com/rackerlabs/snappit-visual-regression) is derived as an off-shoot of the previous visual regression library (linked above in the first paragraph). This new project focuses more on making it easy to use in situations where the tech stack of your project doesn't align with the tech stack of the testing tool, a serious limitation present in the initial visual regression system written.
 
-**This project's visual regression system is entirely manual, e.g., a developer kicks off a visreg job locally.**
+**This project's visual regression system is entirely manual, e.g., a developer kicks off a visreg job locally.** This is only temporary as a more robust visual regression platform is developed.
 
 #### Setting Up
 
