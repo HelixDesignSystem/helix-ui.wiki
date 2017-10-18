@@ -63,3 +63,12 @@ A github "Personal Access Token" is required to use this (it creates a *public r
 [More on github personal access tokens here](https://help.github.com/articles/creating-a-personal-access-token-for-the-command-line/).
 
 When using this tool, your `github PAT` is saved to an ignored file, `.github-token`. It should be deleted (or updated) to prompt for another personal access token to use and save.
+
+#### Configuring
+
+```shell
+cp ~/code/helix-ui/test/bin/visreg{.example,}.config.ts
+# edit ./test/bin/visreg.config.ts
+```
+
+Update your github repository, username, and export these as a typescript `IConfig` instance and everything should just work. For this project, it's smart to use `github.rackspace.com` as your `githubHostname` value, and your sso as your `githubName`.
