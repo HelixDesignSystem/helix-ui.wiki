@@ -95,3 +95,10 @@ platform_chrome='linux64'
 ```
 
 then the selenium server artifacts we grab won't run on your system. Windows users: consider adding support for yourself in a pull request. Otherwise, send a message to the maintainers of this repo for help.
+
+#### java
+
+Java runs the selenium jar files and other things needed for automated testing.
+
+ - [for mac](https://gist.github.com/JeOam/a926dbb5145c4d0789c1)
+ - [for centos](https://gist.github.com/rjurney/7c855a0afa48777755d2)
