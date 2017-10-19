@@ -106,4 +106,4 @@ Java runs the selenium jar files and other things needed for automated testing.
 #### geckodriver
 
  - [not found on the PATH](https://github.com/seleniumhq/selenium/issues/2672)
- - [not up to date](https://github.com/rackerlabs/snappit-visual-regression/issues/new)
+ - [not up to date](https://github.com/rackerlabs/snappit-visual-regression/issues/new?title=Geckodriver%20is%20not%20running%20in%20my%20project&body=Sent%20from%20https://github.com/rackerlabs/helix-ui/wiki/Testing%23geckodriver)
