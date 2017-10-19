@@ -38,6 +38,8 @@ yarn install
 yarn run webdriver
 ```
 
+What if `yarn run webdriver` fails? [See the FAQ](#FAQ)
+
 In a second terminal window, start the development server to render the website.
 
 ```shell
@@ -72,3 +74,24 @@ cp ~/code/helix-ui/test/bin/visreg{.example,}.config.ts
 ```
 
 Update your github repository, username, and export these as a typescript `IConfig` instance and everything should just work. For this project, it's smart to use `github.rackspace.com` as your `githubHostname` value, and your sso as your `githubName`.
+
+# FAQ
+
+## What if `yarn run webdriver` fails?
+
+#### Install `wget`
+
+ - [for macos](https://stackoverflow.com/questions/33886917/how-to-install-wget-in-macos-capitan-sierra)
+ - [for centos](https://www.centos.org/forums/viewtopic.php?t=1151)
+
+#### platform check
+
+If your system doesn't respond to:
+
+```shell
+platform_gecko='linux64'
+platform_chrome='linux64'
+[ `uname` == 'Darwin' ] && platform_gecko='macos' && platform_chrome='mac64'
+```
+
+then the selenium server artifacts we grab won't run on your system. Windows users: consider adding support for yourself in a pull request. Otherwise, send a message to the maintainers of this repo for help.
