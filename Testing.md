@@ -38,7 +38,7 @@ yarn install
 yarn run webdriver
 ```
 
-What if `yarn run webdriver` fails? [See the FAQ](#FAQ)
+What if `yarn run webdriver` fails? [See the FAQ](#faq)
 
 In a second terminal window, start the development server to render the website.
 
