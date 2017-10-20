@@ -19,10 +19,10 @@ Overall, I think this could be a viable replacement for Protractor in the Web Co
 
 ### System Requirements
 
-0. **wget**
+1. **wget**
     * [Mac](https://stackoverflow.com/questions/33886917/how-to-install-wget-in-macos-capitan-sierra)
     * [CentOS](https://www.centos.org/forums/viewtopic.php?t=1151)
-1. **java**
+2. **java**
     * [Mac](https://gist.github.com/JeOam/a926dbb5145c4d0789c1)
     * [CentOS](https://gist.github.com/rjurney/7c855a0afa48777755d2)
 
