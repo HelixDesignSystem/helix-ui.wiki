@@ -19,10 +19,10 @@ Overall, I think this could be a viable replacement for Protractor in the Web Co
 
 ### System Requirements
 
-1. **wget**
+0. **wget**
     * [Mac](https://stackoverflow.com/questions/33886917/how-to-install-wget-in-macos-capitan-sierra)
     * [CentOS](https://www.centos.org/forums/viewtopic.php?t=1151)
-2. **java**
+1. **java**
     * [Mac](https://gist.github.com/JeOam/a926dbb5145c4d0789c1)
     * [CentOS](https://gist.github.com/rjurney/7c855a0afa48777755d2)
 
@@ -88,10 +88,10 @@ Whatever you wrote there gets put into `test/bin/visreg.config.ts`. Edit that fi
 
 Whatever you entered for your github PAT gets written to `test/.github-token`. Delete or edit that to fix your problem.
 
-## What if `yarn run webdriver` fails?
+#### What if `yarn run webdriver` fails?
 
 
-#### platform check
+##### platform check
 
 If your system doesn't respond to:
 
@@ -104,7 +104,7 @@ platform_chrome='linux64'
 then the selenium server artifacts we grab won't run on your system. Windows users: consider adding support for yourself in a pull request. Otherwise, send a message to the maintainers of this repo for help.
 
 
-#### geckodriver
+##### geckodriver
 
  - [not found on the PATH](https://github.com/seleniumhq/selenium/issues/2672)
  - [not up to date](https://github.com/rackerlabs/snappit-visual-regression/issues/new?title=Geckodriver%20is%20not%20running%20in%20my%20project&body=Sent%20from%20https://github.com/rackerlabs/helix-ui/wiki/Testing%23geckodriver)
