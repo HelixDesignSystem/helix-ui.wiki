@@ -17,7 +17,17 @@ Overall, I think this could be a viable replacement for Protractor in the Web Co
 
 ## Visual Regression Testing
 
-#### Introduction
+### System Requirements
+
+0. **wget**
+    * [Mac](https://stackoverflow.com/questions/33886917/how-to-install-wget-in-macos-capitan-sierra)
+    * [CentOS](https://www.centos.org/forums/viewtopic.php?t=1151)
+1. **java**
+    * [Mac](https://gist.github.com/JeOam/a926dbb5145c4d0789c1)
+    * [CentOS](https://gist.github.com/rjurney/7c855a0afa48777755d2)
+
+
+### Introduction
 
 The best introduction to understanding visual regression testing in helix-ui is to study the [previous art](https://github.com/rackerlabs/snappit-mocha-protractor/wiki) used in encore-ui, another component-based UI toolkit.
 
@@ -25,7 +35,7 @@ The best introduction to understanding visual regression testing in helix-ui is 
 
 **This project's visual regression system is entirely manual, e.g., a developer kicks off a visreg job locally.** This is only temporary as a more robust visual regression platform is developed.
 
-#### Setting Up
+### Setting Up
 
 In your first terminal window, get the project's dependencies installed for both the local development environment, as well as the test codebase's dependencies. Finally, use the test directory's `yarn run webdriver` command to install and start a webdriver management server. This will allow us to open Firefox and Chrome in an automated fashion.
 
@@ -80,10 +90,6 @@ Whatever you entered for your github PAT gets written to `test/.github-token`. D
 
 ## What if `yarn run webdriver` fails?
 
-#### Install `wget`
-
- - [for macos](https://stackoverflow.com/questions/33886917/how-to-install-wget-in-macos-capitan-sierra)
- - [for centos](https://www.centos.org/forums/viewtopic.php?t=1151)
 
 #### platform check
 
@@ -97,12 +103,6 @@ platform_chrome='linux64'
 
 then the selenium server artifacts we grab won't run on your system. Windows users: consider adding support for yourself in a pull request. Otherwise, send a message to the maintainers of this repo for help.
 
-#### java
-
-Java runs the selenium jar files and other things needed for automated testing.
-
- - [for mac](https://gist.github.com/JeOam/a926dbb5145c4d0789c1)
- - [for centos](https://gist.github.com/rjurney/7c855a0afa48777755d2)
 
 #### geckodriver
 
