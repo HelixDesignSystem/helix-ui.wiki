@@ -56,6 +56,8 @@ git checkout -b changing-less-files
 git commit -am "Changed styles"
 cd test/
 yarn run visreg
+> ? Github Enterprise username? (your sso)
+Checking connection to VPN... ✔
 > ? branch (master)
 > ? github PAT ****************************************
 ```
@@ -66,16 +68,15 @@ A github "Personal Access Token" is required to use this (it creates a *public r
 
 When using this tool, your `github PAT` is saved to an ignored file, `.github-token`. It should be deleted (or updated) to prompt for another personal access token to use and save.
 
-#### Configuring
-
-```shell
-cp ~/code/helix-ui/test/bin/visreg{.example,}.config.ts
-# edit ./test/bin/visreg.config.ts
-```
-
-Update your github repository, username, and export these as a typescript `IConfig` instance and everything should just work. For this project, it's smart to use `github.rackspace.com` as your `githubHostname` value, and your sso as your `githubName`.
-
 # FAQ
+
+#### What if I make a mistake entering my SSO?
+
+Whatever you wrote there gets put into `test/bin/visreg.config.ts`. Edit that file and you should be set.
+
+#### What if my github token is wrong or I enter the wrong one?
+
+Whatever you entered for your github PAT gets written to `test/.github-token`. Delete or edit that to fix your problem.
 
 ## What if `yarn run webdriver` fails?
 
