@@ -1,0 +1,23 @@
+## Common
+
+### Use Spaces, Not Tabs
+For consistency, use spaces instead of tabs for indentation.
+
+* Do not mis tabs and spaces
+
+
+### Line Length
+Preferred | Maximum
+----- | -----
+80 chars | 120 chars
+
+* 80 characters or less is preferred
+* 120 characters is absolute maximum line length
+* **Hyperlink URLs** are the only exception to this rule.
+  * They can exceed 120 characters and must not be broken or separated
+
+## Language Specific
+
+* [[Javascript Styleguide]]
+* [[HTML Styleguide]]
+* [[CSS Styleguide]]
