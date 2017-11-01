@@ -19,18 +19,37 @@ HelixUI should be built in a way that any element provided can be use in any web
   * No URLs
   * etc.
 
-## Element Design / Behavior
-Please review the [Custom Element Best Practices](https://developers.google.com/web/fundamentals/web-components/best-practices) guide from Google.
+## Custom Elements
+Please review ["Building Components"](https://developers.google.com/web/fundamentals/web-components/) from Google.
 
-* Focus on layout and behavior
-  * Behavior and element layout must remain consistent.
-* Theming to be handled in separate stylesheet via Custom Properties (a.k.a. CSS Variables)
-  * Grayscale defaults, overridable via Custom Properties
-* Avoid modifying state in the parent document.
-  * **Avoid styling Light DOM elements from Shadow DOM.**
-* **Element input**: properties and attributes
-  * Provides a "configuration" and interaction API of sorts for the element.
-  * Avoid using methods to modify element state. Use properties instead.
-    * e.g. `MyDatePicker.open = true;` vs. `MyDatePicker.open();`
-* **Element output**: DOM Events
-  * Provides "callback-like" logic to attach custom event listeners in consuming application source code.
+### Focus on Layout and Behavior
+* Appearance of custom elements should be handled in HelixUI CSS stylesheet.
+
+### Theming Custom Elements
+* Theming should be handled in separate stylesheet via Custom Properties (a.k.a. CSS Variables)
+  * Easily overridable styles should be put in `:host {}` block in Shadow DOM.
+  * For theming support of Shadow DOM elements, provide grayscale defaults and allow overrides via Custom Properties.
+
+### Avoid styling Light DOM elements from Shadow DOM
+The `::slotted()` selector is available, but it has limitations on what can be styled 
+and it has lower specificity/priority than Light DOM CSS.
+
+### Communicating with Custom Elements
+
+Use Properties and Attributes to get/set configurations of a custom element.
+
+* **Do not use Attributes for complex primitives** (Object, Array, etc.)
+* Attributes always consumed as Strings in the element definition.
+  * You may have to coerce certain values to other native primitives.
+
+### Use properties to modify state
+Using functions to modify state adds unnecessary complexity to both implementation and consumption.
+
+YES | NO
+----- | ----- 
+`elReveal.open = true` | `elReveal.open()`
+`elReveal.open = false` | `elReveal.close()`
+`elReveal.open = !elReveal.open` | `elReveal.toggle()`
+
+### Use custom cvents to announce state change.
+This provide "callback-like" logic to attach listeners in consuming application source code.
