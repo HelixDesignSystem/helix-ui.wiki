@@ -1,5 +1,5 @@
 ## Targeted Browsers
-We target the following browsers for functionality of the HelixUI Elements.
+We target the following browsers for functionality of the HelixUI elements.
 
 * Internet Explorer 11
 * [Microsoft Edge (Latest)](https://developer.microsoft.com/en-us/microsoft-edge/platform/status/)
