@@ -14,7 +14,7 @@ We target the following browsers for functionality of the HelixUI elements.
 # Angular 1.x
 TBD
 
-# React 16
+# React 15
 TBD
 
 # Vue 2.x
