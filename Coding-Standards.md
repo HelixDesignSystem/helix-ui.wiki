@@ -1,6 +1,8 @@
 ## Common
 
 ### Prefix Everything with 'hx'
+To ensure maximum compatibility with 3rd party libraries, we must prefix all definitions with 'hx`
+
 * Custom Element:
   * Tag name: `hx-checkbox`, `hx-icon`, etc.
   * Class name: `HxCheckbox`, `HxIcon`, etc.
