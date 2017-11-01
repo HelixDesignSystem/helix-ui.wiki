@@ -1,6 +1,7 @@
 ## Resources
-* [WAI-ARIA Authoring Practices](https://www.w3.org/TR/wai-aria-practices/)
-* [Web Component Checklist](https://www.paciellogroup.com/blog/2014/09/web-components-punch-list/)
+* [WAI-ARIA Authoring Practices (W3C)](https://www.w3.org/TR/wai-aria-practices/)
+* [ARIA Techniques (MDN)](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques)
+* [Web Component Checklist (paciellogroup)](https://www.paciellogroup.com/blog/2014/09/web-components-punch-list/)
 
 ## "I'm an Accessibility Consultant. Stop Hiring Me."
 * [Read the article](https://www.joedolson.com/2016/01/im-an-accessibility-consultant-stop-hiring-me/)
