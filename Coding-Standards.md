@@ -1,12 +1,21 @@
 ## Common
 
 ### Prefix Everything with 'hx'
-To ensure maximum compatibility with 3rd party libraries, we must prefix all definitions with 'hx`
+To ensure maximum compatibility with 3rd party libraries, we must prefix all definitions with `hx`.
 
-* Custom Element:
-  * Tag name: `hx-checkbox`, `hx-icon`, etc.
-  * Class name: `HxCheckbox`, `HxIcon`, etc.
-* CSS Classes: `.hxBlock`, `.-hxModifier`
+#### Custom Element Prefixes
+
+&nbsp; | Format | Example
+----- | ----- | -----
+**Tag Name** | `hx-kebab-case` | `hx-checkbox`, `hx-icon`, etc.
+**Class Name** | `HxUpperCamelCase` | `HxCheckbox`, `HxIcon`, etc.
+
+#### CSS Class Prefixes
+
+&nbsp; | Format | Example
+----- | ----- | -----
+**Block** | `.hxLowerCamelCase` | `.hxAlert`, `.hxBtn`, etc.
+**Modifier** | `.-hxLowerCamelCase` | `.-hxSuccess`, `.-hxPrimary`, `.-hxLG`, `.-hxXL`, etc.
 
 ### Use Spaces, Not Tabs
 For consistency, use spaces instead of tabs for indentation.
