@@ -146,6 +146,7 @@ extremely limited). This layer is where you'd add such styling.
 ```
 
 # OTHER
+* [Mobile First Media Queries](https://css-tricks.com/logic-in-media-queries/#article-header-id-6)
 
 **DO**
 ```less
@@ -178,3 +179,4 @@ hx-custom-element {
   */
 }
 ```
+
