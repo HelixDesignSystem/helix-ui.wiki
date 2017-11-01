@@ -36,6 +36,9 @@ and it has lower specificity/priority than Light DOM CSS.
 
 ### Communicating with Custom Elements
 
+[[https://github.com/rackerlabs/helix-ui/blob/wiki-assets/custom%20element%20interface.png|alt=Custom Element Interface (elements & properties IN, events OUT)]]
+
+
 Use Properties and Attributes to get/set configurations of a custom element.
 
 * **Do not use Attributes for complex primitives** (Object, Array, etc.)
