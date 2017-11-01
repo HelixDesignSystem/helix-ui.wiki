@@ -1,7 +1,7 @@
 ## Resources
 * [WAI-ARIA Authoring Practices (W3C)](https://www.w3.org/TR/wai-aria-practices/)
 * [ARIA Techniques (MDN)](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques)
-* [Web Component Checklist (paciellogroup)](https://www.paciellogroup.com/blog/2014/09/web-components-punch-list/)
+* [Web Component Checklist (The Paciello Group)](https://www.paciellogroup.com/blog/2014/09/web-components-punch-list/)
 
 ## Native Focusable Elements
 * Buttons (`<button>`, `<input type="button">`)
