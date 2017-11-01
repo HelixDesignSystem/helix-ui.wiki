@@ -1,9 +1,15 @@
 ## Common
 
+### Prefix Everything with 'hx'
+* Custom Element:
+  * Tag name: `hx-checkbox`, `hx-icon`, etc.
+  * Class name: `HxCheckbox`, `HxIcon`, etc.
+* CSS Classes: `.hxBlock`, `.-hxModifier`
+
 ### Use Spaces, Not Tabs
 For consistency, use spaces instead of tabs for indentation.
 
-* Do not mis tabs and spaces
+* Do not mix tabs and spaces
 
 
 ### Line Length
