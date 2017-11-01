@@ -1,18 +1,14 @@
 **IN PROGRESS**
 
 ## Supported Browsers
-- [ ] TODO: (move to separate wiki page)
+See [[Browser Support]] for list of supported browsers.
+The following resources are useful when determining JavaScript compatibility.
 
-We target IE11 and Evergreen browsers (Edge, Chrome, Safari, Firefox).
-
-Please consult the following resources for browser compatibility.
 * [caniuse.com](http://caniuse.com/)
 * "Browser Compatibility" sections of MDN documentation.
 
 ## ES6+
-We use webpack + babel to compile final assets to ES2015 syntax. 
-As such, you have access to ES6 features in your javascript code.
-
+You have access to modern JavaScript language features, because we use webpack + babel to compile assets to ES2015/ES5 syntax.
 
 ## Basic Formatting
 - [ ] TODO: Create a section for each bullet point below.
