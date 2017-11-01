@@ -1,7 +1,24 @@
 ## Standards
-TBD
+**draft**
+- [ ] TODO: separate each bullet point into its own section
+
+* 2 spaces per indent. No tabs.
+* Avoid shorthand properties
+  * `background: lime;` isn't the same as `background-color: lime;`
+* CSS imports before all other content in stylesheet (including banner comments)
+* Always quote URLs and attribute values.
+* Use double-quote (matches HTML)
+* No unit for `0` values.
+* one selector per line
+* one property per line
+  * never on same line as a selector
+* open block on same line as last selector
+* close block on line after last property in block
+* one space after colon. no space before.
+* one space after comma. no space before.
 
 ## Modified ITCSS
+**draft**
 
 [[https://github.com/rackerlabs/helix-ui/blob/wiki-assets/ITCSS-Cheatsheet.png|alt=ITCSS Cheatsheet]]
 
@@ -103,7 +120,7 @@ extremely limited). This layer is where you'd add such styling.
 
 
 ## Theming API
-(in progress)
+**draft**
 
 ### ProMo
 * **Pro**perty
@@ -125,5 +142,39 @@ extremely limited). This layer is where you'd add such styling.
   --backgroundColor--hover: blue;
   --backgroundColor--active: navy;
   --backgroundColor--active-focus: cyan;
+}
+```
+
+# OTHER
+
+**DO**
+```less
+hx-custom-element { 
+  // No other way around this. This is vanilla CSS. :)
+}
+
+.hxBlockElement { 
+  // Visually different from kebab-case-element selectors.
+}
+
+.hxBlockElement.-hxModifier { 
+  /* 
+    1) Hyphen prefix helps denote that this is a modifier class.
+    2) Modifier classes should always be styled in combination 
+       with other class or element selectors.
+  */ 
+}
+```
+
+**DON'T**
+```less
+.hx-block-element { 
+  // Too similar to kebab-case-element selector
+}
+
+.hxBlockElement--modifierClass { 
+  /* 
+    Class is too verbose, bloats HTML 
+  */
 }
 ```
