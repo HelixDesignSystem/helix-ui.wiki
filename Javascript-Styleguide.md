@@ -1,7 +1,7 @@
 **IN PROGRESS**
 
 ## Supported Browsers
-See [[Browser Support]] for list of supported browsers.
+See [[Compatibility|Compatibility#browser-support]] for list of supported browsers.
 The following resources are useful when determining JavaScript compatibility.
 
 * [caniuse.com](http://caniuse.com/)
