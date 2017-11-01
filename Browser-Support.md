@@ -4,7 +4,7 @@ We target the following browsers for functionality of the HelixUI Elements.
 * Internet Explorer 11
 * [Microsoft Edge (Latest)](https://developer.microsoft.com/en-us/microsoft-edge/platform/status/)
 * [Google Chrome (Latest)](https://www.chromestatus.com/features)
-* [Mozilla FireFox (Latest)](https://platform-status.mozilla.org/)
+* [Mozilla Firefox (Latest)](https://platform-status.mozilla.org/)
 * [Apple Safari (Latest)](https://developer.apple.com/library/content/releasenotes/General/WhatsNewInSafari/Introduction/Introduction.html)
 
 ## Resources
