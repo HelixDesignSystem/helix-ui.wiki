@@ -1,4 +1,3 @@
-# Accessibility
 (a.k.a. **_"a11y"_**)
 
 * [Web Component Checklist](https://www.paciellogroup.com/blog/2014/09/web-components-punch-list/)
@@ -13,3 +12,5 @@ Link | Anchor
 `<a href="#deep-link">Deep Link</a>` | `<a id="deep-link"></a>`
 Receives focus in tab order. | No focus given.
 
+## References
+* [WAI-ARIA Authoring Practices](https://www.w3.org/TR/wai-aria-practices/)
