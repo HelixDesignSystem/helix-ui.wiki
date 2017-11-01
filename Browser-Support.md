@@ -10,7 +10,7 @@ We target the following browsers for functionality of the HelixUI Elements.
 ## Resources
 * [WebKit status](https://webkit.org/status/)
 
-## Updates
+## Notable Updates
 * 2017-03-24: [Edge 15 adds CSS Custom Property support](https://blogs.windows.com/msedgedev/2017/03/24/css-custom-properties/#PXdSEbc4ytWlW3Gs.97)
 * 2017-03-27: [Safari 10.1 adds native Custom Element support](https://developer.apple.com/library/content/releasenotes/General/WhatsNewInSafari/Articles/Safari_10_1.html)
   * Includes Custom Elements v1
