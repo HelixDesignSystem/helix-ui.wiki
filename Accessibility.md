@@ -16,7 +16,7 @@ Link | Anchor
 Receives focus in tab order. | No focus given.
 
 ## Configuring Mac for Keyboard Navigation
-Certain browsers use the Mac system settings to apply keyboard navigation accessibility. To test navigation to all form elements (including links) enable the setting shown below.
+Certain browsers use the Mac system settings to apply keyboard navigation accessibility. To enable full keyboard navigation, enable the setting shown in the image below.
 
 [[https://github.com/rackerlabs/helix-ui/blob/wiki-assets/MacOS-Keyboard-a11y.png|alt=MacOS keyboard settings]]
 
