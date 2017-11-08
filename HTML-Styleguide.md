@@ -6,7 +6,7 @@
 ## Demonstration Code
 
 ### Form Control IDs
-To prevent a potential ID collision between heading anchors and control IDs, please prefix form controls as follows.
+To prevent a potential ID collision between heading anchors and control IDs, please prefix name form controls using Hungarian Notation prefixes shown below.
 
 prefix | controls
 ------ | --------
