@@ -39,6 +39,6 @@ Preferred | Maximum
 
 ## Language Specific
 
-* [[Javascript Styleguide]]
-* [[HTML Styleguide]]
-* [[CSS Styleguide]]
+* [[Javascript Styleguide|Dev: Javascript Styleguide]]
+* [[HTML Styleguide|Dev: HTML Styleguide]]
+* [[CSS Styleguide|Dev: CSS Styleguide]]
