@@ -29,35 +29,35 @@ Overall, I think this could be a viable replacement for Protractor in the Web Co
 
 ### Introduction
 
-The best introduction to understanding visual regression testing in helix-ui is to study the [previous art](https://github.com/rackerlabs/snappit-mocha-protractor/wiki) used in encore-ui, another component-based UI toolkit.
-
-[This project's visual regression system](https://github.com/rackerlabs/snappit-visual-regression) is derived as an off-shoot of the previous visual regression library (linked above in the first paragraph). This new project focuses more on making it easy to use in situations where the tech stack of your project doesn't align with the tech stack of the testing tool, a serious limitation present in the initial visual regression system written.
+This project utilizes [visual regression testing](https://github.com/mojoaxel/awesome-regression-testing#awesome-visual-regression-testing-), a technique that leverages before/after screenshot comparisons to validate that code is behaving as expected. The best introduction to understanding visual regression testing in helix-ui is to study the [previous art](https://github.com/rackerlabs/snappit-mocha-protractor/wiki) used in encore-ui, another component-based UI toolkit. [This project's visual regression system](https://github.com/rackerlabs/snappit-visual-regression) is derived as an off-shoot of the previous visual regression library (link provided previously), and focuses on making it easy to use in situations where the tech stack of your project doesn't align with the tech stack of the testing tool. This was a serious limitation present in the initial visual regression system written, and was the largest single factor in switching tools for this project.
 
 **This project's visual regression system is entirely manual, e.g., a developer kicks off a visreg job locally.** This is only temporary as a more robust visual regression platform is developed.
 
 ### Setting Up
 
-In your first terminal window, get the project's dependencies installed for both the local development environment, as well as the test codebase's dependencies. Finally, use the test directory's `yarn run webdriver` command to install and start a webdriver management server. This will allow us to open Firefox and Chrome in an automated fashion.
+Running `yarn install` in the root of the helix-ui project will automatically navigate to the `test/` directory, and install the dependencies for the testing software. Running `yarn start` in the root of the helix-ui project will automatically start a selenium server in the background, and will stop running when you terminate the development server. It runs on port number `4444`.
+
+**See**: What if `yarn run webdriver` fails? [Go to the FAQ](#faq)
+
+#### Generate a screenshot catalog
+
+**Note**: A github "Personal Access Token" is required to use this (it creates a *public repository by default* and pushes up your screenshots, as you, up to github). [More on github personal access tokens here](https://help.github.com/articles/creating-a-personal-access-token-for-the-command-line/). When using this tool, your `github PAT` is saved to an ignored file, `.github-token`. It should be deleted (or updated) to prompt for another personal access token to use and save.
+
+You can easily generate a visual catalog of your current branch. This is useful if you'd like to easily share the state of your app with another developer when working on new components or changing existing ones.
 
 ```shell
-cd ~/code/helix-ui
-yarn install
 cd test/
-yarn install
-# brew install wget, for macs
-yarn run webdriver
+yarn run visreg share
+> ? Github Enterprise username? (your sso)
+Checking connection to VPN... ✔
+> ? github PAT ****************************************
 ```
 
-What if `yarn run webdriver` fails? [See the FAQ](#faq)
+The screenshot catalog will automatically be opened in a new tab in your default browser when it is finished.
 
-In a second terminal window, start the development server to render the website.
+#### Generating a before/after screenshot catalog
 
-```shell
-cd ~/code/helix-ui
-yarn start
-```
-
-Finally, a third terminal window can be used to visually inspect the difference between your current branch (where, ideally you've introduced changes to less/js/html files) and another branch where you want the visual before/after comparison to target.
+A special test command can be used to visually inspect the difference between your current branch (where you've introduced changes to less/js/html files) and another branch that serves as the baseline for the visual before/after comparison that's generated.
 
 ```shell
 git checkout -b changing-less-files
@@ -72,11 +72,7 @@ Checking connection to VPN... ✔
 > ? github PAT ****************************************
 ```
 
-A github "Personal Access Token" is required to use this (it creates a *public repository by default* and pushes up your screenshots, as you, up to github).
-
-[More on github personal access tokens here](https://help.github.com/articles/creating-a-personal-access-token-for-the-command-line/).
-
-When using this tool, your `github PAT` is saved to an ignored file, `.github-token`. It should be deleted (or updated) to prompt for another personal access token to use and save.
+The screenshot diff will automatically be opened in a new tab in your default browser when it is finished.
 
 # FAQ
 
