@@ -1,3 +1,7 @@
+Audience 
+----- |
+Contributors
+
 # Working with Icons within Sketch
 
 ## Configuring SVGO Compressor
