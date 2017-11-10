@@ -1,3 +1,7 @@
+Audience
+----- |
+Everyone
+
 Information about various compatibility issues, workarounds, and updates.
 
 ## Browser Support
