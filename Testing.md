@@ -43,7 +43,7 @@ Running `yarn install` in the root of the helix-ui project will automatically na
 
 **Note**: A github "Personal Access Token" is required to use this (it creates a *public repository by default* and pushes up your screenshots, as you, up to github). [More on github personal access tokens here](https://help.github.com/articles/creating-a-personal-access-token-for-the-command-line/). When using this tool, your `github PAT` is saved to an ignored file, `.github-token`. It should be deleted (or updated) to prompt for another personal access token to use and save.
 
-You can easily generate a visual catalog of your current branch. This is useful if you'd like to easily share the state of your app with another developer when working on new components or changing existing ones.
+You can easily generate a visual catalog of your current branch. This is useful if you'd like to quickly share the state of your app with another developer when working on new components or changing existing ones.
 
 ```shell
 cd test/
