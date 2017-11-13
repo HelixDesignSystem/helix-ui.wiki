@@ -24,6 +24,10 @@ Contributors
 ## Custom Properties
 (_a.k.a. CSS Variables_) Not all browser support custom properties, so you'll need to make sure you have a fallback property for legacy browsers.
 
+IE    | Edge  | Chrome | Safari | Firefox | Opera
+----- | ----- | ------ | ------ | ------- | -----
+n/a   | 15+   | 49+    | 9.1+   | 31+     | 36+
+
 ```less
 .hxFoobar {
   /* legacy browsers */
@@ -32,6 +36,7 @@ Contributors
   background-color: var(--background-color, gray);
 }
 ```
+
 
 ## Modified ITCSS
 **draft**
