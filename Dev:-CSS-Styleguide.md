@@ -21,6 +21,18 @@ Contributors
 * one space after colon. no space before.
 * one space after comma. no space before.
 
+## Custom Properties
+(_a.k.a. CSS Variables_) Not all browser support custom properties, so you'll need to make sure you have a fallback property for legacy browsers.
+
+```less
+.hxFoobar {
+  /* legacy browsers */
+  background-color: gray;
+  /* modern browsers - overrides above, legacy browsers ignore it */
+  background-color: var(--background-color, gray);
+}
+```
+
 ## Modified ITCSS
 **draft**
 
