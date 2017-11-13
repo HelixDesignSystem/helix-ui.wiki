@@ -24,3 +24,33 @@ Certain browsers use the Mac system settings to apply keyboard navigation access
 
 [[https://github.com/rackerlabs/helix-ui/blob/wiki-assets/MacOS-Keyboard-a11y.png|alt=MacOS keyboard settings]]
 
+## Custom Keyboard Interaction
+There are two pieces to keyboard interaction: Navigation and Activation.
+
+### Keyboard Navigation
+Keyboard navigation is added via the `tabindex` HTML attribute, if the element doesn't have native tab ordering (see [Native Focusable Elements](#native-focusable-elements)).
+
+value | result
+----- | ------
+-1    | remove from tab order
+0     | add to tab order
+
+The following CSS should be applied to prevent the visual focus outline for items that are programmatically focused.
+
+```less
+[tabindex="-1"] {
+  outline: none;
+}
+```
+
+### Keyboard Activation
+For activation functionality (interacting with elements on the page), the "Enter" and "Spacebar" keys should trigger the same functionality as a mouse click. This applies to most interactions, but not all. Use your best judgement.
+
+## Screen Readers
+The following attributes are necessary to add proper screen reader support.
+
+property | description
+----- | -----
+`role` | Describes behavior of an element
+`aria-label` | Sets the text to be spoken by the screen reader.
+`aria-labeled-by` | Points to one or more elements that describe the current element.
