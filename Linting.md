@@ -1,3 +1,1 @@
-# Linting 
-
 ## Using ESLint
