@@ -7,22 +7,8 @@ Contributors
 * [ARIA Techniques (MDN)](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques)
 * [Web Component Checklist (The Paciello Group)](https://www.paciellogroup.com/blog/2014/09/web-components-punch-list/)
 
-## Native Focusable Elements
-* Buttons (`<button>`, `<input type="button">`)
-* Inputs (`<input>`, `<textarea>`)
-* Links (`<a href="...">`)
-  * **Must have `[href]` to be a _link_**
-  * Without `[href]` it's an _anchor_ and does not received focus in tab order.
-
-Link | Anchor
------ | -----
-`<a href="#deep-link">Deep Link</a>` | `<a id="deep-link"></a>`
-Receives focus in tab order. | No focus given.
-
-## Configuring Mac for Keyboard Navigation
-Certain browsers use the Mac system settings to apply keyboard navigation accessibility. To enable full keyboard navigation, enable the Keyboard setting shown in the image below.
-
-[[https://github.com/rackerlabs/helix-ui/blob/wiki-assets/MacOS-Keyboard-a11y.png|alt=MacOS keyboard settings]]
+## Language
+The absolute first thing you should define is the `lang` HTML attribute on the `<html>` tag. This attribute provides configuration of screen readers to read content in the appropriate accent and pronunciation (aiding in accessibility).
 
 ## Custom Keyboard Interaction
 There are two pieces to keyboard interaction: Navigation and Activation.
@@ -54,3 +40,21 @@ property | description
 `role` | Describes behavior of an element
 `aria-label` | Sets the text to be spoken by the screen reader.
 `aria-labeled-by` | Points to one or more elements that describe the current element.
+
+
+## Native Focusable Elements
+* Buttons (`<button>`, `<input type="button">`)
+* Inputs (`<input>`, `<textarea>`)
+* Links (`<a href="...">`)
+  * **Must have `[href]` to be a _link_**
+  * Without `[href]` it's an _anchor_ and does not received focus in tab order.
+
+Link | Anchor
+----- | -----
+`<a href="#deep-link">Deep Link</a>` | `<a id="deep-link"></a>`
+Receives focus in tab order. | No focus given.
+
+## Configuring Mac for Keyboard Navigation
+Certain browsers use the Mac system settings to apply keyboard navigation accessibility. To enable full keyboard navigation, enable the Keyboard setting shown in the image below.
+
+[[https://github.com/rackerlabs/helix-ui/blob/wiki-assets/MacOS-Keyboard-a11y.png|alt=MacOS keyboard settings]]
