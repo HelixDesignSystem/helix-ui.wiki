@@ -8,7 +8,4 @@ yarn install
 
 # check everything in the helix project
 yarn run lint
-
-# check everything in source
-yarn run lint source
 ```
