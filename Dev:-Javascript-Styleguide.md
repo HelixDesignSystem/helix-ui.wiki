@@ -23,6 +23,10 @@ You have access to modern JavaScript language features, because we use webpack +
 * Spaces in function declarations
 * Spaces around operators
 
+## Stylistic Conventions
+### No Bitwise 
+do not use bitwise operators
+
 ## Variable Conventions
 * Variable names should be `lowerCamelCase`
 * Constants should be `UPPER_CASE`
