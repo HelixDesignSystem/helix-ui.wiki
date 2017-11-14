@@ -109,6 +109,9 @@ no empty disallows empty block statements
 strict ignores strict mode directives
 
 ## Variable Conventions
+* Variable names should be `lowerCamelCase`
+* Constants should be `UPPER_CASE`
+
 ### No Undef
 no undef disallows the use of undeclared variables unless mentioned in `/*global */` comments
 
@@ -117,9 +120,6 @@ no unused vars disallows unused variables
 
 ### No Use Before Define
 no use before dine disallows the use of variables before they are defined
-
-* Variable names should be `lowerCamelCase`
-* Constants should be `UPPER_CASE`
 
 ## Other
 * Wrap javascript behavior in immediately-invoked function expressions (IIFE).
