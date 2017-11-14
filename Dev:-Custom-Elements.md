@@ -52,20 +52,39 @@ This provide "callback-like" logic to attach listeners in consuming application 
 
 
 ## Persistent States
-Persistent states exist without User interaction.
+Persistent states exist without User interaction. 
+These states typically are configured through HTML attributes.
+Sometimes it makes sense to apply an associated JavaScript property to the element, as well.
 
-* Default
-* Invalid / Valid
-* Disabled / Enabled
-* Checked / Unchecked
-* Selected / Unselected
+* **Default**
+* **Invalid** / **Valid**
+  * Add/remove the `invalid` HTML attribute
+  * Update the `.invalid` property
+* **Disabled** / **Enabled**
+  * Add/remove the `disabled` HTML attribute.
+  * Update the `.disabled` property
+* **Selected** / **Deselected**
+  * Add/remove the `checked` HTML attribute.
+* **Indeterminate** / **Determinate**
+  * Add/remove the `indeterminate` HTML attribute.
+  * Update the `.indeterminate` property.
+* 
 
 ## Interactive States
-* Hovered
-* Focused
-* Pressed
+Interactive states require User interaction. These states occur with user interaction and are styled using pseudo classes
+
+* **Hovered**
+  * Use the `:hover` CSS selector
+* **Focused**
+  * Use the `:focus` CSS selector
+* **Pressed**
+  * Use the `:active` CSS selector
+  * a.k.a. "clicked", "tapped", "active"
 
 ## Transient States
-* Loading
-* Pending
-* Indeterminate
+Transient states are those that take place between persistent and/or interactive states. 
+These states are typically applied/removed via JavaScript logic and should likely have a matching property on the element.
+
+* **Loading**
+  * Apply the `loading` HTML attribute
+  * Update the `.loading` property
