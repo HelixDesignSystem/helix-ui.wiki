@@ -24,6 +24,12 @@ You have access to modern JavaScript language features, because we use webpack +
 * Spaces around operators
 
 ## Best Practices
+### Complexity
+complexity caps the amount of cyclomatic complexity allowed in a program
+
+### Curly 
+curly ensures that block statements are wrapped in curly braces
+
 ### Eqeqeq
 eqeqeq require the use of === and !==
 
@@ -32,6 +38,9 @@ guard for in requires for-in loops to include an if statement
 
 ### No Caller
 disallow the use of `arguments.caller` or `arguments.callee`
+
+### No Unused Expressions
+no unused expressions disallows unused expressions
 
 ### Wrap Iife
 wrap iife requires parentheses around immediate function invocations
@@ -91,11 +100,21 @@ space infix ops enforces there are spaces around infix operators
 ### Space Unary Ops
 space unary ops enforces consistency regarding the spaces after words unary operators and after/before nonwords unary operators
 
+## Possible Errors
+### No Empty
+no empty disallows empty block statements
+
 ## Strict Mode
 ### Strict
 strict ignores strict mode directives
 
 ## Variable Conventions
+### No Undef
+no undef disallows the use of undeclared variables unless mentioned in `/*global */` comments
+
+### No Unused Vars
+no unused vars disallows unused variables
+
 ### No Use Before Define
 no use before dine disallows the use of variables before they are defined
 
