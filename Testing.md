@@ -29,9 +29,7 @@ Overall, I think this could be a viable replacement for Protractor in the Web Co
 
 ### Introduction
 
-This project utilizes [visual regression testing](https://github.com/mojoaxel/awesome-regression-testing#awesome-visual-regression-testing-), a technique that leverages before/after screenshot comparisons to validate that code is behaving as expected. The best introduction to understanding visual regression testing in helix-ui is to study the [previous art](https://github.com/rackerlabs/snappit-mocha-protractor/wiki) used in encore-ui, another component-based UI toolkit. [This project's visual regression system](https://github.com/rackerlabs/snappit-visual-regression) is derived as an off-shoot of the previous visual regression library (link provided previously), and focuses on making it easy to use in situations where the tech stack of your project doesn't align with the tech stack of the testing tool. This was a serious limitation present in the initial visual regression system written, and was the single largest factor in making the switch.
-
-**This project's visual regression system is entirely manual, e.g., a developer kicks off a visreg job locally.** This is only temporary as a more robust visual regression platform is developed.
+This project utilizes [visual regression testing](https://github.com/mojoaxel/awesome-regression-testing#awesome-visual-regression-testing-), a technique that leverages before/after screenshot comparisons to validate that code is behaving as expected. The best introduction to understanding visual regression testing in helix-ui is to study the [previous art](https://github.com/rackerlabs/snappit-mocha-protractor/wiki) used in encore-ui, another component-based UI toolkit. [This project's visual regression system](https://github.com/rackerlabs/snappit-visual-regression) was created to address situations where the tech stack of your project doesn't align with the tech stack of the testing tool. This was a serious limitation present in the initial visual regression system written, and was the reason it was created in the first place.
 
 ### Setting Up
 
