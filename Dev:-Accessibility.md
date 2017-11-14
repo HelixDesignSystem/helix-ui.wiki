@@ -2,6 +2,13 @@ Audience
 ----- |
 Contributors
 
+## The Three Tenets
+
+1. Make it accessible
+2. Make it pretty
+3. Make sure the pretty didn't break accessibility
+
+
 ## Resources
 * [WAI-ARIA Authoring Practices (W3C)](https://www.w3.org/TR/wai-aria-practices/)
 * [ARIA Techniques (MDN)](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques)
