@@ -46,3 +46,26 @@ YES | NO
 
 ### Use custom cvents to announce state change.
 This provide "callback-like" logic to attach listeners in consuming application source code.
+
+# Custom Form Controls
+
+
+
+## Persistent States
+Persistent states exist without User interaction.
+
+* Default
+* Invalid / Valid
+* Disabled / Enabled
+* Checked / Unchecked
+* Selected / Unselected
+
+## Interactive States
+* Hovered
+* Focused
+* Pressed
+
+## Transient States
+* Loading
+* Pending
+* Indeterminate
