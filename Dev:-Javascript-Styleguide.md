@@ -24,8 +24,58 @@ You have access to modern JavaScript language features, because we use webpack +
 * Spaces around operators
 
 ## Stylistic Conventions
+### Brace Style
+brace style enforces the opening brace of a block is placed on the same line as its corresponding statement or declaratio
+
+### Camel Case
+camel case enforces camelcasing definitions and assignments but not function calls (variable names)
+
+### Comma Style
+comma style enforces commas after the value in a multi-line list (rather than before each item)
+
+### Eol Last
+eol last enforces at least one newline (or absence thereof) at the end of non-empty files
+
+### Indent
+indent enforces a consistent indentation style. The default style is 4 spaces.
+
+### Keyword Spacing
+keyword spacing enforces consistent spacing before and after keywords 
+
+### Max Depth
+max depth enforces a maximum depth that blocks can be nested to reduce code complexity
+
+### Max Len
+max len enforces a maximum line length to increase code readability and maintainability. The length of a line is defined as the number of Unicode characters in the line.
+
+### New Cap
+new cap enforces constructor names to begin with a capital letter
+
 ### No Bitwise 
 do not use bitwise operators
+
+### No Multiple Empty Lines
+no multiple empty lines aims to reduce the scrolling required when reading through your code and  will warn when the maximum amount of empty lines has been exceeded
+
+### Object Curly Spacing 
+object curly spacing enforces consistent spacing inside braces of object literals, destructuring assignments, and import/export specifiers
+
+### Quotes
+quotes enforces the consistent use of single quotes
+
+### Space Before Function Paren
+space before function paren enforces consistent spacing before function parentheses and as such, will warn whenever whitespace doesn’t match the preferences specified
+
+### Space in Parens
+space in parens enforces consistency of spacing directly inside of parentheses, by disallowing spaces to the right of ( and to the left of )
+
+### Space Infix Ops
+space infix ops enforces there are spaces around infix operators
+
+### Space Unary Ops
+space unary ops enforces consistency regarding the spaces after words unary operators and after/before nonwords unary operators
+
+### 
 
 ## Variable Conventions
 * Variable names should be `lowerCamelCase`
