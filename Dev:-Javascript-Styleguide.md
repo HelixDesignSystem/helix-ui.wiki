@@ -23,12 +23,28 @@ You have access to modern JavaScript language features, because we use webpack +
 * Spaces in function declarations
 * Spaces around operators
 
+## Best Practices
+### Eqeqeq
+eqeqeq require the use of === and !==
+
+### Guard For In
+guard for in requires for-in loops to include an if statement
+
+### No Caller
+disallow the use of `arguments.caller` or `arguments.callee`
+
+### Wrap Iife
+wrap iife requires parentheses around immediate function invocations
+
 ## Stylistic Conventions
 ### Brace Style
 brace style enforces the opening brace of a block is placed on the same line as its corresponding statement or declaratio
 
 ### Camel Case
 camel case enforces camelcasing definitions and assignments but not function calls (variable names)
+
+### Comma Dangle
+comma dangle enforces consistent use of trailing commas in object and array literals
 
 ### Comma Style
 comma style enforces commas after the value in a multi-line list (rather than before each item)
@@ -75,9 +91,14 @@ space infix ops enforces there are spaces around infix operators
 ### Space Unary Ops
 space unary ops enforces consistency regarding the spaces after words unary operators and after/before nonwords unary operators
 
-### 
+## Strict Mode
+### Strict
+strict ignores strict mode directives
 
 ## Variable Conventions
+### No Use Before Define
+no use before dine disallows the use of variables before they are defined
+
 * Variable names should be `lowerCamelCase`
 * Constants should be `UPPER_CASE`
 
