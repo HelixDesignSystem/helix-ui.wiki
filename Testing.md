@@ -93,7 +93,7 @@ The DOM snapshots [end up here](https://github.com/rackerlabs/helix-ui/tree/mast
 
 Snapshots get rendered in a reliable way by the browser, regardless of your platform. Running the test suite using Firefox on Windows will render the same output as running it using Firefox on Linux or Mac. This is not the case with visual regression screenshots! For starters, Windows renders system fonts differently than the system fonts on Mac or Linux, so anything you take a picture of that includes text will render differently on machines running different operating systems.
 
-This core concept appears again for things like screen resolutions, external displays, and timezones. Visual regression testing, in order to be reliable for team-based use, has to be delegated to a dedicated build server. This may be possible in the future using Saucelabs, but for now it's easier to leave these artifacts untracked, and expose a custom command for generating one-off catalogs when the developer needs them.
+This core concept appears again for things like screen resolutions, external displays, and timezones. Visual regression testing, in order to be reliable for team-based use, has to be delegated to a dedicated build server. This may be possible in the future using Saucelabs, but for now it's easier to leave these artifacts untracked, and expose [a custom command for generating one-off catalogs](https://github.com/rackerlabs/helix-ui/wiki/Testing#generate-a-screenshot-catalog) when the developer needs them.
 
 # FAQ
 
