@@ -172,18 +172,14 @@ extremely limited). This layer is where you'd add such styling.
 **DO**
 ```less
 hx-custom-element { 
-  // No other way around this. This is vanilla CSS. :)
+  // No other way around this. This is vanilla CSS. ^_^
 }
 
-.hxBlockElement { 
-  // Visually different from kebab-case-element selectors.
-}
-
-.hxBlockElement.-hxModifier { 
+.hxModifier { 
   /* 
-    1) Hyphen prefix helps denote that this is a modifier class.
-    2) Modifier classes should always be styled in combination 
-       with other class or element selectors.
+    All CSS classes should act as modifiers to their applied element. 
+    If you need something to differentiate a modifier from a block, 
+    chances are you need to create a custom element.
   */ 
 }
 ```
@@ -192,6 +188,10 @@ hx-custom-element {
 ```less
 .hx-block-element { 
   // Too similar to kebab-case-element selector
+}
+
+.hxBlockElement { 
+  // You likely need a custom element.
 }
 
 .hxBlockElement--modifierClass { 
