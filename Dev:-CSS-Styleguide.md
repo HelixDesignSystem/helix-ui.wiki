@@ -20,6 +20,7 @@ Contributors
 * close block on line after last property in block
 * one space after colon. no space before.
 * one space after comma. no space before.
+* alphabetize property names
 
 ## Custom Properties
 (_a.k.a. CSS Variables_) Not all browser support custom properties, so you'll need to make sure you have a fallback property for legacy browsers.
