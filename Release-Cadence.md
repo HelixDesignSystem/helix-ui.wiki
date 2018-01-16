@@ -1,4 +1,4 @@
-In order to release at a speed that is required by outside developers and to reduce overhead by our development team, the following release cadence will be used to deliver meaningful updates to HelixUI.
+In order to release at a speed that is required by outside developers and to reduce overhead by our development team, the following release cadence will be used to deliver meaningful updates to HelixUI in a consistent and timely fashion.
 
 ## Patch Release
 
