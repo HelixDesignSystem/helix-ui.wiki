@@ -26,6 +26,54 @@ Overall, I think this could be a viable replacement for Protractor in the Web Co
     * [Mac](https://gist.github.com/JeOam/a926dbb5145c4d0789c1)
     * [CentOS](https://gist.github.com/rjurney/7c855a0afa48777755d2)
 
+### TL;DR
+
+**Set up**
+
+```
+git clone git@github.com:rackerlabs/helix-ui.git
+yarn install
+yarn start # run yarn rollup:watch in another tab!
+```
+
+**Acceptance Tests**
+
+```
+yarn test
+```
+
+**Running individual tests**
+
+Regression tests:
+
+```
+cd test/
+yarn test:regression
+```
+
+**Note**: You can add more tests to this suite by adding `data-visreg="YOUR-SECTION-NAME-HERE"` attributes to the html found in `docs/components/**/index.html` and `docs/elements/**/index.html`. It'll name your artifacts according to what you placed in the html attribute `data-visreg` for the DOM snapshots, as well as the images that get saved in `test/artificats/regressionScreenshots`.
+
+Visreg tests:
+
+```
+cd test/
+yarn test:visreg
+```
+
+**Note**: These tests serve as the "behavior"-centric tests in this project. If you find yourself needing to interact with a component in order to trigger state changes, etc., you should put those tests here.
+
+**Creating visreg diffs to share**
+
+```
+git checkout -b changing-stuff
+# change stuff
+git commit -am "style(docs): Refactor lots of less"
+# get a personal access token from github
+cd test/
+yarn visreg
+```
+
+Follow the prompts to include your personal access token, as well as your target branch (master is usually what you want).
 
 ### Introduction
 
@@ -63,7 +111,7 @@ git checkout -b changing-less-files
 # server re-renders the site
 git commit -am "Changed styles"
 cd test/
-yarn run visreg
+yarn visreg
 > ? Github Enterprise username? (your sso)
 Checking connection to VPN... ✔
 > ? branch (master)
