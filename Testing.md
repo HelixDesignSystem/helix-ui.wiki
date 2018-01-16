@@ -26,7 +26,7 @@ Overall, I think this could be a viable replacement for Protractor in the Web Co
     * [Mac](https://gist.github.com/JeOam/a926dbb5145c4d0789c1)
     * [CentOS](https://gist.github.com/rjurney/7c855a0afa48777755d2)
 
-### TL;DR
+# TL;DR
 
 **Set up**
 
