@@ -75,6 +75,10 @@ yarn visreg
 
 Follow the prompts to include your personal access token, as well as your target branch (master is usually what you want).
 
+This concludes the summary of running tests in helix. For a more in-depth view of the above, continue reading!
+
+---------------------
+
 ### Introduction
 
 This project utilizes [visual regression testing](https://github.com/mojoaxel/awesome-regression-testing#awesome-visual-regression-testing-), a technique that leverages before/after screenshot comparisons to validate that code is behaving as expected. The best introduction to understanding visual regression testing in helix-ui is to study the [previous art](https://github.com/rackerlabs/snappit-mocha-protractor/wiki) used in encore-ui, another component-based UI toolkit. [This project's visual regression system](https://github.com/rackerlabs/snappit-visual-regression) was created to address situations where the tech stack of your project doesn't align with the tech stack of the testing tool. This was a serious limitation present in the initial visual regression system written, and was the reason we made the switch to this new tool.
