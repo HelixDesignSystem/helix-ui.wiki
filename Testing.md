@@ -33,7 +33,8 @@ Overall, I think this could be a viable replacement for Protractor in the Web Co
 ```
 git clone git@github.com:rackerlabs/helix-ui.git
 yarn install
-yarn start # run yarn rollup:watch in another tab!
+yarn rollup
+yarn start
 ```
 
 **Acceptance Tests**
@@ -51,7 +52,7 @@ cd test/
 yarn test:regression
 ```
 
-**Note**: You can add more tests to this suite by adding `data-visreg="YOUR-SECTION-NAME-HERE"` attributes to the html found in `docs/components/**/index.html` and `docs/elements/**/index.html`. It'll name your artifacts according to what you placed in the html attribute `data-visreg` for the DOM snapshots, as well as the images that get saved in `test/artificats/regressionScreenshots`.
+**Note**: You can add more tests to this suite by adding `data-visreg="YOUR-SECTION-NAME-HERE"` attributes to the html found in `docs/components/**/**/index.html`. It'll name your artifacts according to what you placed in the html attribute `data-visreg` for the DOM snapshots, as well as the images that get saved in `test/artificats/regressionScreenshots`.
 
 Visreg tests:
 
@@ -98,8 +99,7 @@ You can easily generate a visual catalog of your current branch. This is useful 
 ```shell
 cd test/
 yarn run visreg share
-> ? Github Enterprise username? (your sso)
-Checking connection to VPN... ✔
+> ? Github username?
 > ? github PAT ****************************************
 ```
 
@@ -116,8 +116,7 @@ git checkout -b changing-less-files
 git commit -am "Changed styles"
 cd test/
 yarn visreg
-> ? Github Enterprise username? (your sso)
-Checking connection to VPN... ✔
+> ? Github username?
 > ? branch (master)
 > ? github PAT ****************************************
 ```
