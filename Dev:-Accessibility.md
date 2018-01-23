@@ -25,7 +25,7 @@ Keyboard navigation is added via the `tabindex` HTML attribute, if the element d
 
 value | result
 ----- | ------
--1    | remove from tab order
+-1    | remove from tab order (still programmatically focusable)
 0     | add to tab order
 
 The following CSS should be applied to prevent the visual focus outline for items that are programmatically focused.
