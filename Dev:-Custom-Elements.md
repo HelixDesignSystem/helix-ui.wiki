@@ -44,8 +44,10 @@ YES | NO
 `elReveal.open = false` | `elReveal.close()`
 `elReveal.open = !elReveal.open` | `elReveal.toggle()`
 
-### Use custom cvents to announce state change.
+### Use custom events to announce state change.
 This provide "callback-like" logic to attach listeners in consuming application source code.
+
+* Emit events in `attributeChangedCallback()` to ensure maximum compatibility with client-side frameworks.
 
 # Custom Form Controls
 
