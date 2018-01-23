@@ -9,17 +9,80 @@ Please review ["Building Components"](https://developers.google.com/web/fundamen
 ## Focus on layout
 Branding/theming of custom elements should be contained in `helix-ui.css`
 
+## Implement as much as possible in Light DOM
+To get around flash of unstyled content before custom elements upgrade, it's 
+necessary to have Light DOM styling to set default display and arrangement of 
+custom elements. As such, it makes sense to keep all `:host` styles in the Light 
+DOM to keep CSS as organized as possible (and to reduce JavaScript file size).
+
+### Placeholder Custom Elements
+Because we don't know which elements will need accessibility support added to 
+them, it's beneficial to create placeholder custom elements for the purposes of 
+consumption. This has a few advantages:
+
+1. **It's more flexible.**
+    * We can always add JavaScript to upgrade behavior of these elements without 
+      the need for consumers to change their source code (e.g., automatically 
+      adding aria attributes in the future)
+2. **It's easier to style.**
+    * Given the Light DOM CSS strategy above, we don't need to embed styles in 
+      the shadow DOM, so it's easier to theme.
+3. **It provides a simpler implementation.**
+    * Rather than using named slots on random Light DOM elements, we can achieve 
+      similar results with more control over the declarative API.
+
+#### _Avoid_
+```html
+<hx-thing>
+  <header slot="head">I'm the head</header>
+  Blah blah blah
+  <footer slot="foot">I'm the foot</footer>
+</hx-thing>
+```
+* If we need to add `role` or aria attributes to the implementation above, it 
+  would require consumers to modify their application source to be compliant.
+  * This results in a breaking change to the implementation which slows down 
+    innovation when you consider our documented release cadence 
+    (one major release per year).
+* To style, _just_ the body, you would need to hope that the Shadow DOM 
+  implementation has provided you a way to do so. 
+  * If the implementation _doesn't allow it_, you'll have to wait for an update.
+  * If you are able to successfully style the content, the style is brittle 
+    because it is dependent on that specific implementation of `hx-thing`.  It's
+    likely that an update to the Shadow DOM _could_ break consuming apps.
+* This implementation is less intuitive, because it requires memorization of 
+  special html attributes (`slot="..."`) and values. 
+  * These values are dependent on the Shadow DOM implementation, so it's likely 
+    that an update to the Shadow DOM _could_ break consuming apps.
+
+#### _Recommended_
+```html
+<hx-thing>
+  <hx-thinghead>I'm the head</hx-thinghead>
+  <hx-thingbody>Blah blah blah</hx-thingbody>
+  <hx-thingfoot>I'm the foot</hx-thingfoot>
+</hx-thing>
+```
+* Automatically adding `role` or aria attributes to any of the elements above is 
+  an _enhancement_ that won't break existing APIs.
+  * Consuming developers likely would not need to change their markup to be 
+    compliant with required functionality.
+* This implementation is similar to how `thead`, `tbody`, and `tfoot` elements 
+  behave in relation to HTML tables.
+
 ## Avoid styling Light DOM elements from Shadow DOM
-The `::slotted()` selector is available, but it has limitations on what can be styled 
-and it has lower specificity/priority than Light DOM CSS.
+The `::slotted()` selector is available, but it has limitations on what can be 
+styled and it has lower specificity/priority than Light DOM CSS.
 
 
 # Theming API
-Theming should be handled in `helix-ui.css` via custom properties (a.k.a. CSS variables).
-This keeps branding of Helix in an easily replaceable stylesheet rather than hard coded.
+If Shadow DOM is unavoidable, theming should be handled in `helix-ui.css` via 
+custom properties (a.k.a. CSS variables). This keeps branding of Helix in an 
+easily replaceable stylesheet rather than hard coded.
 
 ## Default Styling
-Custom elements should have grayscale defaults in the `:host {}` block of the Shadow DOM CSS.
+Custom elements should have grayscale defaults in the `:host {}` block of the 
+Shadow DOM CSS.
 
   * `:host {}` definitions are easily overridable by Light DOM styles
 
@@ -36,7 +99,8 @@ Use Properties and Attributes to get/set configurations of a custom element.
   * You may have to coerce certain values to other native primitives.
 
 ### Use properties to modify state
-Using functions to modify state adds unnecessary complexity to both implementation and consumption.
+Using functions to modify state adds unnecessary complexity to both 
+implementation and consumption.
 
 YES | NO
 ----- | ----- 
@@ -45,18 +109,18 @@ YES | NO
 `elReveal.open = !elReveal.open` | `elReveal.toggle()`
 
 ### Use custom events to announce state change.
-This provide "callback-like" logic to attach listeners in consuming application source code.
+This provides "callback-like" logic for event listeners in consuming apps.
 
-* Emit events in `attributeChangedCallback()` to ensure maximum compatibility with client-side frameworks.
+* Emit events in `attributeChangedCallback()` to ensure maximum compatibility 
+  with client-side frameworks.
+
 
 # Custom Form Controls
 
-
-
 ## Persistent States
-Persistent states exist without User interaction. 
-These states typically are configured through HTML attributes.
-Sometimes it makes sense to apply an associated JavaScript property to the element, as well.
+Persistent states exist without User interaction. These states typically are 
+configured through HTML attributes. Sometimes it makes sense to apply an 
+associated JavaScript property to the element, as well.
 
 * **Default**
 * **Invalid** / **Valid**
@@ -73,7 +137,8 @@ Sometimes it makes sense to apply an associated JavaScript property to the eleme
 * 
 
 ## Interactive States
-Interactive states require User interaction. These states occur with user interaction and are styled using pseudo classes
+Interactive states require User interaction. These states occur with user 
+interaction and are styled using pseudo classes
 
 * **Hovered**
   * Use the `:hover` CSS selector
@@ -84,8 +149,9 @@ Interactive states require User interaction. These states occur with user intera
   * a.k.a. "clicked", "tapped", "active"
 
 ## Transient States
-Transient states are those that take place between persistent and/or interactive states. 
-These states are typically applied/removed via JavaScript logic and should likely have a matching property on the element.
+Transient states are those that take place between persistent and/or interactive 
+states. These states are typically applied/removed via JavaScript logic and 
+should likely have a matching property on the element.
 
 * **Loading**
   * Apply the `loading` HTML attribute
