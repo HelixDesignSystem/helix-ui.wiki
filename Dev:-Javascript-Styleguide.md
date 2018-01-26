@@ -42,6 +42,22 @@ Variables, properties, and non-constructor functions should be named using
 `lowerCamelCase` format.
 ([camelcase](https://eslint.org/docs/rules/camelcase))
 
+### Private Member Names
+Private members should be named with an underscore prefix to denote that they
+are meant only to be used internally.
+
+_Do_
+```javascript
+this._doSomething = function () { /* ... */ }
+this._elFoo = document.getElementById('foo');
+```
+
+_Don't_
+```javascript
+this.doSomething = function () { /* ... */ }
+this.elFoo = document.getElementById('foo');
+```
+
 ### Capitalized Constructors
 Contructor functions and ES6 classes should be named using `UpperCamelCase` format.
 ([new-cap](https://eslint.org/docs/rules/new-cap))
