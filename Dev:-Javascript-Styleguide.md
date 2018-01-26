@@ -12,7 +12,7 @@ The following resources are useful when determining JavaScript compatibility.
 * "Browser Compatibility" sections of MDN documentation.
 
 ## ES6+
-You have access to modern JavaScript language features, because we use webpack + babel to compile assets to ES2015/ES5 syntax.
+You have access to modern JavaScript language features, because we use webpack/rollup + babel to compile assets to ES2015/ES5 syntax.
 
 ## Basic Formatting
 - [ ] TODO: Create a section for each bullet point below.
