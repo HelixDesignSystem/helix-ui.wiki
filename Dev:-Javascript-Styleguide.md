@@ -2,124 +2,127 @@ Audience
 ----- |
 Contributors
 
-**IN PROGRESS**
-
-## Supported Browsers
-See [[Compatibility|Compatibility#browser-support]] for list of supported browsers.
-The following resources are useful when determining JavaScript compatibility.
-
-* [caniuse.com](http://caniuse.com/)
-* "Browser Compatibility" sections of MDN documentation.
-
 ## ES6+
-You have access to modern JavaScript language features, because we use webpack/rollup + babel to compile assets to ES2015/ES5 syntax.
+You have access to modern JavaScript language features, because we use 
+webpack/rollup + babel to compile assets to ES2015/ES5 syntax.
 
-## Basic Formatting
-- [ ] TODO: Create a section for each bullet point below.
 
-* 4 spaces for indentation. No tabs.
-* Semicolons at the end of every functional line.
-* Single quotes, not double.
-* Spaces in function declarations
-* Spaces around operators
 
-## Best Practices
-### Complexity
-complexity caps the amount of cyclomatic complexity allowed in a program
+## Avoiding Errors
 
-### Curly 
-curly ensures that block statements are wrapped in curly braces
+### Bitwise Operators
+Never use bitwise operators.
+([no-bitwise](https://eslint.org/docs/rules/no-bitwise))
 
-### Eqeqeq
-eqeqeq require the use of === and !==
+### Semicolons
+Never exclude optional semicolons.
+([semi](https://eslint.org/docs/rules/semi))
 
-### Guard For In
-guard for in requires for-in loops to include an if statement
+### Variable Hoisting
+Never depend on variable hoisting.
+([no-use-before-define](https://eslint.org/docs/rules/no-use-before-define))
 
-### No Caller
-disallow the use of `arguments.caller` or `arguments.callee`
+### Function Hoisting
+Function hoisting is allowed (and also necessary for custom element class definitions).
 
-### No Unused Expressions
-no unused expressions disallows unused expressions
+### Nesting Depth
+Code should not be nested more than 3 levels. This reduces the possibility that 
+logic would exceed maximum cyclomatic complexity.
+([max-depth](https://eslint.org/docs/rules/max-depth))
 
-### Wrap Iife
-wrap iife requires parentheses around immediate function invocations
+
+
+## Naming Conventions
+
+### Constants
+Constants should be named using `UPPERCASE_SNAKE_CASE` format.
+
+### lowerCamelCase Member Names
+Variables, properties, and non-constructor functions should be named using
+`lowerCamelCase` format.
+([camelcase](https://eslint.org/docs/rules/camelcase))
+
+### Capitalized Constructors
+Contructor functions and ES6 classes should be named using `UpperCamelCase` format.
+([new-cap](https://eslint.org/docs/rules/new-cap))
+
+
 
 ## Stylistic Conventions
-### Brace Style
-brace style enforces the opening brace of a block is placed on the same line as its corresponding statement or declaratio
 
-### Camel Case
-camel case enforces camelcasing definitions and assignments but not function calls (variable names)
+### Indentation
+* Use 4 spaces per indentation. **Never use tabs.**
+* Always indent `case` statements inside `switch` logic.
 
-### Comma Dangle
-comma dangle enforces consistent use of trailing commas in object and array literals
+([indent](https://eslint.org/docs/rules/indent))
 
-### Comma Style
-comma style enforces commas after the value in a multi-line list (rather than before each item)
+### Line Length
+Line length should not exceed 120 characters.
+However, it is highly recommended that line length not exceed 80 characters.
+([max-len](https://eslint.org/docs/rules/max-len))
 
-### Eol Last
-eol last enforces at least one newline (or absence thereof) at the end of non-empty files
+### One True Brace Style
+Follow the one true brace style ([1TBS](https://en.wikipedia.org/wiki/Indentation_style#Variant:_1TBS_(OTBS)))
 
-### Indent
-indent enforces a consistent indentation style. The default style is 4 spaces.
+### Strings
+* Use **single-quoted strings** for simple values.
+* Use **template literals** (backtick strings) for complex values.
+  * Multi-line strings
+  * Strings containing quotes (double-quotes or single-quotes)
+  * Strings with variables (variable interpolation
 
-### Keyword Spacing
-keyword spacing enforces consistent spacing before and after keywords 
+_Do_
+```javascript
+return 'Simple string with no variable interpolation';
+return `String with 'single-quoted content'`;
+return `String with "double-quoted content"`;
+return `
+  Template literal with ${variable} interpolation, 
+  'single-quoted content', 
+  and "double-quoted content"
+`;
+```
 
-### Max Depth
-max depth enforces a maximum depth that blocks can be nested to reduce code complexity
+_Don't_
+```javascript
+return "Any Double-quoted string";
+return 'Single-quoted string with "double-quoted" content';
+return 'mix-quoted strings with ' + variable + " injection";
+return `Simple value template literal`;
+```
 
-### Max Len
-max len enforces a maximum line length to increase code readability and maintainability. The length of a line is defined as the number of Unicode characters in the line.
-
-### New Cap
-new cap enforces constructor names to begin with a capital letter
-
-### No Bitwise 
-do not use bitwise operators
-
-### No Multiple Empty Lines
-no multiple empty lines aims to reduce the scrolling required when reading through your code and  will warn when the maximum amount of empty lines has been exceeded
-
-### Object Curly Spacing 
-object curly spacing enforces consistent spacing inside braces of object literals, destructuring assignments, and import/export specifiers
-
-### Quotes
-quotes enforces the consistent use of single quotes
+### Space Inside Parens
+Never add space around inside of parens.
+([space-in-parens](https://eslint.org/docs/rules/space-in-parens))
 
 ### Space Before Function Paren
-space before function paren enforces consistent spacing before function parentheses and as such, will warn whenever whitespace doesn’t match the preferences specified
+Always add a space before function paren.
+([space-before-function-paren](https://eslint.org/docs/rules/space-before-function-paren))
 
-### Space in Parens
-space in parens enforces consistency of spacing directly inside of parentheses, by disallowing spaces to the right of ( and to the left of )
+### Space Around Infix Operators
+Always add space around infix operators.
+([space-infix-ops](https://eslint.org/docs/rules/space-infix-ops))
 
-### Space Infix Ops
-space infix ops enforces there are spaces around infix operators
+### Space Around Keywords
+Always add space around keywords.
+([keyword-spacing](https://eslint.org/docs/rules/keyword-spacing))
 
-### Space Unary Ops
-space unary ops enforces consistency regarding the spaces after words unary operators and after/before nonwords unary operators
+### Space Around Unary Operators
+Always add space around unary operators.
+([space-unary-ops](https://eslint.org/docs/rules/space-unary-ops))
 
-## Possible Errors
-### No Empty
-no empty disallows empty block statements
+### Space Inside Curly Braces
+Always add space around inside of curly braces.
+([object-curly-spacing](https://eslint.org/docs/rules/object-curly-spacing))
 
-## Strict Mode
-### Strict
-strict ignores strict mode directives
+### Max Consecutive Blank Lines
+No more than one blank line between statements.
+([no-multiple-empty-lines](https://eslint.org/docs/rules/no-multiple-empty-lines))
 
-## Variable Conventions
-* Variable names should be `lowerCamelCase`
-* Constants should be `UPPER_CASE`
+### Dangling Comma
+Always add dangling comma after last array item and last object property.
+([comma-dangle](https://eslint.org/docs/rules/comma-style))
 
-### No Undef
-no undef disallows the use of undeclared variables unless mentioned in `/*global */` comments
-
-### No Unused Vars
-no unused vars disallows unused variables
-
-### No Use Before Define
-no use before dine disallows the use of variables before they are defined
-
-## Other
-* Wrap javascript behavior in immediately-invoked function expressions (IIFE).
+### Comma Style
+Never use leading commas in lists and objects. Always use trailing commas.
+([comma-style](https://eslint.org/docs/rules/comma-style))
