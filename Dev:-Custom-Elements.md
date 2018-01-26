@@ -26,8 +26,8 @@ _Example_
 
 # Appearance and Styling
 
-## Focus on layout
-Branding/theming of custom elements should be contained in `helix-ui.css`
+* Branding/theming of custom elements should be contained in `helix-ui.css`.
+* Custom elements _**should not alter document flow**_ as they upgrade.
 
 ## Implement as much as possible in Light DOM
 To get around flash of unstyled content before custom elements upgrade, it's 
