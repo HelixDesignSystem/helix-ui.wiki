@@ -4,6 +4,26 @@ Contributors
 
 Please review ["Building Components"](https://developers.google.com/web/fundamentals/web-components/) from Google.
 
+## Autonomous Custom Elements
+This is likely what folks are referring to when they say "custom elements".  Autonomous custom elements implement behavior from "scratch" (they actually inherit all functionality of `HTMLElement`).  This type of custom element is very similar to components in React or VueJS and element directives in Angular 1.
+
+_Example_
+```html
+<my-stuff></my-stuff>
+<x-foobar></x-foobar>
+```
+
+## Customized Built-in Elements
+
+These elements extend functionality of native elements, like `<button>`. 
+
+**NOTE: There is currently no native support for these types of custom elements in any browser.**
+
+_Example_
+```html
+<button is="fancy-button">Fancy Button</button>
+```
+
 # Appearance and Styling
 
 ## Focus on layout
