@@ -33,7 +33,7 @@ Overall, I think this could be a viable replacement for Protractor in the Web Co
 ```
 git clone git@github.com:rackerlabs/helix-ui.git
 yarn install
-yarn rollup
+cd test; yarn install; yarn run webdriver:update; cd -;
 yarn start
 ```
 
