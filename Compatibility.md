@@ -30,9 +30,13 @@ TBD
 
 # Resources
 * [WebKit status](https://webkit.org/status/)
+* [@intenttoship](https://twitter.com/intenttoship)
+  * features that browser devs intend to ship in the near future (i.e., they've begun developing said feature)
 
 # Notable Updates
 * 2017-03-24: [Edge 15 adds CSS Custom Property support](https://blogs.windows.com/msedgedev/2017/03/24/css-custom-properties/#PXdSEbc4ytWlW3Gs.97)
 * 2017-03-27: [Safari 10.1 adds native Custom Element support](https://developer.apple.com/library/content/releasenotes/General/WhatsNewInSafari/Articles/Safari_10_1.html)
   * Includes Custom Elements v1
   * Includes Shadow DOM v1
+* 2017-11-28: [Firefox announces intent to ship native Custom Elements](https://twitter.com/intenttoship/status/935711322448293889)
+* 2018-01-10: [Firefox nightly adds Custom Elements v1 support](https://twitter.com/FirefoxNightly/status/951009715584225280)
