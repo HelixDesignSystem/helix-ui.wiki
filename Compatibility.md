@@ -15,6 +15,10 @@ We target the following browsers for functionality of the HelixUI elements.
 * [Mozilla Firefox (Latest)](https://platform-status.mozilla.org/)
 * [Apple Safari (Latest)](https://developer.apple.com/library/content/releasenotes/General/WhatsNewInSafari/Introduction/Introduction.html)
 
+### Polyfills
+* Web Components: [webcomponentsjs](https://github.com/webcomponents/webcomponentsjs)
+* Modern JavaScript: [polyfill.io](https://polyfill.io)
+
 # Angular 1.x
 TBD
 
