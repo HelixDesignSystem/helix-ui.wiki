@@ -1,4 +1,4 @@
-**NOTE:** Building custom layouts should be the exception, not the norm. 
+**WARNING:** Building custom layouts should be the exception, not the norm. 
 
 * If you think that HelixUI is missing a useful layout, please reach out to us in the `#helix` channel on Slack. 
 * Please reference the [Layouts Component](https://rackerlabs.github.io/helix-ui/components/layouts) for more information about supported layouts.
