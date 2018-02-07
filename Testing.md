@@ -176,3 +176,6 @@ then the selenium server artifacts we grab won't run on your system. Windows use
 
  - [not found on the PATH](https://github.com/seleniumhq/selenium/issues/2672)
  - [not up to date](https://github.com/rackerlabs/snappit-visual-regression/issues/new?title=Geckodriver%20is%20not%20running%20in%20my%20project&body=Sent%20from%20https://github.com/rackerlabs/helix-ui/wiki/Testing%23geckodriver)
+
+#### How do I update a snapshot?
+Delete the current snapshot, and rerun regression tests (`yarn test:regression`). A new snapshot will be generated.
