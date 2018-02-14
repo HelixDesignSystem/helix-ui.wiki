@@ -125,30 +125,28 @@ The screenshot diff will automatically be opened in a new tab in your default br
 
 ## DOM Snapshots
 
-Part of ensuring that web components work is examining the state of the DOM in the source code and comparing it to the state of the DOM after it's been rendered in a browser. This is what DOM snapshots aim to test in a streamlined fashion -- there's two places where these happen. The first is in the `test/artifacts/domSnapshots/built/regression/` directory, the other is in `test/artificats/domSnapshots/built/functional`.
+Part of ensuring that web components work is examining the state of the DOM in the source code and comparing it to the state of the DOM after it's been rendered in a browser. This is what DOM snapshots aim to test in a streamlined fashion -- they are located in the `test/regression/` directory, 
 
-#### Why are there so many nested directories? What is ./built/regression and ./built/functional all about?
-
-These tests use typescript, which gets transpiled from their starting locations to a new location -- the `built/` directory. They retain their original structure, so anything that's in `./built/regression` was sourced from `./test/regression`, and so on. That includes the test code that utilizes [Ava's snapshot functionality](https://github.com/avajs/ava/tree/cb1c3f70588cd660ae41b61e129c711e63d9e7f8#snapshot-testing) -- hence, why it's located there.
-
-#### What's the difference between ./regression tests and ./functional tests?
+#### What's the difference between ./regression tests and ./visreg tests?
 
 Regression tests are automatically generated. All you need to do is to add an attribute, `data-visreg="${UNIQUE_TEST_NAME}"` to any demo component's html and the development server will notice these changes, and do two things:
 
 0. Take a DOM snapshot of the state of the component demo DOM post-render.
 0. Take a picture of the browser screen of this section of html.
 
-The DOM snapshots [end up here](https://github.com/rackerlabs/helix-ui/tree/master/test/artificats/domSnapshots), and the screenshots end up in `test/artifacts/regressionScreenshots`.
+The DOM snapshots [end up here](https://github.com/rackerlabs/helix-ui/tree/master/test/regression/generateRegressionTests.js.md), and the screenshots end up in `test/artifacts/regressionScreenshots`.
+
+Visual regression tests are a mixture of "visual" tests (taking screenshots of web pages and/or elements on that page) and "regression" tests (interacting with elements on a page and verifying correct behaviors and/or states).
 
 #### Why are DOM snapshots tracked by version control, but not the screenshots?
 
-Snapshots get rendered in a reliable way by the browser, regardless of your platform. Running the test suite using Firefox on Windows will render the same output as running it using Firefox on Linux or Mac. This is not the case with visual regression screenshots! For starters, Windows renders system fonts differently than the system fonts on Mac or Linux, so anything you take a picture of that includes text will render differently on machines running different operating systems.
+DOM snapshots get rendered in a reliable way by the browser, regardless of your platform. Running the test suite using Firefox on Windows will render the same output as running it using Firefox on Linux or Mac. This is not the case with visual regression screenshots! For starters, Windows renders system fonts differently than the system fonts on Mac or Linux, so anything you take a picture of that includes text will render differently on machines running different operating systems.
 
 This core concept appears again for things like screen resolutions, external displays, and timezones. Visual regression testing, in order to be reliable for team-based use, has to be delegated to a dedicated build server. This may be possible in the future using Saucelabs, but for now it's easier to leave these artifacts untracked, and expose [a custom command for generating one-off catalogs](https://github.com/rackerlabs/helix-ui/wiki/Testing#generate-a-screenshot-catalog) when the developer needs them.
 
 # FAQ
 
-#### What if I make a mistake entering my SSO?
+#### What if I make a mistake entering my github username?
 
 Whatever you wrote there gets put into `test/bin/visreg.config.ts`. Edit that file and you should be set.
 
@@ -178,4 +176,5 @@ then the selenium server artifacts we grab won't run on your system. Windows use
  - [not up to date](https://github.com/rackerlabs/snappit-visual-regression/issues/new?title=Geckodriver%20is%20not%20running%20in%20my%20project&body=Sent%20from%20https://github.com/rackerlabs/helix-ui/wiki/Testing%23geckodriver)
 
 #### How do I update a snapshot?
-Delete the current snapshot, and rerun regression tests (`yarn test:regression`). A new snapshot will be generated.
+
+Delete the current snapshot, and rerun regression tests (`yarn test:regression`). A new snapshot will be generated. Alternatively, you could also navigate to the test directory and run `yarn test:regression -u`.
