@@ -165,4 +165,4 @@ With the above markup, we can consistently style the appearance of the `div#cont
 
 # Reference
 
-* Why ShadowDOM is important for client-side libraries ([youtube](https://youtu.be/sK1ODp0nDbM?t=10m42s))
+* Custom Elements Everywhere / Polymer Summit 2017 ([youtube](https://youtu.be/sK1ODp0nDbM?t=10m42s))
