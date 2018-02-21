@@ -112,7 +112,7 @@ fallback styles.
 **NOTE:** Fallback styles should be grayscale to ensure a sane baseline for 
 older browsers.
 
-## Form Controls
+## Native Form Controls
 There will be cases where developers cannot use custom form control elements and 
 have to rely on native HTML functionality.  In this scenario, we should prsovide
 CSS to apply styles to native form elements so that they are as close as 
