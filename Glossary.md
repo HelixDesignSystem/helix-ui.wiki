@@ -1,5 +1,7 @@
 * [Autonomous Custom Element](#autonomous-custom-element)
 * [Customized Built-in Element](#customized-built-in-element)
+* [Custom Element Registry](#custom-element-registry)
+* [FOUC](#fouc)
 * [Interactive State](#interactive-state)
 * [Persistent State](#persistent-state)
 
@@ -27,6 +29,20 @@ _Example_
 <button is="fancy-button">Fancy Button</button>
 ```
 
+## Custom Element Registry
+For an element to be upgraded, the browser needs to know how it should be styled and behave. This is done with the custom element registry, by providing the name of the custom element along with its behavior definition.
+
+```javascript
+class MyElement extends HTMLElement {
+  /* ... */
+}
+
+customElements.define('my-element', MyElement);
+```
+
+## FOUC
+"Flash of Unstyled Content" - Before custom elements are upgraded, they have very basic styles applied to them (typically styled as inline elements with no frills). After upgrade, an element's style is fully defined and all should be well. Before upgrading, the browser displays a flash of unstyled content.
+
 ## Interactive State
 
 **NOTE:** Interactive states may be applied in addition to [persistent states](#persistent-state).
@@ -53,3 +69,5 @@ State | Attribute | Property
 **Selected** | `<hx-foo checked>` | `elFoo.checked = {Boolean}`
 
 
+## Upgrade
+Browsers treat any unknown tags as a generic ["unknown" element](https://developer.mozilla.org/en-US/docs/Web/API/HTMLUnknownElement). Once the custom element registry is made aware that the element is a custom element, it will be upgraded to its custom behavior and appearance.
