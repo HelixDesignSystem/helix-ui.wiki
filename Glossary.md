@@ -4,6 +4,7 @@
 * [FOUC](#fouc)
 * [Interactive State](#interactive-state)
 * [Persistent State](#persistent-state)
+* [Upgrade](#upgrade)
 
 ## Autonomous Custom Element
 This is likely what folks are referring to when they say "custom element". Autonomous custom elements implement behavior "from scratch".
