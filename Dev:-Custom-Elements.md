@@ -162,3 +162,7 @@ _Example: `<hx-checkbox>`_
 </div>
 ```
 With the above markup, we can consistently style the appearance of the `div#control` element based on the state of the native checkbox input using sibling selectors (`input:checked + #control`). Combined with some default styling, the user will only see the styled control, but they'll be interacting with the native checkbox (win-win for accessibility, appearance, and behavior).
+
+# Reference
+
+* Why ShadowDOM is important for client-side libraries ([youtube](https://youtu.be/sK1ODp0nDbM?t=10m42s))
