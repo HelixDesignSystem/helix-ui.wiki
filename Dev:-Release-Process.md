@@ -1,7 +1,7 @@
 # TL;DR
 
 0. [`rm -rf dist/`](#cleanup-dist)
-1. [`git checkout -t -b release-{someversionnumber}`](#checkout-temporary-release-branch)
+1. [`git checkout -t -b release-{versionnumber}`](#checkout-temporary-release-branch)
 2. [`npm version {keyword}`](#bump-version)
 3. [`npm publish`](#publish-distributable-assets-to-npm)
 4. [`npm run ghpages`](#publish-documentation)
