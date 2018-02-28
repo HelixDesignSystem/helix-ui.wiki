@@ -1,11 +1,12 @@
 # TL;DR
 
-0. `rm -rf dist/`
-1. `git checkout release-{someversionnumber}`
-2. `npm version (major | minor | patch | premajor | preminor | prepatch | prerelease)`
-3. `npm publish`
-4. `npm run ghpages`
-5. Submit PR against `master` to update version number.
+0. [`rm -rf dist/`](#cleanup-dist)
+1. [`git checkout -t -b release-{someversionnumber}`](#checkout-temporary-release-branch)
+2. [`npm version {keyword}`](#bump-version)
+3. [`npm publish`](#publish-distributable-assets-to-npm)
+4. [`npm run ghpages`](#publish-documentation)
+5. [`git commit --amend`](#modify-default-version-bump-commit)
+6. Submit PR against `master`
 
 ## Cleanup Dist/
 npm will package up everything in `dist/` and publish to npmjs.org, so you want to make sure that it's as clean as possible. To do this, just remove the directory and `prepublish` will handle recompiling before things get sent to NPM.
@@ -61,3 +62,9 @@ Documentation is published separately from npm assets. This command can be run i
 ```bash
 npm run ghpages
 ```
+
+## Modify Default Version Bump Commit
+The default commit message used by `npm version` is lacking. It doesn't follow our commit message format, and it will also trigger a TravisCI build on push to origin.
+
+* `git commit --amend`
+* message should follow format: `chore(release): vX.Y.Z [skip ci]`
