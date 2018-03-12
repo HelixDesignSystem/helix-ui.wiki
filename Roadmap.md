@@ -14,17 +14,17 @@
 
 # Milestones
 
-## 0.0.x
-* Proof-of-concept (pre-CDN)
-* Lots of prototyping
-
-## 0.1.x
+## 0.1.0 (2017-08-25)
+* Proof-of-concept
 * CDN Distribution (pre-NPM)
-* Identifying best known methods
+* API very rough
 
-## 0.2.0
+## 0.2.0 (2018-01-31)
 * Basic NPM Distribution (pre-NPM+GitHub)
 * Numerous layout components!
+* API improving
+* some a11y being added
 
-## 0.3.0
+## 0.3.0 (2018-02-28)
 * Begin normalizing APIs, naming, etc.
+* more a11y being added
