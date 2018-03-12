@@ -13,6 +13,22 @@ To ensure maximum compatibility with 3rd party libraries, we must prefix all def
 **Javascript Class** | `HxUpperCamelCase` | `HxCheckbox`, `HxIcon`, etc.
 **CSS Class** | `.hxLowerCamelCase` | `.hxSuccess`, `.hxSpan-12`, `.hxFilled`, etc.
 
+#### Custom Element Names
+Based on observation, consumers find it more natural to type `<hx-parent-child>` rather than `<hx-parentchild>`.
+
+_Recommended:_
+```html
+<hx-parent>
+  <hx-parent-child>...</hx-parent-child>
+</hx-parent>
+```
+
+_Avoid:_
+```html
+<hx-parent>
+  <hx-parentchild>...</hx-parentchild>
+</hx-parent>
+```
 
 ### Use Spaces, Not Tabs
 For consistency, use spaces instead of tabs for indentation.
