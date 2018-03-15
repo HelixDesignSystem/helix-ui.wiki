@@ -32,6 +32,7 @@ TBD
 * [WebKit status](https://webkit.org/status/)
 * [@intenttoship](https://twitter.com/intenttoship)
   * features that browser devs intend to ship in the near future (i.e., they've begun developing said feature)
+* [[Microsoft Pseudo Elements|Ref:-Microsoft-Pseudo-Elements]]
 
 # Notable Updates
 * 2017-03-24: [Edge 15 adds CSS Custom Property support](https://blogs.windows.com/msedgedev/2017/03/24/css-custom-properties/#PXdSEbc4ytWlW3Gs.97)
