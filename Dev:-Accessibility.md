@@ -3,7 +3,7 @@
 > &mdash; Sir Tim Berners-Lee
 
 ## Disabilities
-When web developers hear the term "accessibility", they might equate this to "I need to make sure that my sites can be used by folks with disabilities." While this true, there's one assumption that needs to be clarified; **not all disabilities are permanent**.
+When web developers hear the term "accessibility", they might equate this to "I need to make sure that my sites can be used by folks with disabilities." While this true, there's one assumption that needs to be clarified; **not all disabilities are permanent**. By building a web site in an accessible way, not only do you improve the usability, but you also provide alternatives for users with _temporary_ disabilities to consume content.
 
 ### Permanent Disabilities
 There are many permanent disabilities to consider.
