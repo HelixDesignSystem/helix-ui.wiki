@@ -1,6 +1,34 @@
-Audience
------ |
-Contributors
+> The power of the Web is in its universality. Access by everyone regardless of disability is an essential aspect.
+> 
+> &mdash; Sir Tim Berners-Lee
+
+## Disabilities
+When web developers hear the term "accessibility", they might equate this to "I need to make sure that my sites can be used by folks with disabilities." While this true, there's one assumption that needs to be clarified; **not all disabilities are permanent**.
+
+### Permanent Disabilities
+There are many permanent disabilities to consider.
+
+*TODO: add details*
+
+
+### Temporary Disabilities
+Even able-bodied users with injuries or other temporary conditions can be classified as "disabled". 
+
+* Broken limbs affect motor skills.
+* Pupil dilation (e.g. induced by an optometrist) affects the ability to focus.
+* "Swimmer's Ear" affects hearing.
+* A cold or the flu can affect vision, hearing, and attention.
+* Alcohol intoxication can affect motor control, attention, and cognition.
+* Lack of sleep can affect vision, attention, motor control, and cognition.
+* etc.
+
+### Situational Impairments
+Among temporary disabilities, there are also situational (a.k.a. "environmental") impairments. These impairments occur when the environment around the user is suboptimal. For instance:
+
+* Users with tight schedules have little time to read verbose instructions.
+* Feeding a baby may leave a parent with only one free hand to use their device.
+* Watching a video in a noisy environment requires subtitles or a transcription to consume content.
+* Parents require a quiet/muted UI to avoid waking children during naps.
 
 ## The Three Tenets
 
