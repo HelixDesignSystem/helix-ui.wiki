@@ -6,7 +6,7 @@
 HelixUI should be built in a way that any component can be use in any web application. As such, you should avoid implementing any business logic (no API calls, no permission/authorization logic, no URLs, etc.) into new features.
 
 ### Semantic Versioning
-`<Major>.<Minor>.<Patch>[-<Revision>]` (as `YYYY.MM.DD-N`)
+`<Major>.<Minor>.<Patch>[-<Revision>]`
 * **Major**: Breaking Change
   * A developer **_will need to modify_** their application code to consume new APIs.
 * **Minor**: New Feature
