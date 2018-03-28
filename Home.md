@@ -1,6 +1,7 @@
 ## Contributing
 
 * [[Styleguide]] - documentation around how the source code should be styled.
+* [[Accessibility|Dev: Accessibility]]
 
 ### Generic Functionality
 HelixUI should be built in a way that any component can be use in any web application. As such, you should avoid implementing any business logic (no API calls, no permission/authorization logic, no URLs, etc.) into new features.
@@ -23,6 +24,7 @@ _NOTE: these should be moved to proper API docs at some point._
 
 * [[Position Utility|Dev: Positioning]]
 * [[Writing Documentation|Dev: Writing Documentation]]
+* [[Custom Layouts]]
 
 ### Bootstrap Theme
 The Helix theme of Bootstrap 3 was meant to be a stepping stone in the evolution of HelixUI. It has fallen out of sync with official Helix specifications. **We strongly recommend that consumers avoid using the Bootstrap theme.**
