@@ -23,3 +23,9 @@ _NOTE: these should be moved to proper API docs at some point._
 
 * [[Position Utility|Dev: Positioning]]
 * [[Writing Documentation|Dev: Writing Documentation]]
+
+### Bootstrap Theme
+The Helix theme of Bootstrap 3 was meant to be a stepping stone in the evolution of HelixUI. It has fallen out of sync with official Helix specifications. **We strongly recommend that consumers avoid using the Bootstrap theme.**
+
+* [Helix Bootstrap Theme (CDN)](https://2d2bf231b82dfe76fe36-fa12562cfe810d69bedcc36a0ac289ef.ssl.cf1.rackcdn.com/css/bootstrap.helix.css):  *DEPRECATED* - Will be removed from CDN shortly after release of HelixUI `v1.0.0`.
+
