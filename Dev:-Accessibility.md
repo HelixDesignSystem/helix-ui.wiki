@@ -18,8 +18,8 @@ Even able-bodied users with injuries or other temporary conditions can be classi
 * Pupil dilation (e.g. induced by an optometrist) affects the ability to focus.
 * "Swimmer's Ear" affects hearing.
 * A cold or the flu can affect vision, hearing, and attention.
-* Alcohol intoxication can affect motor control, attention, and cognition.
-* Lack of sleep can affect vision, attention, motor control, and cognition.
+* Alcoholic inebriation can affect vision, motor control, attention, and cognition.
+* Sleep deprivation can affect vision, motor control, attention, and cognition.
 * etc.
 
 ### Situational Impairments
