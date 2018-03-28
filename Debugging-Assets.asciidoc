@@ -1,4 +1,4 @@
-_TODO: add to contribution guide(s)_
+_TODO: add to Guides in component explorer documentation_
 
 ## Debugging Assets
 HelixUI provides uncompressed and compressed assets for use in your application.
