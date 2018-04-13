@@ -3,9 +3,9 @@
 0. [`rm -rf dist/`](#cleanup-dist)
 1. [`git checkout -t -b release-{versionnumber}`](#checkout-temporary-release-branch)
 2. [`npm version {keyword}`](#bump-version)
-3. [`npm publish`](#publish-distributable-assets-to-npm)
-4. [`npm run ghpages`](#publish-documentation)
-5. [`git commit --amend`](#modify-default-version-bump-commit)
+3. [`git commit --amend`](#modify-default-version-bump-commit)
+4. [`npm publish`](#publish-distributable-assets-to-npm)
+5. [`npm run ghpages`](#publish-documentation)
 6. Submit PR against `master`
 
 ## Cleanup Dist/
