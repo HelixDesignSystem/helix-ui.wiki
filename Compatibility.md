@@ -19,7 +19,7 @@ We target the following browsers for functionality of the HelixUI elements.
 * Web Components: [webcomponentsjs](https://github.com/webcomponents/webcomponentsjs)
 * Modern JavaScript: 
   * [polyfill.io](https://polyfill.io)*
-    * This dependency is being phased out in favor of a smaller explicit polyfill provided by HelixUI.
+    * This dependency is being phased out in favor of a smaller explicit polyfill provided by HelixUI. However, you can use the [source code](https://github.com/Financial-Times/polyfill-service/tree/master/packages/polyfill-library/polyfills) as a reference to add individual polyfills.
     * Some MDN articles provide polyfills for functionality (e.g. [Object.assign()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign#Polyfill))
 
 
