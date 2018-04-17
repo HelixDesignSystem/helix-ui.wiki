@@ -90,7 +90,7 @@ Use Properties and Attributes to get/set configurations of a custom element.
 * Attributes always consumed as Strings in the element definition.
   * You may have to coerce certain values to other native primitives.
 
-### Avoid complex primitives in HTML attributes
+## Avoid complex primitives in HTML attributes
 **TL;DR** - Use properties to configure with complex primitives.
 
 Attributes are always consumed as Strings in the element definition. You'll have to coerce certain values to other native primitives. 
@@ -100,26 +100,37 @@ While you might be able to serialize certain objects into JSON format, it is hig
 * it can be computationally expensive to serialize/deserialize objects
 * javascript references within objects will be lost in the serialization process
 
-### Use events to announce state change
-Emit custom events in `attributeChangedCallback()` to ensure maximum 
-compatibility with client-side frameworks. This provides "callback-like" logic 
-for event listeners in consuming applications.
+## Use events to announce state change
+Events provide "callback-like" logic for application logic to react to changes.
 
-### Use javascript properties to modify state
-Using functions to modify state adds unnecessary complexity to both implementation and consumption.
+* An event should be emitted whenever a user triggers a state change.
+* Emit custom events in `attributeChangedCallback()`
+  * This helps to ensure maximum compatibility with client-side frameworks and provides a consistent location for event emission. 
 
-_**Avoid**_
+## JavaScript Properties
+* A property should exist for _every HTML attribute_.
+  * If it can be configured in HTML, it should be configurable via JavaScript.
+* Do not create HTML attributes for every JavaScript property.
+  * Not everything that can be configured in JavaScript should be configurable in HTML attributes.
+  * Some properties may be impossible to configure via HTML attributes.
+
+### Configure State via Properties instead of Methods
+Using methods to modify state adds unnecessary complexity to both implementation and consumption.
+
+AVOID | RECOMMEND
+----- | -----
+`elReveal.open()` | `elReveal.open = true;`
+`elReveal.close()` | `elReveal.open = false;`
+`elReveal.toggle()` | `elReveal.open = !elReveal.open;`
+
+### JavaScript Methods
+> If a user can do it, I should be able to do the same via JavaScript.
+
+Define public methods for any functionality that a user can trigger.
+
+_Example_
 ```javascript
-elReveal.open();
-elReveal.close();
-elReveal.toggle();
-```
-
-_**Recommended**_
-```javascript
-elReveal.open = true;
-elReveal.open = false;
-elReveal.open = !elReveal.open;
+elSearch.clear() // same as user clicking "X" to clear the value
 ```
 
 
