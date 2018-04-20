@@ -6,43 +6,57 @@ Contributors
 You have access to modern JavaScript language features, because we use 
 webpack/rollup + babel to compile assets to ES2015/ES5 syntax.
 
+# ESLint
 
+## Using ESLint
 
-## Avoiding Errors
+ESLint is a tool for identifying and reporting on patterns found in ECMAScript/JavaScript code, with the goal of making code more consistent and avoiding bugs.
 
-### Bitwise Operators
+```shell
+# install 
+yarn install
+
+# check everything in the helix project
+yarn run lint
+```
+
+## Rules
+
+### Avoiding Errors
+
+#### Bitwise Operators
 Never use bitwise operators.
 ([no-bitwise](https://eslint.org/docs/rules/no-bitwise))
 
-### Semicolons
+#### Semicolons
 Never exclude optional semicolons.
 ([semi](https://eslint.org/docs/rules/semi))
 
-### Variable Hoisting
+#### Variable Hoisting
 Never depend on variable hoisting.
 ([no-use-before-define](https://eslint.org/docs/rules/no-use-before-define))
 
-### Function Hoisting
+#### Function Hoisting
 Function hoisting is allowed (and also necessary for custom element class definitions).
 
-### Nesting Depth
+#### Nesting Depth
 Code should not be nested more than 3 levels. This reduces the possibility that 
 logic would exceed maximum cyclomatic complexity.
 ([max-depth](https://eslint.org/docs/rules/max-depth))
 
 
 
-## Naming Conventions
+### Naming Conventions
 
-### Constants
+#### Constants
 Constants should be named using `UPPERCASE_SNAKE_CASE` format.
 
-### lowerCamelCase Member Names
+#### lowerCamelCase Member Names
 Variables, properties, and non-constructor functions should be named using
 `lowerCamelCase` format.
 ([camelcase](https://eslint.org/docs/rules/camelcase))
 
-### Private Member Names
+#### Private Member Names
 Private members should be named with an underscore prefix to denote that they
 are meant only to be used internally.
 
@@ -58,29 +72,29 @@ this.doSomething = function () { /* ... */ }
 this.elFoo = document.getElementById('foo');
 ```
 
-### Capitalized Constructors
+#### Capitalized Constructors
 Contructor functions and ES6 classes should be named using `UpperCamelCase` format.
 ([new-cap](https://eslint.org/docs/rules/new-cap))
 
 
 
-## Stylistic Conventions
+### Stylistic Conventions
 
-### Indentation
+#### Indentation
 * Use 4 spaces per indentation. **Never use tabs.**
 * Always indent `case` statements inside `switch` logic.
 
 ([indent](https://eslint.org/docs/rules/indent))
 
-### Line Length
+#### Line Length
 Line length should not exceed 120 characters.
 However, it is highly recommended that line length not exceed 80 characters.
 ([max-len](https://eslint.org/docs/rules/max-len))
 
-### One True Brace Style
+#### One True Brace Style
 Follow the one true brace style ([1TBS](https://en.wikipedia.org/wiki/Indentation_style#Variant:_1TBS_(OTBS)))
 
-### Strings
+#### Strings
 * Use **single-quoted strings** for simple values.
 * Use **template literals** (backtick strings) for complex values.
   * Multi-line strings
@@ -107,38 +121,38 @@ return 'mix-quoted strings with ' + variable + " injection";
 return `Simple value template literal`;
 ```
 
-### Space Inside Parens
+#### Space Inside Parens
 Never add space around inside of parens.
 ([space-in-parens](https://eslint.org/docs/rules/space-in-parens))
 
-### Space Before Function Paren
+#### Space Before Function Paren
 Always add a space before function paren.
 ([space-before-function-paren](https://eslint.org/docs/rules/space-before-function-paren))
 
-### Space Around Infix Operators
+#### Space Around Infix Operators
 Always add space around infix operators.
 ([space-infix-ops](https://eslint.org/docs/rules/space-infix-ops))
 
-### Space Around Keywords
+#### Space Around Keywords
 Always add space around keywords.
 ([keyword-spacing](https://eslint.org/docs/rules/keyword-spacing))
 
-### Space Around Unary Operators
+#### Space Around Unary Operators
 Always add space around unary operators.
 ([space-unary-ops](https://eslint.org/docs/rules/space-unary-ops))
 
-### Space Inside Curly Braces
+#### Space Inside Curly Braces
 Always add space around inside of curly braces.
 ([object-curly-spacing](https://eslint.org/docs/rules/object-curly-spacing))
 
-### Max Consecutive Blank Lines
+#### Max Consecutive Blank Lines
 No more than one blank line between statements.
 ([no-multiple-empty-lines](https://eslint.org/docs/rules/no-multiple-empty-lines))
 
-### Dangling Comma
+#### Dangling Comma
 Always add dangling comma after last array item and last object property.
 ([comma-dangle](https://eslint.org/docs/rules/comma-style))
 
-### Comma Style
+#### Comma Style
 Never use leading commas in lists and objects. Always use trailing commas.
 ([comma-style](https://eslint.org/docs/rules/comma-style))
