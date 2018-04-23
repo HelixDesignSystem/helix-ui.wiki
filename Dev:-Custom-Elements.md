@@ -5,6 +5,11 @@ Contributors
 # Getting Started
 Please review ["Building Components"](https://developers.google.com/web/fundamentals/web-components/) from Google.
 
+# When to create a Custom Element
+
+_TODO: Add flowchart_
+
+Custom elements should only be created if you need to add behavior to an element (emit events, automatically apply ARIA attributes, etc.). If you do not need to add behavior, use a built-in, semantic HTML element. If no semantic HTML elements fit your need, use `<div>` for blocks and `<span>` for inline elements.
 
 # Appearance and Styling
 Theming should be handled in `helix-ui.css`, either via custom properties or direct element styling. This keeps branding in an easily replaceable stylesheet.
