@@ -1,3 +1,8 @@
+Audience
+----- |
+Consumers
+
+
 **WARNING:** Building custom layouts should be the exception, not the norm. 
 
 * If you think that HelixUI is missing a useful layout, please reach out to us in the `#helix` channel on Slack. 
