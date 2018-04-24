@@ -32,9 +32,10 @@ _Will not take effect until `v1.0.0` is released._
 
 # Deprecation Strategy
 
+* Deprecated items will not gain new functionality; they'll only receive bug fixes.
 * All deprecations will remain in HelixUI for 1 major release. 
   * _allows for 12-24 months of advanced notice to consuming developers_
-* Deprecated items will not gain new features (bug fixes only).
+
 
 Deprecate In | Remove In
 ----- | -----
