@@ -1,7 +1,8 @@
-# Demos
 Audience
 ----- |
-Consumers
+Contributors
+
+# Demos
 
 Demos with code snippets are a useful way of communicating how to apply a concept to a user's application. As such, here are some guidelines when creating these demos.
 
