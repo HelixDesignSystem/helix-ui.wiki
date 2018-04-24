@@ -21,7 +21,7 @@ In order to release at a speed that is required by outside developers and to red
 ## Major Release
 _Will not take effect until `v1.0.0` is released._
 
-* **WHEN**: 1st Wednesday of the last Q2 sprint
+* **WHEN**: 1st Wednesday of the first Q3 sprint
 * **WHAT**
   * **API Changes**: updates that break pre-existing functionality
     * _consuming developers will need to update their applications_
