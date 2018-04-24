@@ -1,6 +1,6 @@
 Audience
 ----- |
-Everyone
+Mixed
 
 Information about various compatibility issues, workarounds, and updates.
 
