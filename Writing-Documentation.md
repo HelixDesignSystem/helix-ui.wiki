@@ -2,46 +2,68 @@ Audience
 ----- |
 Contributors
 
-# Demos
+# Documentation
+Documentation should guide a consumer through the steps needed to implement a
+component in their application. The ideal path should navigate through documentation
+that increases in complexity, so that the easiest path is reached as soon as possible.
 
-Demos with code snippets are a useful way of communicating how to apply a concept to a user's application. As such, here are some guidelines when creating these demos.
+## Snippets
+A consumer should be able to copy and paste a snippet into their own application
+with little to no modification.
 
-## Avoid content that is not provided by HelixUI
-Snippets should contain _code that a user can **copy &amp; paste** into their own code_.
+**_RECOMMEND_**
+1. Short, focused snippets
+2. Use native HTML elements
+3. Use HelixUI-defined elements
+4. Use HelixUI-defined class names
+5. Function placeholders, with instruction to define in consumer's application
 
-* If you have to use content that isn't provided by HelixUI, make sure to point it out in the documentation.
+**_AVOID_**
+1. Avoid long, complex snippets
+2. Avoid using assets defined in a 3rd party library.
+    * e.g., Bootstrap class names
+3. Function placeholders without further instruction
 
-## Cross-Link Between Related Components
-Components that are commonly used with one another may be cross-linked to aid in discovery.
+## Components vs Elements
 
-**DO**
-* Link to Grid from Layouts (and vice versa)
-* Link to Box from Layouts (and vice versa)
-* etc.
+### Component
+A component is a collection of elements that contribute to a larger set of behaviors.
 
-**DON'T _(confusing)_**
-* Link to Grid from Icons
+**_RECOMMEND_**
+1. Static examples of the component in various states
+2. Interactive demos (optional)
+3. Cross-link between related components to aid discovery.
+    * e.g., from Grid to Layout (and vice versa)
+4. Cross-link to elements used in a component
+    * e.g., from Tabs to `<hx-tabset>`
 
-## Cross-Link Between Related Custom Elements
-Custom elements that are commonly used with one another (usually within the same component) should be cross-linked to aid in discovery.
+**_AVOID_**
+1. Do not cross-link to unrelated elements
+    * e.g., from `Icons` to `<hx-tabset>`
+2. Do not cross-link to unrelated components
+    * e.g., from `Icons` to `Grid`
 
-**DO**
-* Link to `<hx-panel>` from `<hx-panel-head>` (and vice versa)
-* Link to `<hx-panel-body>` from `<hx-panel-head>` (and vice versa)
-* etc.
+### Element
+An element is an isolated unit that is often used in combination with other 
+elements to provide more complex behavior.
 
-**DON'T _(confusing)_**
-* Link to `<hx-panel>` from `<hx-tooltip>` (or vice versa)
+**_RECOMMEND_**
+1. Document element metadata (parents, children, events, etc.)
+2. Document element attributes
+3. Document element properties
+    * Every attribute should have an associated property.
+4. Cross-link between related elements
+    * e.g., from `<hx-tabset>` to `<hx-tablist>`
+4. Cross-link to components the element helps compose.
+    * e.g., from `<hx-tabset>` to `Tabs`
 
-## Cross-Link Between Custom Elements and Components
-* Components should only link to custom elements that make up the component.
-* Custom elements should only link to components that they are a part of.
-
-**DO**
-* Link to Panels component from `<hx-panel>` element.
-* Link to `<hx-panel>` element from Panels component.
-* etc.
-
-**DON'T _(confusing)_**
-* Link to Box component from `<hx-panel>` element.
-* Link to `<hx-panel>` element from Box component.
+**_AVOID_**
+1. No interactive examples
+2. No empty elements
+    * Do not define or document elements lacking behavior.
+3. Do not reflect every property as an attribute.
+    * Not every property can be configured via attributes.
+4. Do not cross-link between unrelated elements
+    * e.g., from `<hx-tabset>` to `<hx-tooltip>`
+5. Do not cross-link to unrelated components
+    * e.g., from `<hx-tabset>` to `Box`
