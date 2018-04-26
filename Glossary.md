@@ -49,8 +49,8 @@ customElements.define('my-element', MyElement);
 ```
 
 ## Disabled
-Contrary to [inert](#inert) elements, disabled elements not only prevent
-interactive states, but they also prevent background functionality.
+Similar to [inert](#inert) elements, disabled elements prevent interactive states.
+However, disabled elements also prevent background functionality.
 
 
 ## FOUC
