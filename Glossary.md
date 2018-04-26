@@ -6,7 +6,9 @@ Mixed
 * [Autonomous Custom Element](#autonomous-custom-element)
 * [Customized Built-in Element](#customized-built-in-element)
 * [Custom Element Registry](#custom-element-registry)
+* [Disabled](#disabled)
 * [FOUC](#fouc)
+* [Inert](#inert)
 * [Interactive State](#interactive-state)
 * [Persistent State](#persistent-state)
 * [Upgrade](#upgrade)
@@ -46,8 +48,22 @@ class MyElement extends HTMLElement {
 customElements.define('my-element', MyElement);
 ```
 
+## Disabled
+Contrary to [inert](#inert) elements, disabled elements not only prevent
+interactive states, but they also prevent background functionality.
+
+
 ## FOUC
 "Flash of Unstyled Content" - Before custom elements are upgraded, they have very basic styles applied to them (typically styled as inline elements with no frills). After upgrade, an element's style is fully defined and all should be well. Before upgrading, the browser displays a flash of unstyled content.
+
+## Inert
+Inert elements prevent interactive states (i.e., can't be focused, clicked, etc.), 
+but background functionality may still continue to run (e.g., listening for 
+events, polling an API for data, etc.).
+
+Inert elements are commonly associated with modal dialogs, because elements in the
+background should be made inert, per 
+[WAI-ARIA guidelines](https://www.w3.org/TR/wai-aria-practices/#dialog_modal).
 
 ## Interactive State
 
