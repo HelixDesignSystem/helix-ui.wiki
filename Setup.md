@@ -1,5 +1,17 @@
 # Setting up your Development Environment
 
+## Prerequisites
+
+1. Install a Node version manager
+    * [`nodenv`](https://github.com/nodenv/nodenv#installation) (recommended)
+    * [`nvm`](https://github.com/creationix/nvm#installation)
+2. Install Node
+    * From the root of the project, run...
+        * **nodenv**: `nodenv install`
+        * **nvm**: `nvm install $(cat .node-version)`
+3. [Install `yarn`](https://yarnpkg.com/en/docs/install)
+
+
 ## Testing Requirements
 1. **wget**
     * [Mac](https://stackoverflow.com/questions/33886917/how-to-install-wget-in-macos-capitan-sierra)
