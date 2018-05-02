@@ -2,20 +2,10 @@ Audience
 ----- |
 Contributors
 
+## Prerequisites
+Please make sure you [[install the necessary requirements|Setup#testing-requirements]] before continuing.
 
-
-## Visual Regression Testing
-
-### System Requirements
-
-1. **wget**
-    * [Mac](https://stackoverflow.com/questions/33886917/how-to-install-wget-in-macos-capitan-sierra)
-    * [CentOS](https://www.centos.org/forums/viewtopic.php?t=1151)
-2. **java**
-    * [Mac](https://gist.github.com/JeOam/a926dbb5145c4d0789c1)
-    * [CentOS](https://gist.github.com/rjurney/7c855a0afa48777755d2)
-
-# TL;DR
+## Quick Start
 
 **Set up**
 
@@ -68,6 +58,8 @@ Follow the prompts to include your personal access token, as well as your target
 This concludes the summary of running tests in helix. For a more in-depth view of the above, continue reading!
 
 ---------------------
+
+## Visual Regression
 
 ### Introduction
 
