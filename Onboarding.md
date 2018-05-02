@@ -2,16 +2,17 @@
 
 This guide should help folks who wish to contribute to HelixUI.
 
-## Development Environment
-Get your computer set up to help contribute.
+## Setup
+Install the necessary dependencies to start contributing.
 
-* Node Version Manager
-    * `nodenv` (recommended) or `nvm`
-    * Node 8 (see `.node-version`)
-* `yarn`
-* `wget` (testing)
-* `java` (testing)
+_**Quick Start**_
 
+1. [install yarn](https://yarnpkg.com/en/docs/install)
+2. [[install test dependencies|Setup#testing-requirements]]
+3. `yarn install` to install project dependencies
+4. `yarn start` to begin working
+
+[[Read more about setting up your development environment|Setup]]
 
 
 ## Tech Stack
@@ -83,7 +84,7 @@ When contributing to HelixUI, try to follow the three tenets.
 2. Make it pretty
 3. Make sure the pretty didn't break accessibility
 
-[Read more about accessibility]()
+[[Read more about accessibility|Accessibility]]
 
 ### Compatibility Guidelines
 Even though we strive to remain platform-agnostic, we should also build functionality in a way that provides the least resistance to a consumer's technology stack. The frameworks we aim for the most compatibility are:
