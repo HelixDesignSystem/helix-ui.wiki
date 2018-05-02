@@ -2,6 +2,13 @@ Audience
 ----- |
 Contributors
 
+Web Component technologies provide a standard interface to encapsulate style, structure, and behavior with custom HTML elements. Web Components are comprised of 4 standard technologies.
+
+1. HTML Templates
+2. Custom Elements
+3. Shadow DOM
+4. HTML Imports* _(unused by HelixUI)_
+
 # Getting Started
 Please review ["Building Components"](https://developers.google.com/web/fundamentals/web-components/) from Google.
 
