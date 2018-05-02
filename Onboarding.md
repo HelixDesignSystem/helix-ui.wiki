@@ -31,7 +31,13 @@ HelixUI targets support for the following browsers:
 
 
 ### Polyfills
-* Polyfills (webcomponentsjs, ShadyCSS, ShadyDOM, `helix-ui.polyfills.js`)
+* Web Components
+  * [webcomponentsjs](https://github.com/webcomponents/webcomponentsjs)
+    * ShadyCSS
+    * ShadyDOM
+* Platform / Modern JavaScript
+  * [polyfill.io](https://polyfill.io)*
+    * This dependency is being phased out in favor of a smaller explicit polyfill provided by HelixUI. However, you can use the [source code](https://github.com/Financial-Times/polyfill-service/tree/master/packages/polyfill-library/polyfills) as a reference to add individual polyfills.
 
 ### Web Components
 Web Component technologies provide a standard interface to encapsulate style, structure, and behavior with custom HTML elements. Web Components are comprised of 4 standard technologies.
