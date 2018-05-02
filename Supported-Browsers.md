@@ -1,4 +1,4 @@
-This guide should provide details about browser quirks and workarounds.
+This guide provides details about browser quirks and workarounds.
 
 ## Internet Explorer 11
 TBD: [See Issue #112](https://github.com/rackerlabs/helix-ui/issues/112)
