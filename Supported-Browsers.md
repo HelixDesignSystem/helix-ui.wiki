@@ -1,5 +1,11 @@
 This guide provides details about browser quirks and workarounds.
 
+* [IE11](#internet-explorer-11)
+* [Edge](#microsoft-edge)
+* [Firefox](#mozilla-firefox)
+* [Safari](#apple-safari)
+* [Chrome](#google-chrome)
+
 ## Internet Explorer 11
 TBD: [See Issue #112](https://github.com/rackerlabs/helix-ui/issues/112)
 
