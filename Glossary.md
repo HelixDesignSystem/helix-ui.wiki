@@ -2,7 +2,7 @@ Audience
 ----- |
 Mixed
 
-
+* [Anchor](#anchor)
 * [Autonomous Custom Element](#autonomous-custom-element)
 * [Customized Built-in Element](#customized-built-in-element)
 * [Custom Element Registry](#custom-element-registry)
@@ -10,8 +10,12 @@ Mixed
 * [FOUC](#fouc)
 * [Inert](#inert)
 * [Interactive State](#interactive-state)
+* [Link](#link)
 * [Persistent State](#persistent-state)
 * [Upgrade](#upgrade)
+
+## Anchor
+An anchor (`<a>`) can be used to define an anchor point in an HTML document. Without the `href` attribute, an anchor behaves like a normal inline element. An anchor is not added to the tab focus order.
 
 ## Autonomous Custom Element
 This is likely what folks are referring to when they say "custom element". Autonomous custom elements implement behavior "from scratch".
@@ -78,6 +82,9 @@ State | Selector | Events
 **Hovered** | `:hover` | `mouseover`, etc.
 **Pressed** | `:active` | `mousedown`, `keydown`, `touchstart`, etc.
 
+
+## Link
+(a.k.a. "Hyperlink") A link is an [anchor](#anchor) with an `href` attribute (`<a href="..."></a>`). A link is automatically added to the tab focus order by browsers.
 
 ## Persistent State
 Persistent states exist without user interaction. These states typically are configured through HTML attributes. Sometimes it makes sense to apply an associated JavaScript property to the element, as well.
