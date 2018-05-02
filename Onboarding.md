@@ -12,7 +12,7 @@ _**Quick Start**_
 3. `yarn install` to install project dependencies
 4. `yarn start` to begin working
 
-[[Read more about setting up your development environment|Setup]]
+[[Read the Setup guide|Setup]]
 
 
 ## Tech Stack
@@ -27,7 +27,7 @@ HelixUI targets support for the following browsers:
 * Latest [Firefox](https://platform-status.mozilla.org/)
 * Latest [Safari](https://developer.apple.com/library/content/releasenotes/General/WhatsNewInSafari/Introduction/Introduction.html)
 
-[Read more about supported browsers]()
+[[Read the Supported Browsers guide|Supported Browsers]]
 
 
 ### Polyfills
@@ -47,32 +47,18 @@ Web Component technologies provide a standard interface to encapsulate style, st
 3. Shadow DOM
 4. HTML Imports* _(unused by HelixUI)_
 
-
-[Read more about Web Components]()
+[[Read the Web Components guide|Web Components]]
 
 ### Testing
 What good is writing code if you can't verify it works?
 
-[Read more about testing]()
+[[Read the Testing guide|Testing]]
 
 
-## Standards
+## Styleguide
 Standards to follow when writing code.
 
-### Common Standards
-* Naming Conventions
-* Spaces, not Tabs
-* Line Length
-
-### CSS Standards
-* _TODO:_ investigate implementing [lesshint](https://github.com/lesshint/lesshint)
-
-
-### HTML Standards
-* _TODO:_ Investigate HTML Linting options
-
-### JavaScript Standards
-* Enforced by [ESLint](https://eslint.org/docs/rules/)
+[[Read the Styleguide|Styleguide]]
 
 
 ## Guides
@@ -90,7 +76,7 @@ When contributing to HelixUI, try to follow the three tenets.
 2. Make it pretty
 3. Make sure the pretty didn't break accessibility
 
-[[Read more about accessibility|Accessibility]]
+[[Read the Accessibility guide|Accessibility]]
 
 ### Compatibility Guidelines
 Even though we strive to remain platform-agnostic, we should also build functionality in a way that provides the least resistance to a consumer's technology stack. The frameworks we aim for the most compatibility are:
@@ -100,9 +86,7 @@ Even though we strive to remain platform-agnostic, we should also build function
 3. Angular 1.x
 4. VueJS 2.x
 
-[Read more about compatibility]()
-
-### Writing Documentation
+[[Read the Framework Compatibility guide|Framework Compatibility]]
 
 
 ## Resources
