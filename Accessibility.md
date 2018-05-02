@@ -2,13 +2,12 @@ Audience
 ----- |
 Contributors
 
+Approximately 20% of the world's population has at least one disability; that's roughly 1.5 billion people! In 2017, 814 lawsuits were filed in the United States against companies that neglected to consider this population when developing their products. With stats like these, it's no wonder why accessibility is a hot topic.
 
-> The power of the Web is in its universality. Access by everyone regardless of disability is an essential aspect.
-> 
-> &mdash; Sir Tim Berners-Lee
+## Concepts
 
-## Disabilities
-When web developers hear the term "accessibility", they might equate this to "I need to make sure that my sites can be used by folks with disabilities." While this true, there's one assumption that needs to be clarified; **not all disabilities are permanent**. By building a web site in an accessible way, not only do you improve the usability, but you also provide alternatives for users with _temporary_ disabilities to consume content.
+### Disabilities
+When web developers hear the term "accessibility", they might equate this to "I need to make sure that my products can be used by folks with disabilities." While this true, there's one assumption that needs to be clarified; **not all disabilities are permanent**. By building a web site in an accessible way, not only do you improve the usability, but you also provide alternatives for users with _temporary_ disabilities to consume content.
 
 ### Permanent Disabilities
 There are many permanent disabilities to consider.
@@ -35,25 +34,14 @@ Among temporary disabilities, there are also situational (a.k.a. "environmental"
 * Watching a video in a noisy environment requires subtitles or a transcription to consume content.
 * Parents require a quiet/muted UI to avoid waking children during naps.
 
-## The Three Tenets
-
-1. Make it accessible
-2. Make it pretty
-3. Make sure the pretty didn't break accessibility
-
-
-## Resources
-* [WAI-ARIA Authoring Practices (W3C)](https://www.w3.org/TR/wai-aria-practices/)
-* [ARIA Techniques (MDN)](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques)
-* [Web Component Checklist (The Paciello Group)](https://www.paciellogroup.com/blog/2014/09/web-components-punch-list/)
-
-## Language
+## Techniques
+### Language
 The absolute first thing you should define is the `lang` HTML attribute on the `<html>` tag. This attribute provides configuration of screen readers to read content in the appropriate accent and pronunciation (aiding in accessibility).
 
-## Custom Keyboard Interaction
+### Custom Keyboard Interaction
 There are two pieces to keyboard interaction: Navigation and Activation.
 
-### Keyboard Navigation
+#### Keyboard Navigation
 Keyboard navigation is added via the `tabindex` HTML attribute, if the element doesn't have native tab ordering (see [Native Focusable Elements](#native-focusable-elements)).
 
 value | result
@@ -69,10 +57,10 @@ The following CSS should be applied to prevent the visual focus outline for item
 }
 ```
 
-### Keyboard Activation
+#### Keyboard Activation
 For activation functionality (interacting with elements on the page), the "Enter" and "Spacebar" keys should trigger the same functionality as a mouse click. This applies to most interactions, but not all. Use your best judgement.
 
-## Screen Readers
+### Screen Readers
 The following attributes are necessary to add proper screen reader support.
 
 property | description
@@ -82,7 +70,7 @@ property | description
 `aria-labeled-by` | Points to one or more elements that describe the current element.
 
 
-## Native Focusable Elements
+### Native Focusable Elements
 * Buttons (`<button>`, `<input type="button">`)
 * Inputs (`<input>`, `<textarea>`)
 * Links (`<a href="...">`)
@@ -94,7 +82,7 @@ Link | Anchor
 `<a href="#deep-link">Deep Link</a>` | `<a id="deep-link"></a>`
 Receives focus in tab order. | No focus given.
 
-## Configuring Mac for Keyboard Navigation
-Certain browsers use the Mac system settings to apply keyboard navigation accessibility. To enable full keyboard navigation, enable the Keyboard setting shown in the image below.
-
-[[https://github.com/rackerlabs/helix-ui/blob/wiki-assets/MacOS-Keyboard-a11y.png|alt=MacOS keyboard settings]]
+## Resources
+* [WAI-ARIA Authoring Practices (W3C)](https://www.w3.org/TR/wai-aria-practices/)
+* [ARIA Techniques (MDN)](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques)
+* [Web Component Checklist (The Paciello Group)](https://www.paciellogroup.com/blog/2014/09/web-components-punch-list/)
