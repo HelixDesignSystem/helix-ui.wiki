@@ -1,8 +1,17 @@
-Audience
------ |
-Contributors
+> The power of the Web is in its universality. Access by everyone regardless of disability is an essential aspect.
+> 
+> — Sir Tim Berners-Lee
+
+# Accessibility Guidelines
 
 Approximately 20% of the world's population has at least one disability; that's roughly 1.5 billion people! In 2017, 814 lawsuits were filed in the United States against companies that neglected to consider this population when developing their products. With stats like these, it's no wonder why accessibility is a hot topic.
+
+## The Three Tenets
+When contributing to HelixUI, try to follow the three tenets.
+
+1. Make it accessible
+2. Make it pretty
+3. Make sure the pretty didn't break accessibility
 
 ## Concepts
 
