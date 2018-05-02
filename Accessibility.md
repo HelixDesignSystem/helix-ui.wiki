@@ -73,9 +73,7 @@ property | description
 ### Native Focusable Elements
 * Buttons (`<button>`, `<input type="button">`)
 * Inputs (`<input>`, `<textarea>`)
-* Links (`<a href="...">`)
-  * **Must have `[href]` to be a _link_**
-  * Without `[href]` it's an _anchor_ and does not received focus in tab order.
+* [[Links|Glossary#link]] (`<a href="...">`)
 
 Link | Anchor
 ----- | -----
