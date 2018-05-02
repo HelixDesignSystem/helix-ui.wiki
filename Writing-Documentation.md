@@ -5,7 +5,7 @@ Contributors
 # Documentation
 Documentation should guide a consumer through the steps needed to implement a
 component in their application. The ideal path should navigate through documentation
-that increases in complexity, so that the easiest path is reached as soon as possible.
+that increases in complexity, so that the simplest path is reached as early as possible.
 
 ## Snippets
 A consumer should be able to copy and paste a snippet into their own application
