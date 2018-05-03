@@ -1,9 +1,7 @@
-Audience
------ |
-Contributors
+**!! IN PROGRESS !!**
+
 
 ## Standards
-**draft**
 - [ ] TODO: separate each bullet point into its own section
 
 * 2 spaces per indent. No tabs.
