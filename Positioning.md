@@ -1,3 +1,5 @@
+**TODO: Move "position" section to "Resources > Positioning" in component explorer docs**
+
 Audience
 ----- |
 Mixed
