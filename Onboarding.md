@@ -1,96 +1,48 @@
-**!! DRAFT !!**
+Thank you for your interest in contributing to HelixUI. Below you should find everything you need to get started.
 
-This guide should help folks who wish to contribute to HelixUI.
+*NOTE:* It is highly recommended that you read the sections in order, so that you have what you 
 
 ## Setup
-Install the necessary dependencies to start contributing.
+**REQUIRED** -- Install the necessary dependencies to get your local development environment up and running.
 
-_**Quick Start**_
-
+_Quick Start:_
 1. [install yarn](https://yarnpkg.com/en/docs/install)
 2. [[install test dependencies|Setup#testing-requirements]]
 3. `yarn install` to install project dependencies
 4. `yarn start` to begin working
 
-[[Read the Setup guide|Setup]]
+[[Read the Setup guide|Setup]] for more advanced setup instructions.
 
 
 ## Tech Stack
-Get familiar with the technologies used to build assets.
+**REQUIRED** -- Learn about the technologies and the project setup to understand how HelixUI works.
 
-### Supported Browsers
-HelixUI targets support for the following browsers:
-
-* IE11
-* Latest [Microsoft Edge](https://developer.microsoft.com/en-us/microsoft-edge/platform/status/)
-* Latest [Google Chrome](https://www.chromestatus.com/)
-* Latest [Firefox](https://platform-status.mozilla.org/)
-* Latest [Safari](https://developer.apple.com/library/content/releasenotes/General/WhatsNewInSafari/Introduction/Introduction.html)
-
-[[Read the Supported Browsers guide|Supported Browsers]]
+* [[Web Components]]
+* [[Testing]]
 
 
-### Polyfills
-* Web Components
-  * [webcomponentsjs](https://github.com/webcomponents/webcomponentsjs)
-    * ShadyCSS
-    * ShadyDOM
-* Platform / Modern JavaScript
-  * [polyfill.io](https://polyfill.io)*
-    * This dependency is being phased out in favor of a smaller explicit polyfill provided by HelixUI. However, you can use the [source code](https://github.com/Financial-Times/polyfill-service/tree/master/packages/polyfill-library/polyfills) as a reference to add individual polyfills.
+## Standards
+**REQUIRED** -- Follow these rules when writing code.
 
-### Web Components
-Web Component technologies provide a standard interface to encapsulate style, structure, and behavior with custom HTML elements. Web Components are comprised of 4 standard technologies.
-
-1. HTML Templates
-2. Custom Elements
-3. Shadow DOM
-4. HTML Imports* _(unused by HelixUI)_
-
-[[Read the Web Components guide|Web Components]]
-
-### Testing
-What good is writing code if you can't verify it works?
-
-[[Read the Testing guide|Testing]]
-
-
-## Styleguide
-Standards to follow when writing code.
-
-[[Read the Styleguide|Styleguide]]
+* [[Styleguide]]
+  * [[Common Standards|Styleguide#common-standards]]
+  * [[CSS Styleguide]]
+  * [[HTML Styleguide]]
+  * [[JavaScript Styleguide]]
+  * [[Documentation Styleguide]]
 
 
 ## Guides
-Concepts to familiarize.
+**Recommended** -- Learning about these topics will help you create higher quality content and gain a deeper understanding of web development concepts.
 
-### Accessibility Guidelines
-
-> The power of the Web is in its universality. Access by everyone regardless of disability is an essential aspect.
-> 
-> — Sir Tim Berners-Lee
-
-When contributing to HelixUI, try to follow the three tenets.
-
-1. Make it accessible
-2. Make it pretty
-3. Make sure the pretty didn't break accessibility
-
-[[Read the Accessibility guide|Accessibility]]
-
-### Compatibility Guidelines
-Even though we strive to remain platform-agnostic, we should also build functionality in a way that provides the least resistance to a consumer's technology stack. The frameworks we aim for the most compatibility are:
-
-1. Vanilla HTML (i.e., no framework)
-2. React 15+
-3. Angular 1.x
-4. VueJS 2.x
-
-[[Read the Framework Compatibility guide|Framework Compatibility]]
-
+* [[Accessibility]]
+* [[Framework Compatibility]]
+* [[Glossary]]
+* [[Polyfills]]
+* [[Supported Browsers]]
 
 ## Resources
-Additional resources to help with development.
+**Recommended** -- Below are some additional resources that will help you gain higher mastery of concepts, techniques, and technologies documented in this wiki.
 
 * [@intenttoship](https://twitter.com/intenttoship) - Announcements for features that browser manufacturers intend to ship
 * [WebKit Status](https://webkit.org/status/) - Rendering engine used by Safari.
