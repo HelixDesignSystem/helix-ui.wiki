@@ -18,7 +18,9 @@ _Quick Start:_
 **REQUIRED** -- Learn how HelixUI works.
 
 * [[Web Components]]
+* [[Nunjucks]]
 * [[Testing]]
+* [[Release Process]]
 
 
 ## Standards
