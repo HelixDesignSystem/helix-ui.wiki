@@ -1,8 +1,3 @@
-Audience
------ |
-Contributors
-
-
 ## Contributing
 
 * [[Styleguide]] - documentation around how the source code should be styled.
