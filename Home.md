@@ -1,4 +1,13 @@
+* [Setup](#setup)
+* [Tech Stack](#tech-stack)
+* [Licensing](#licensing)
+* [Standards](#standards)
+* [Guides](#guides)
+* [Resources](#resources)
+
+-----
 Thank you for your interest in contributing to HelixUI. Below you should find everything you need to get started.
+
 
 ## Setup
 **REQUIRED** -- Install the necessary dependencies to get your local development environment up and running.
@@ -22,6 +31,15 @@ _Quick Start:_
 * [[Testing]]
 * [[Release Process]]
 
+## Licensing
+**REQUIRED** -- Understand legal stuff.
+
+Given that HelixUI is an open source project, there are two main rules to follow:
+
+1. Contributions must be compatible with the [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0) license. 
+2. Contributions must not contain any information that is confidential to Rackspace or its customers.
+
+Pull requests that violate either of these rules will not be accepted.
 
 ## Standards
 **REQUIRED** -- Follow these rules when writing code.
