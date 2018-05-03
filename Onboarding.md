@@ -4,6 +4,8 @@ Thank you for your interest in contributing to HelixUI. Below you should find ev
 **REQUIRED** -- Install the necessary dependencies to get your local development environment up and running.
 
 _Quick Start:_
+
+0. Clone the repo with `git clone git@github.com:rackerlabs/helix-ui.git`
 1. [install yarn](https://yarnpkg.com/en/docs/install)
 2. [[install test dependencies|Setup#testing-requirements]]
 3. `yarn install` to install project dependencies
