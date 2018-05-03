@@ -1,7 +1,3 @@
-Audience
------ |
-Contributors
-
 ## ES6+
 You have access to modern JavaScript language features, because we use 
 webpack/rollup + babel to compile assets to ES2015/ES5 syntax.
