@@ -1,7 +1,3 @@
-Audience
------ |
-Contributors
-
 ## Prerequisites
 Please make sure you [[install the necessary requirements|Setup#testing-requirements]] before continuing.
 
