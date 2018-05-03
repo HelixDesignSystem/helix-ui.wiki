@@ -1,32 +1,50 @@
-## Contributing
+Thank you for your interest in contributing to HelixUI. Below you should find everything you need to get started.
 
-* [[Styleguide]] - documentation around how the source code should be styled.
+## Setup
+**REQUIRED** -- Install the necessary dependencies to get your local development environment up and running.
+
+_Quick Start:_
+
+0. Clone the repo with `git clone git@github.com:rackerlabs/helix-ui.git`
+1. [install yarn](https://yarnpkg.com/en/docs/install)
+2. [[install test dependencies|Setup#testing-requirements]]
+3. `yarn install` to install project dependencies
+4. `yarn start` to begin working
+
+[[Read the Setup guide|Setup]] for more advanced setup instructions.
+
+
+## Tech Stack
+**REQUIRED** -- Learn how HelixUI works.
+
+* [[Web Components]]
+* [[Nunjucks]]
+* [[Testing]]
+* [[Release Process]]
+
+
+## Standards
+**REQUIRED** -- Follow these rules when writing code.
+
+* [[Styleguide]]
+  * [[Common Standards|Styleguide#common-standards]]
+  * [[CSS Styleguide]]
+  * [[HTML Styleguide]]
+  * [[JavaScript Styleguide]]
+  * [[Documentation Styleguide]]
+
+
+## Guides
+**Recommended** -- Learning about these topics will help you create higher quality content and gain a deeper understanding of web development concepts.
+
 * [[Accessibility]]
+* [[Framework Compatibility]]
+* [[Glossary]]
+* [[Polyfills]]
+* [[Supported Browsers]]
 
-### Generic Functionality
-HelixUI should be built in a way that any component can be use in any web application. As such, you should avoid implementing any business logic (no API calls, no permission/authorization logic, no URLs, etc.) into new features.
+## Resources
+**Recommended** -- Below are some additional resources that will help you gain higher mastery of concepts, techniques, and technologies documented in this wiki.
 
-### Semantic Versioning
-`<Major>.<Minor>.<Patch>[-<Revision>]`
-* **Major**: Breaking Change
-  * A developer **_will need to modify_** their application code to consume new APIs.
-* **Minor**: New Feature
-  * Library assets should be backward-compatible with existing application code.
-  * A developer _may need to modify_ their application code to address bug fixes shipped alongside new features.
-* **Patch**: Bug Fixes
-  * A developer _may need to modify_ their application code to address a correction in the library APIs.
-* **Revision**: same-day bug fix _(optional)_
-  * A developer _may need to modify_ their application code to address a correction in the library APIs.
-
-
-## Reference
-_NOTE: these should be moved to proper API docs at some point._
-
-* [[Position Utility|Positioning]]
-* [[Writing Documentation]]
-* [[Custom Layouts]]
-
-### Bootstrap Theme
-The Helix theme of Bootstrap 3 was meant to be a stepping stone in the evolution of HelixUI. It has fallen out of sync with official Helix specifications. **We strongly recommend that consumers avoid using the Bootstrap theme.**
-
-* [Helix Bootstrap Theme (CDN)](https://2d2bf231b82dfe76fe36-fa12562cfe810d69bedcc36a0ac289ef.ssl.cf1.rackcdn.com/css/bootstrap.helix.css):  *DEPRECATED* - Will be removed from CDN shortly after release of HelixUI `v1.0.0`.
+* [@intenttoship](https://twitter.com/intenttoship) - Announcements for features that browser manufacturers intend to ship
+* [WebKit Status](https://webkit.org/status/) - Rendering engine used by Safari.
