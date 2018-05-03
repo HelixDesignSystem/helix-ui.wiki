@@ -1,7 +1,3 @@
-Audience
------ |
-Contributors
-
 # Documentation
 Documentation should guide a consumer through the steps needed to implement a
 component in their application. The ideal path should navigate through documentation
