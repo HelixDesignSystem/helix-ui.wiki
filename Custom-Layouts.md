@@ -1,3 +1,5 @@
+**TODO: move to "Guides > Custom Layouts" in component explorer**
+
 Audience
 ----- |
 Consumers
