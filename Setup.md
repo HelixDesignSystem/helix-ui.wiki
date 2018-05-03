@@ -25,54 +25,6 @@
 0. Clone the `art` branch
     * `git clone -b art git@github.com:rackerlabs/helix-ui.git`
 1. Install [Sketch](https://sketchapp.com/) version 47 or later
-2. Install the [SVGO Compressor](https://github.com/BohemianCoding/svgo-compressor) Sketch plugin
-
-
-## Configure SVGO Compressor Plugin
-_NOTE: It seems that version 1.4.1 doesn't work with the latest Sketch. Looking at updates across BohemianCoding github projects and their beta release, they may be adding SVGO functionality into Sketch 50._
-
-1. With Sketch open, go to **Plugins > SVGO Compressor > About SVGO Compressor**
-2. In the modal that appears, click **Edit SVGO Settings...**.
-    * This should open the configuration file in a text editor.
-3. Update "plugins" with the configuration shown below.
-4. **Save and close** the configuration.
-
-_SVGO "plugins" configuration_
-```json
-{
-  "plugins": [
-    { "name": "cleanupIDs" },
-    { "name": "cleanupListOfValues" },
-    { "name": "cleanupNumericValues" },
-    { "name": "collapseGroups" },
-    { "name": "convertColors" },
-    { "name": "convertPathData" },
-    { "name": "convertShapeToPath" },
-    { "name": "convertStyleToAttrs" },
-    { "name": "convertTransform" },
-    { "name": "mergePaths" },
-    { "name": "minifyStyles" },
-    { "name": "removeComments" },
-    { "name": "removeDesc", "params": { "removeAny": true } },
-    { "name": "removeDimensions" },
-    { "name": "removeDoctype" },
-    { "name": "removeEditorsNSData" },
-    { "name": "removeEmptyAttrs" },
-    { "name": "removeEmptyContainers" },
-    { "name": "removeEmptyText" },
-    { "name": "removeHiddenElems" },
-    { "name": "removeMetadata" },
-    { "name": "removeNonInheritableGroupAttrs" },
-    { "name": "removeTitle" },
-    { "name": "removeUnknownsAndDefaults" },
-    { "name": "removeUnusedNS" },
-    { "name": "removeUselessDefs" },
-    { "name": "removeUselessStrokeAndFill" },
-    { "name": "removeXMLProcInst" },
-    { "name": "sortAttrs" }
-  ]
-}
-```
 
 # Accessibility
 ## Configuring your Mac for Keyboard Navigation
