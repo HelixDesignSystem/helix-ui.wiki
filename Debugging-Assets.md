@@ -1,8 +1,4 @@
-Audience
------ | 
-Consumers
-
-_TODO: add to Guides in component explorer documentation_
+**TODO: Move to "Guides > FAQ#debugging-assets" in component explorer documentation**
 
 ## Debugging Assets
 HelixUI provides uncompressed and compressed assets for use in your application.
