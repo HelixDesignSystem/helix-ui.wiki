@@ -1,5 +1,13 @@
 **!! IN PROGRESS !!**
 
+## Licensing
+Given that HelixUI is open source, there are two main rules to follow:
+
+1. Contributions must be compatible with the [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0) license. 
+2. Contributions must not contain any information that is confidential to Rackspace.
+
+Pull requests that violate either of these rules will not be accepted.
+
 ## Github Flow
 * fork
 * clone
