@@ -1,7 +1,3 @@
-Audience
------ |
-Contributors
-
 Web Component technologies provide a standard interface to encapsulate style, structure, and behavior with custom HTML elements. Web Components are comprised of 4 standard technologies.
 
 1. HTML Templates
