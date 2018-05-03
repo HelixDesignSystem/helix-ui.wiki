@@ -1,7 +1,5 @@
 Thank you for your interest in contributing to HelixUI. Below you should find everything you need to get started.
 
-*NOTE:* It is highly recommended that you read the sections in order, so that you have what you 
-
 ## Setup
 **REQUIRED** -- Install the necessary dependencies to get your local development environment up and running.
 
