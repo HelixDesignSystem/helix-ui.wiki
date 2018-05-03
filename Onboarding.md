@@ -15,7 +15,7 @@ _Quick Start:_
 
 
 ## Tech Stack
-**REQUIRED** -- Learn about the technologies and the project setup to understand how HelixUI works.
+**REQUIRED** -- Learn how HelixUI works.
 
 * [[Web Components]]
 * [[Testing]]
