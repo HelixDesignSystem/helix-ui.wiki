@@ -1,8 +1,3 @@
-Audience
------ |
-Contributors
-
-
 Documentation is built using a home-grown process that makes use of Nunjucks, templates, and some variables.
 You can read more about Nunjucks functionality in their [documentation](http://mozilla.github.io/nunjucks/templating.html).
 
