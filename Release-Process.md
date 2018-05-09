@@ -12,14 +12,29 @@ Ask a HelixUI dev for help, before you continue.
 
 ------
 
-# 1. Cleanup Dist/
-npm will package up everything in `dist/` and publish to npmjs.org, so you want to make sure that it's as clean as possible. To do this, just remove the directory and `prepublish` will handle recompiling before things get sent to NPM.
-
-# 2. Checkout Temporary Release Branch
-Given that the tasks will update `package.json`, we want to make sure we stick to a feature branch workflow so that we can merge the version changes back into `master`. The name of this branch doesn't matter, but a good pattern to follow is...
+# 1. Prepare Files
+The `npm` command will package up everything in `dist/` and publish to npmjs.org, so you want to make sure that it's as clean as possible. 
 
 ```bash
+# Clean up development files
+rm -rf dist/
+
+# Update working copy to latest changes in master
 git checkout master
+git pull
+```
+
+_The `prepublish` script will handle recompiling before things get sent to NPM._
+
+
+# 2. Create Release Branch
+Given that the release tasks will update `package.json`, we want to make sure we stick to a feature branch workflow so that we can merge the version changes back into `master`. 
+
+The name of this branch doesn't matter, but it does need to be based off `master`.
+
+A good pattern to follow is...
+
+```bash
 git checkout -t -b release-{VERSION}
 ```
 
@@ -53,13 +68,27 @@ npm version major      # 1.0.0
 # 4. Amend Version Bump Commit
 The default commit message used by `npm version` is lacking. It doesn't follow our commit message format, and it will also trigger a TravisCI build on push to origin.
 
-* `git commit --amend`
-* message should follow format: `chore(release): vX.Y.Z [skip ci]`
+1. Amend the commit via `git commit --amend`
+2. Update the message in the format of `chore(release): vX.Y.Z [skip ci]`
 
 
 # 5. Publish Assets to NPM
+**NOTE:** This step requires `npm whoami` to be set up correctly.
+
+To publish new assets to NPM, just run:
+
 ```bash
 npm publish
+```
+
+## Verify via Browser
+Check the version displayed for the [helix-ui package](https://www.npmjs.com/package/helix-ui) on npmjs.com.
+
+## Verify via CLI
+Check the output of:
+
+```bash
+npm view helix-ui version versions
 ```
 
 # 6. Publish Documentation
@@ -69,11 +98,15 @@ Documentation is published separately from npm assets. This command can be run i
 npm run ghpages
 ```
 
-# 7. Sync Master with new Version
-Submit a PR against master and merge.
+# 7. Sync master with updated version number
+
+1. Submit a PR against master
+2. Verify that all checks pass
+3. Merge PR
+4. Delete version branch
 
 # 8. Update CDN Assets
 Manually overwrite the following assets to update the Codepen sandbox.
 
-* `helix-ui.min.css`
+* `helixhelix-ui.min.css`
 * `helix-ui.browser.min.js`
