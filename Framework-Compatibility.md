@@ -18,6 +18,9 @@ TBD
 
 ## React 15+
 * _TODO:_ Using `ref` to attach event listeners
+* **Warning**: React's synthetic events violate non-bubbling specifications.
+  * It is a "known and intentional deviation".
+  * See [facebook/react#12786](https://github.com/facebook/react/issues/12786) and [facebook/react#6410](https://github.com/facebook/react/issues/6410) for information.
 
 ## Vue 2.x
 TBD
