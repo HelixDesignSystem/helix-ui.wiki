@@ -104,9 +104,3 @@ npm run ghpages
 2. Verify that all checks pass
 3. Merge PR
 4. Delete version branch
-
-# 8. Update CDN Assets
-Manually overwrite the following assets to update the Codepen sandbox.
-
-* `helixhelix-ui.min.css`
-* `helix-ui.browser.min.js`
