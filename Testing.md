@@ -129,7 +129,7 @@ This core concept appears again for things like screen resolutions, external dis
 
 Sauce Labs allows users to run tests in the cloud on more than 700 different browser platform, operating system and device combinations, providing a comprehensive test infrastructure for automated and manual testing of desktop and mobile applications using Selenium, Appium and JavaScript unit testing frameworks.
 
-#### Benefits of using Sauce Labs.
+#### Benefits of using Sauce Labs
 
 Sauce Labs offers automated testing for Continuous Integration (CI) and Continuous Delivery (CD) pipelines, and provides plugin integrations with the many CI platforms including: Jenkins, Bamboo, Travis CI, Circle CI and TeamCity.
 
@@ -165,12 +165,17 @@ It is a proxy server that opens a secure connection between a Sauce Labs virtual
 
     This makes the execution of test scripts faster in our local. 
 
-0.  Now, run the following command to test sauce labs integration:
+#### Running test scripts using Web Driver in Sauce Labs
+
+0. Complete the setup and run the following command on your local machine:
     
     `yarn test --browsers=chrome --components=buttons/index`
 
-    This will execute the test script wriiten for button component in a chrome browser using Sauce Labs.
+    This will execute your test script wriiten for button component in a chrome browser using Sauce Labs.
 
+0. In order to view the results of the executed test script executes:
+
+ Log in to the Sauce Labs web interface. We can watch the test script run and the results appear in the dashboard.  
 
 # FAQ
 
