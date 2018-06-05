@@ -177,7 +177,7 @@ It is a proxy server that opens a secure connection between a Sauce Labs virtual
    
    Log in to the Sauce Labs web interface. We can watch the test script run and the results appear in the dashboard.
 
-[[https://saucelabs.com/]]  
+  [[https://saucelabs.com/]]  
 
 # FAQ
 
