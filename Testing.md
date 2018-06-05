@@ -132,8 +132,10 @@ Sauce Labs allows users to run tests in the cloud on more than 700 different bro
 0. Open the terminal and navigate to the root directory of the helix-ui project. 
    Export the Sauce Labs username and access key.
 
-   ```export SAUCE_USERNAME="your username"
-      export SAUCE_ACCESS_KEY="your access key"```
+    ```
+        export SAUCE_USERNAME="your username"
+        export SAUCE_ACCESS_KEY="your access key"
+    ```
 
 0. Download Sauce Connect from:
    
