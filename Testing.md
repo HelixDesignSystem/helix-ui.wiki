@@ -133,7 +133,7 @@ Sauce Labs offers automated testing for Continuous Integration (CI) and Continuo
 
 #### Sauce Connect
 
-
+It is a proxy server that opens a secure connection between a Sauce Labs virtual machine running your browser tests, and an application or website you want to test that's on your local machine or behind a corporate firewall. 
 
 **Set up**
 
