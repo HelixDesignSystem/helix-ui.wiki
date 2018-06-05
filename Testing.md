@@ -174,8 +174,10 @@ It is a proxy server that opens a secure connection between a Sauce Labs virtual
     This will execute your test script wriiten for button component in a chrome browser using Sauce Labs.
 
 0. In order to view the results of the executed test script executes:
+   
+   Log in to the Sauce Labs web interface. We can watch the test script run and the results appear in the dashboard.
 
- Log in to the Sauce Labs web interface. We can watch the test script run and the results appear in the dashboard.  
+[[https://saucelabs.com/]]  
 
 # FAQ
 
