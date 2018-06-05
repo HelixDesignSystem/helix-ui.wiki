@@ -121,6 +121,8 @@ DOM snapshots get rendered in a reliable way by the browser, regardless of your 
 
 This core concept appears again for things like screen resolutions, external displays, and timezones. Visual regression testing, in order to be reliable for team-based use, has to be delegated to a dedicated build server. This may be possible in the future using Saucelabs, but for now it's easier to leave these artifacts untracked, and expose [a custom command for generating one-off catalogs](https://github.com/rackerlabs/helix-ui/wiki/Testing#generate-a-screenshot-catalog) when the developer needs them.
 
+---
+
 ## Sauce Labs
 
 ### Introduction
