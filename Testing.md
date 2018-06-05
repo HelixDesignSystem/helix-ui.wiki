@@ -156,7 +156,39 @@ then the selenium server artifacts we grab won't run on your system. Windows use
 
 Delete the current snapshot, and rerun regression tests (`yarn test:regression`). A new snapshot will be generated. Alternatively, you could also navigate to the test directory and run `yarn test:regression -u`.
 
+## Sauce Labs
 
+### Introduction
+
+### Install and Setup Sauce Labs
+
+0. Open the terminal and go to the root directory [helix-ui] and export the Sauce Labs username and access key.
+
+    `export SAUCE_USERNAME="your username"`
+    `export SAUCE_ACCESS_KEY="your access key"`
+
+0. Download Sauce Connect from thie webpage:
+   https://wiki.saucelabs.com/display/DOCS/Sauce+Connect+Proxy
+
+0. Extract the zip file into your desired location. For example, `user/Documents/sc`.
+
+0. From the terminal navigate to the bin folder, from the location where you extracted the zip file. 
+   For example, `user/Documents/sc/bin`.
+
+0. Execute the binary. 
+   For example, for Linux users the command is `./sc`. For Windows users execute the "sc.exe" file.
+
+0. `Optional` In order to execute the test scripts in batch mode in our local, 
+    
+    `export CI=true`
+
+    This makes the execution of test scripts faster in our local. 
+
+0.  Now, run the following command to test sauce labs integration:
+    
+    `yarn test --browsers=chrome --components=buttons/index`
+
+    This will execute the test script wriiten for button component in a chrome browser using Sauce Labs.
 
 # Old Notes
 
