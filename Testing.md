@@ -127,6 +127,14 @@ This core concept appears again for things like screen resolutions, external dis
 
 Sauce Labs allows users to run tests in the cloud on more than 700 different browser platform, operating system and device combinations, providing a comprehensive test infrastructure for automated and manual testing of desktop and mobile applications using Selenium, Appium and JavaScript unit testing frameworks.
 
+#### Benefits of using Sauce Labs.
+
+Sauce Labs offers automated testing for Continuous Integration (CI) and Continuous Delivery (CD) pipelines, and provides plugin integrations with the many CI platforms including: Jenkins, Bamboo, Travis CI, Circle CI and TeamCity.
+
+#### Sauce Connect
+
+
+
 **Set up**
 
 0. Open the terminal and navigate to the root directory of the helix-ui project. 
