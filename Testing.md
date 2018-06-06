@@ -157,7 +157,7 @@ It is a proxy server that opens a secure connection between a Sauce Labs virtual
    For example, `user/Documents/sc/bin`.
 
 0. Execute the binary. 
-   For example, for Linux users the command is `./sc`. For Windows users execute the "sc.exe" file.
+   For example, for Linux users the command is `./sc`. For Windows users execute the `sc.exe` file.
 
 0. `Optional` In order to execute the test scripts in batch mode in our local, 
     
@@ -175,9 +175,8 @@ It is a proxy server that opens a secure connection between a Sauce Labs virtual
 
 0. In order to view the results of the executed test script executes:
    
-   Log in to the Sauce Labs web interface. We can watch the test script run and the results appear in the dashboard.
-
-  [[https://saucelabs.com/]]  
+   Log in to the Sauce Labs web interface. We can watch the test script run and the results appear in the dashboard. 
+   [[https://saucelabs.com/]]  
 
 # FAQ
 
