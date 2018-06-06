@@ -27,7 +27,10 @@
 1. Install [Sketch](https://sketchapp.com/) version 47 or later
 
 # Accessibility
-## Configuring your Mac for Keyboard Navigation
-Certain browsers use the Mac OS system settings to apply keyboard navigation accessibility. To enable full keyboard navigation, enable the Keyboard setting shown in the image below.
+## Configuring Firefox on Mac for Keyboard Navigation
+Certain browsers (Firefox) use the Mac OS system settings to apply keyboard navigation accessibility. To enable full keyboard navigation, enable the Keyboard setting shown in the image below.
 
 [[https://github.com/rackerlabs/helix-ui/blob/wiki-assets/MacOS-Keyboard-a11y.png|alt=MacOS keyboard settings]]
+
+## Configuring Safari for Keyboard Navigation
+[[https://github.com/rackerlabs/helix-ui/blob/wiki-assets/MacOS-Safari-Keyboard-a11y.png|alt=Safari accessibility settings]]
