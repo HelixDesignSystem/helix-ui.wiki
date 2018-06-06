@@ -178,6 +178,18 @@ It is a proxy server that opens a secure connection between a Sauce Labs virtual
    Log in to the Sauce Labs web interface. We can watch the test script run and the results appear in the dashboard. 
    [[https://saucelabs.com/]]  
 
+#### Demonstration of test results in Sauce Labs
+
+0. Execute the following command from the root of the helix-ui project.
+   
+   `yarn test --browsers=chrome,firefox --components=buttons/index`
+
+   The above command will test the button component in chrome and Firefox browsers respectively in Sauce Labs.
+
+0. Log in to Sauce Labs and navigate to the dashboard. 
+
+0. 
+
 # FAQ
 
 #### What if I make a mistake entering my github username?
