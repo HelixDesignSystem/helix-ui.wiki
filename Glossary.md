@@ -58,7 +58,7 @@ Similar to [inert](#inert) elements, disabled elements prevent interactive state
 However, disabled elements also prevent background functionality.
 
 ## Field
-A grouping for a single piece of data (name, address, cc number, etc.) and is composed of the following: 
+A grouping for a single piece of data (e.g., "name", "street address", "cc number", etc.) and is composed of the following: 
 
 * **Name** - _(0..*)_ Optional text used to identify the data being captured in the Field.
 * **Prefix** - _(0..*)_ Optional inline content appearing before all Controls.
