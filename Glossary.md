@@ -7,6 +7,7 @@ Mixed
 * [Customized Built-in Element](#customized-built-in-element)
 * [Custom Element Registry](#custom-element-registry)
 * [Disabled](#disabled)
+* [Field](#field)
 * [FOUC](#fouc)
 * [Inert](#inert)
 * [Interactive State](#interactive-state)
@@ -56,6 +57,16 @@ customElements.define('my-element', MyElement);
 Similar to [inert](#inert) elements, disabled elements prevent interactive states.
 However, disabled elements also prevent background functionality.
 
+## Field
+A grouping for a single piece of user input (name, address, cc number, etc.) and is composed of the following: 
+
+* **Name** - _(0..*)_ Optional text used to identify the data being captured in the Field.
+* **Prefix** - _(0..*)_ Optional inline content appearing before all Controls.
+* **Control** - _(1..*)_ Interactive element used to assign a whole or partial value to a Field.
+* **Infix** - _(0..*)_ Optional inline content appearaing between Controls of a Field.
+* **Suffix** - _(0..*)_ Optional inline content appearaing after all Controls within a Field.
+* **Help Text** - _(0..*)_ Optional, supplemental text used to describe the data or its expected value.
+* **Error Text** - _(0..*)_ Optional, supplemental text used to communicate invalid user input.
 
 ## FOUC
 "Flash of Unstyled Content" - Before custom elements are upgraded, they have very basic styles applied to them (typically styled as inline elements with no frills). After upgrade, an element's style is fully defined and all should be well. Before upgrading, the browser displays a flash of unstyled content.
