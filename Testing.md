@@ -215,9 +215,15 @@ It is a proxy server that opens a secure connection between a Sauce Labs virtual
     * Button component in Chrome browser.
       [[https://saucelabs.com/beta/tests/7b71e7ab3ff2431e958be3e3f42fe718/commands#4]]
 
-0. Navigate to each of the links and click on `Play` to view the visual of each component rendered in the browser.
+0. Navigate to each of the links and click on `play` to view the visual of each component rendered in the browser.
 
- 
+#### How to distinguish passed and failed test results?
+
+
+In Sauce Labs, if all the test cases has passed, you would see `Build Success (Green color)` along with the test id on the top of the screen.
+
+If any case has failed, then you would see `Build Error (Orange color)` along with the test id on the top of the screen.
+The individual test case that passed or failed are marked by `Green tick mark` and `Orange exclamation mark` followed by the test case id.
 
 # FAQ
 
