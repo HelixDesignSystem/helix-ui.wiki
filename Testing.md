@@ -182,9 +182,11 @@ It is a proxy server that opens a secure connection between a Sauce Labs virtual
 
 0. Execute the following command from the root of the helix-ui project.
    
-   `yarn test --browsers=chrome,firefox --components=buttons/index`
+   `yarn test --browsers=chrome,edge --components=search,buttons`
 
-   The above command will test the button component in chrome and Firefox browsers respectively in Sauce Labs.
+   The above command will test the button and search components in chrome and edge browsers respectively in Sauce Labs.
+
+[[/Desktop/Test Script.png|align=center]]
 
 0. Log in to Sauce Labs and navigate to the dashboard. 
 
