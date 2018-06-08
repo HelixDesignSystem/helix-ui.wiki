@@ -148,9 +148,7 @@ It is a proxy server that opens a secure connection between a Sauce Labs virtual
     ```
 0. Go to the password safe and request permission to access the credentials for Sauce Labs: 
 
-   ```
    [[https://passwordsafe.corp.rackspace.com/]]
-   ```
 
    After successful login to password safe, the credentials `username and access key` are located under the folder `helix-ui`.
 
@@ -185,7 +183,7 @@ It is a proxy server that opens a secure connection between a Sauce Labs virtual
    Log in to the Sauce Labs web interface. We can watch the test script run and the results appear in the dashboard. 
    [[https://saucelabs.com/]]  
 
-#### Demonstration of test results in Sauce Labs
+#### How to view the results of the test script in Sauce Labs?
 
 0. Execute the following command from the root of the helix-ui project.
    
@@ -193,9 +191,29 @@ It is a proxy server that opens a secure connection between a Sauce Labs virtual
 
    The above command will test the button and search components in chrome and edge browsers respectively in Sauce Labs.
 
-0. Log in to Sauce Labs and navigate to the dashboard. 
+0. Log in to Sauce Labs by extracting the `username and password` from the password safe.
 
-0. 
+0. Navigate to the Sauce Labs dashboard. 
+  [[https://saucelabs.com/beta/dashboard/builds]]
+
+0. We will see all our results for all the test scripts that were executed in the dashboard. Click on the respective `result link` to view the result of the test that was executed from the terminal. 
+
+   For example, for the above test, the results can be obtained from:
+   [[https://saucelabs.com/beta/builds/6bc29dbdc2d6400c8b5c4fde9d5c290c]]
+
+0. For each component and for each browser there is a separate visual of created by Sauce Labs. For example, for the above test script we will have `4 different links`. 
+
+(Search component in Chrome browser.)[[https://saucelabs.com/beta/tests/932e288bf81e4c92949f86a67a8153a9/commands#4]]
+((Search component in Edge browser))[[]]
+[[https://saucelabs.com/beta/tests/241b0e29af8a4a02af5de28e184c15c7/commands#4]]
+(Button component in Edge browser)
+[[https://saucelabs.com/beta/tests/3f54ec6064c7477bb65c66a35bcfa2d9/commands#4]]
+(Button component in Chrome browser)
+[[https://saucelabs.com/beta/tests/7b71e7ab3ff2431e958be3e3f42fe718/commands#4]]
+
+0. Navigate to each of the links and click on `Play` to view the visual of each component rendered in the browser.
+
+ 
 
 # FAQ
 
