@@ -137,6 +137,10 @@ Sauce Labs offers automated testing for Continuous Integration (CI) and Continuo
 
 It is a proxy server that opens a secure connection between a Sauce Labs virtual machine running your browser tests, and an application or website you want to test that's on your local machine or behind a corporate firewall. 
 
+#### Sauce Connect Tunnel
+
+Tunnel is a queue that runs all our selenium tests, and all traffic from each of the test are run under your account automatically and transparently. 
+
 **Setting up**
 
 0. Open the terminal and navigate to the root directory of the helix-ui project. 
