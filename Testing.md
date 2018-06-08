@@ -186,7 +186,7 @@ It is a proxy server that opens a secure connection between a Sauce Labs virtual
 
    The above command will test the button and search components in chrome and edge browsers respectively in Sauce Labs.
 
-[[/Desktop/Test Script.png|align=center]]
+[[/Users/shal3877/Desktop/Test Script.png|align=center]]
 
 0. Log in to Sauce Labs and navigate to the dashboard. 
 
