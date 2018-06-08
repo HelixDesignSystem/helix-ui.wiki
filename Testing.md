@@ -223,7 +223,8 @@ It is a proxy server that opens a secure connection between a Sauce Labs virtual
 In Sauce Labs, if all the test cases has passed, you would see `Build Success (Green color)` along with the test id on the top of the screen.
 
 If any case has failed, then you would see `Build Error (Orange color)` along with the test id on the top of the screen.
-The individual test case that passed or failed are marked by `Green tick mark` and `Orange exclamation mark` followed by the test case id.
+
+**NOTE:** The individual test case that passed or failed are marked by `Green tick mark` and `Orange exclamation mark` followed by the test case id.
 
 # FAQ
 
