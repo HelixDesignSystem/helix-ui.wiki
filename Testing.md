@@ -146,6 +146,13 @@ It is a proxy server that opens a secure connection between a Sauce Labs virtual
         export SAUCE_USERNAME="your username"
         export SAUCE_ACCESS_KEY="your access key"
     ```
+0. Go to the password safe and request permission to access the credentials for Sauce Labs: 
+
+   ```
+   [[https://passwordsafe.corp.rackspace.com/]]
+   ```
+
+   After successful login to password safe, the credentials `username and access key` are located under the folder `helix-ui`.
 
 0. Download Sauce Connect from:
    
@@ -185,8 +192,6 @@ It is a proxy server that opens a secure connection between a Sauce Labs virtual
    `yarn test --browsers=chrome,edge --components=search,buttons`
 
    The above command will test the button and search components in chrome and edge browsers respectively in Sauce Labs.
-
-[[/Users/shal3877/Desktop/Test Script.png|align=center]]
 
 0. Log in to Sauce Labs and navigate to the dashboard. 
 
