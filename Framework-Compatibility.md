@@ -23,7 +23,10 @@ TBD
   * See [facebook/react#12786](https://github.com/facebook/react/issues/12786) and [facebook/react#6410](https://github.com/facebook/react/issues/6410) for information.
 
 ## Vue 2.x
-TBD
+* **FYI**: nesting a `<div>` within a `<p>` seems to break data binding in VueJS 2.5 
+  * ([codepen example](https://codepen.io/CITguy/pen/gKWVBE))
+  * trying to track down the reason why this breaks
+  * To be continued...
 
 ## Resources
 * [Custom Elements Everywhere](https://custom-elements-everywhere.com/)
