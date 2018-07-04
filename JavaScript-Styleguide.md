@@ -2,6 +2,32 @@
 You have access to modern JavaScript language features, because we use 
 webpack/rollup + babel to compile assets to ES2015/ES5 syntax.
 
+# Element Class Structure
+Element definitions should be organized in a way that places the most important information as close to the top of the file as possible. 
+
+Please adhere to the following ordering:
+
+1. `static get is ()`
+2. `$onCreate ()`
+3. `$onConnect ()`
+4. `$onDisconnect ()`
+5. `static get $observedAttributes ()`
+6. `$onAttributeChange ()`
+7. **PUBLIC** members*
+    1. properties
+        * alphabetical
+        * getter _before_ setter
+        * do not separate getter and setter
+    2. methods
+8. **PRIVATE** members*
+    1. properties
+    2. methods
+9. **DEPRECATED** members*
+    1. properties
+    2. methods
+
+\* _All members should be organized alphabetically_
+
 # ESLint
 
 ## Using ESLint
