@@ -2,6 +2,70 @@
 You have access to modern JavaScript language features, because we use 
 webpack/rollup + babel to compile assets to ES2015/ES5 syntax.
 
+## Alphabetize whenever possible
+To ensure that definitions are defined in a logical way, take every opportunity to arrange definitions alphabetically whenever possible.
+
+* `$observedAttributes`
+* `case` statements within a `switch` structure
+* method and property names
+
+👍 _Do_ 
+```javascript
+
+class Foobar {
+  static get $observedAttributes () {
+    return [
+      'another-thing',
+      'bang', 
+      'bar', 
+      'foo', 
+    ];
+  }
+
+  $onAttributeChange (attr, oldVal, newVal) { 
+    switch (attr) {
+      case 'another-thing': /* ... */ break;
+      case 'bang': /* ... */ break;
+      case 'bar': /* ... */ break;
+      case 'foo': /* ... */ break;
+    }
+  }
+
+  get anotherThing () { ... }
+  get bang () { ... }
+  get bar () { ... }
+  get foo () { ... }
+}
+```
+
+👎 _Don't_
+```javascript
+class Foobar {
+  static get $observedAttributes () {
+    return [
+      'foo', 
+      'bar', 
+      'bang', 
+      'another-thing',
+    ];
+  }
+
+  $onAttributeChange (attr, oldVal, newVal) { 
+    switch (attr) {
+      case 'foo': /* ... */ break;
+      case 'bar': /* ... */ break;
+      case 'bang': /* ... */ break;
+      case 'another-thing': /* ... */ break;
+    }
+  }
+
+  get foo () { ... }
+  get bar () { ... }
+  get bang () { ... }
+  get anotherThing () { ... }
+}
+```
+
 # Element Class Structure
 Element definitions should be organized in a way that places the most important information as close to the top of the file as possible. 
 
@@ -29,9 +93,9 @@ Please adhere to the following ordering:
 \* _All members should be organized alphabetically_
 
 # ESLint
+⚠️ **Section needs revision**
 
 ## Using ESLint
-
 ESLint is a tool for identifying and reporting on patterns found in ECMAScript/JavaScript code, with the goal of making code more consistent and avoiding bugs.
 
 ```shell
