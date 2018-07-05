@@ -11,7 +11,11 @@ Keep reading to learn more about framework compatibility issues and strategies t
 
 ## Vanilla HTML
 _(a.k.a. No framework)_
-TBD
+
+* Be aware of built-in methods and properties of HTMLElement and its prototype chain.
+  * [Node](https://developer.mozilla.org/en-US/docs/Web/API/Node) &larr;
+    [Element](https://developer.mozilla.org/en-US/docs/Web/API/Element) &larr;
+    [HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement)
 
 ## Angular 1.x
 TBD
