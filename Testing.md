@@ -67,39 +67,6 @@ Running `yarn install` in the root of the helix-ui project will automatically na
 
 **See**: What if `yarn run webdriver` fails? [Go to the FAQ](#faq)
 
-#### Generate a screenshot catalog
-
-**Note**: A github "Personal Access Token" is required to use this (it creates a *public repository by default* and pushes up your screenshots, as you, up to github). [More on github personal access tokens here](https://help.github.com/articles/creating-a-personal-access-token-for-the-command-line/). When using this tool, your `github PAT` is saved to an ignored file, `.github-token`. It should be deleted (or updated) to prompt for another personal access token to use and save.
-
-You can easily generate a visual catalog of your current branch. This is useful if you'd like to quickly share the state of your app with another developer when working on new components or changing existing ones.
-
-```shell
-cd test/
-yarn run visreg share
-> ? Github username?
-> ? github PAT ****************************************
-```
-
-The screenshot catalog will automatically be opened in a new tab in your default browser when it is finished.
-
-#### Generating a before/after screenshot catalog
-
-A special test command can be used to visually inspect the difference between your current branch (where you've introduced changes to less/js/html files) and another branch that serves as the baseline for the visual before/after comparison that's generated.
-
-```shell
-git checkout -b changing-less-files
-# edit less file
-# server re-renders the site
-git commit -am "Changed styles"
-cd test/
-yarn visreg
-> ? Github username?
-> ? branch (master)
-> ? github PAT ****************************************
-```
-
-The screenshot diff will automatically be opened in a new tab in your default browser when it is finished.
-
 ## DOM Snapshots
 
 Part of ensuring that web components work is examining the state of the DOM in the source code and comparing it to the state of the DOM after it's been rendered in a browser. This is what DOM snapshots aim to test in a streamlined fashion -- they are located in the `test/regression/` directory, 
