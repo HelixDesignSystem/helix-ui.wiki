@@ -63,3 +63,24 @@ elements to provide more complex behavior.
     * e.g., from `<hx-tabset>` to `<hx-tooltip>`
 5. Do not cross-link to unrelated components
     * e.g., from `<hx-tabset>` to `Box`
+
+## Demos
+_(tentative to PR#281)_
+
+* `<div class="example">` (bind VueJS logic to this element along with a `[v-cloak]` attribute)
+  * `<header>` (optional, configuration for the demo)
+    * `<form class="beta-hxForm">`
+      * `<div>` or `<p>`
+        * `<label for="...">`
+        * `<input id="...">` or `<select id="...">` or `<textarea id="...">`
+      * `<fieldset>`
+        * `<legend>`
+        * `<label>`
+          * `<input type="checkbox">` or `<input type="radio">`
+  * `<div>` (live demo)
+  * `<footer>` (code snippet)
+    * `<pre>`
+      * `<code>`
+
+[[https://raw.githubusercontent.com/rackerlabs/helix-ui/wiki-assets/Demo-example.png|alt="Demo Example"]]
+[Try on Codepen](https://codepen.io/CITguy/pen/QBjaOd)
