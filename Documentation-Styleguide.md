@@ -83,4 +83,4 @@ _(tentative to PR#281)_
       * `<code>`
 
 [[https://raw.githubusercontent.com/rackerlabs/helix-ui/wiki-assets/Demo-example.png|alt="Demo Example"]]
-[Try on Codepen](https://codepen.io/CITguy/pen/QBjaOd)
+[Try on Codepen](https://codepen.io/CITguy/pen/QBjaOd?editors=1000)
