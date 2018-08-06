@@ -58,6 +58,7 @@ value | result
 ----- | ------
 -1    | remove from tab order (still programmatically focusable)
 0     | add to tab order
+1+    | Avoid using these. Tab order may not be guaranteed.
 
 The following CSS should be applied to prevent the visual focus outline for items that are programmatically focused.
 
