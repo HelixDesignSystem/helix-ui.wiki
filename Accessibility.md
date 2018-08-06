@@ -3,6 +3,7 @@
 * [Concepts](#concepts)
   * [Disabilities](#disabilities)
   * [Permanent Disabilities](#permanent-disabilities)
+  * [Temporary Disabilities](#temporary-disabilities)
   * [Situational Impairments](#situational-impairments)
 * [Techniques](#techniques)
   * [Language](#language)
