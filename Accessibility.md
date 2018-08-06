@@ -42,6 +42,7 @@ Among temporary disabilities, there are also situational (a.k.a. "environmental"
 * Feeding a baby may leave a parent with only one free hand to use their device.
 * Watching a video in a noisy environment requires subtitles or a transcription to consume content.
 * Parents require a quiet/muted UI to avoid waking children during naps.
+* Users with glossy screens may have trouble viewing the UI in bright environments.
 
 ## Techniques
 ### Language
