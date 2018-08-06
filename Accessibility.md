@@ -1,8 +1,21 @@
+* [Accessibility Guidelines](#accessibility-guidelines)
+* [The Three Tenets](#the-three-tenets)
+* [Concepts](#concepts)
+  * [Disabilities](#disabilities)
+  * [Permanent Disabilities](#permanent-disabilities)
+  * [Situational Impairments](#situational-impairments)
+* [Techniques](#techniques)
+  * [Language](#language)
+  * [Custom Keyboard Interaction](#custom-keyboard-interaction)
+  * [Screen Readers](#screen-readers)
+  * [Native Focusable Elements](#native-focusable-elements)
+* [Resources](#resources)
+
+# Accessibility Guidelines
+
 > The power of the Web is in its universality. Access by everyone regardless of disability is an essential aspect.
 > 
 > — Sir Tim Berners-Lee
-
-# Accessibility Guidelines
 
 Approximately 20% of the world's population has at least one disability; that's roughly 1.5 billion people! In 2017, 814 lawsuits were filed in the United States against companies that neglected to consider this population when developing their products. With stats like these, it's no wonder why accessibility is a hot topic.
 
