@@ -26,7 +26,7 @@ _Quick Start:_
 ## Tech Stack
 **REQUIRED** -- Learn how HelixUI works.
 
-* [[Web Components]]
+* [[Custom Elements]]
 * [[Nunjucks]]
 * [[Testing]]
 * [[Release Process]]
