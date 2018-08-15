@@ -1,4 +1,4 @@
-This guide provides details about browser quirks and workarounds.
+This guide provides notable updates about supported browsers.
 
 * [IE11](#internet-explorer-11)
 * [Edge](#microsoft-edge)
@@ -7,22 +7,18 @@ This guide provides details about browser quirks and workarounds.
 * [Chrome](#google-chrome)
 
 ## Internet Explorer 11
-TBD: [See Issue #112](https://github.com/rackerlabs/helix-ui/issues/112)
+[See Issue #112](https://github.com/rackerlabs/helix-ui/issues/112)
 
 ## Microsoft Edge
-TBD
+* 2017-03-24: [Edge 15 adds CSS Custom Property support](https://blogs.windows.com/msedgedev/2017/03/24/css-custom-properties/#PXdSEbc4ytWlW3Gs.97)
 
 ## Mozilla Firefox
-TBD
+* 2017-11-28: [Firefox announces intent to ship native Custom Elements](https://twitter.com/intenttoship/status/935711322448293889)
+* 2018-01-10: [Firefox nightly adds Custom Elements v1 support](https://twitter.com/FirefoxNightly/status/951009715584225280)
+* v60: `<script type="module">` support shipped
 
 ## Apple Safari
-TBD
+* 2017-03-27: [Safari 10.1 adds native Custom Element support](https://developer.apple.com/library/content/releasenotes/General/WhatsNewInSafari/Articles/Safari_10_1.html)
 
 ## Google Crome
 TBD
-
-# Notable Updates
-* 2017-03-24: [Edge 15 adds CSS Custom Property support](https://blogs.windows.com/msedgedev/2017/03/24/css-custom-properties/#PXdSEbc4ytWlW3Gs.97)
-* 2017-03-27: [Safari 10.1 adds native Custom Element support](https://developer.apple.com/library/content/releasenotes/General/WhatsNewInSafari/Articles/Safari_10_1.html)
-* 2017-11-28: [Firefox announces intent to ship native Custom Elements](https://twitter.com/intenttoship/status/935711322448293889)
-* 2018-01-10: [Firefox nightly adds Custom Elements v1 support](https://twitter.com/FirefoxNightly/status/951009715584225280)
