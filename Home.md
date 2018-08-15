@@ -56,7 +56,6 @@ Pull requests that violate either of these rules will not be accepted.
 * [[Accessibility]]
 * [[Framework Compatibility]]
 * [[Glossary]]
-* [[Polyfills]]
 * [[Supported Browsers]]
 
 ## Resources
