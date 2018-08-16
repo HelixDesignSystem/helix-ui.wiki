@@ -56,7 +56,6 @@ Pull requests that violate either of these rules will not be accepted.
 * [[Accessibility]]
 * [[Framework Compatibility]]
 * [[Glossary]]
-* [[Supported Browsers]]
 
 ## Resources
 **Recommended** -- Below are some additional resources that will help you gain higher mastery of concepts, techniques, and technologies documented in this wiki.
