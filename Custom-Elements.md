@@ -190,3 +190,5 @@ appearance, and behavior).
 # Reference
 
 * Custom Elements Everywhere / Polymer Summit 2017 ([youtube](https://youtu.be/sK1ODp0nDbM?t=10m42s))
+* HTML Element Constructors ([WHATWG](https://html.spec.whatwg.org/multipage/dom.html#html-element-constructors))
+* Custom Elements ([WHATWG](https://html.spec.whatwg.org/multipage/custom-elements.html), ~[W3C](https://w3c.github.io/webcomponents/spec/custom/)~)
