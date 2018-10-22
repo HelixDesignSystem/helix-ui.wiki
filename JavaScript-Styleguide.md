@@ -72,21 +72,22 @@ Element definitions should be organized in a way that places the most important 
 Please adhere to the following ordering:
 
 1. `static get is ()`
-2. `$onCreate ()`
-3. `$onConnect ()`
-4. `$onDisconnect ()`
-5. `static get $observedAttributes ()`
-6. `$onAttributeChange ()`
-7. **PUBLIC** members*
+2. `static get template ()` _(optional)_
+3. `$onCreate ()`
+4. `$onConnect ()`
+5. `$onDisconnect ()`
+6. `static get $observedAttributes ()`
+7. `$onAttributeChange ()`
+8. **PUBLIC** members*
     1. properties
         * alphabetical
         * getter _before_ setter
         * do not separate getter and setter
     2. methods
-8. **PRIVATE** members*
+9. **PRIVATE** members*
     1. properties
     2. methods
-9. **DEPRECATED** members*
+10. **DEPRECATED** members*
     1. properties
     2. methods
 
