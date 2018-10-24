@@ -207,9 +207,9 @@ If any case has failed, then you would see `Build Error (Orange color)` along wi
 * **Mocks/Spies:** `sinon` + `sinon-chai`
 * **Coverage Reporter:** [`istanbul`](https://istanbul.js.org) (via `nyc`)
   * _report format:_ `lcov` (browser viewable)
-* **DOM APIs:** [`jsdom`]( https://www.npmjs.com/package/jsdom)
+* **DOM APIs:** `jsdom`
   * allows us to test functionality dependent on DOM APIs
-* **ESM Compatibility:** [`esm`]( https://www.npmjs.com/package/esm )
+* **ESM Compatibility:** `esm`
   * allows use of ES Module `import`/`export` syntax in CommonJS environment (i.e., NodeJS)
 * **Runner:** `test/run_unit.js`
 
