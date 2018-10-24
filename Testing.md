@@ -197,6 +197,56 @@ If any case has failed, then you would see `Build Error (Orange color)` along wi
 
 **NOTE:** The individual test case that passed or failed are marked by `Green tick mark` and `Orange exclamation mark` followed by the test case id.
 
+
+-----
+
+## Unit Testing
+
+* **Test Runner:** `mocha`
+* **Assertions:** `chai`
+* **Mocks/Spies:** `sinon` + `sinon-chai`
+* **Coverage Reporter:** [`istanbul`](https://istanbul.js.org) (via `nyc`)
+  * _report format:_ `lcov` (browser viewable)
+* **DOM APIs:** [`jsdom`]( https://www.npmjs.com/package/jsdom)
+  * allows us to test functionality dependent on DOM APIs
+* **ESM Compatibility:** [`esm`]( https://www.npmjs.com/package/esm )
+  * allows use of ES Module `import`/`export` syntax in CommonJS environment (i.e., NodeJS)
+* **Runner:** `test/run_unit.js`
+
+### NPM Scripts
+
+```sh
+yarn test:unit     # run unit tests
+yarn test:coverage # generate coverage report
+```
+
+### Notes
+#### Location of Specs
+Specs should be defined alongside their target source. For example:
+
+_Example spec file for `src/helix-ui/utils/index.js`_
+```javascript
+/* src/helix-ui/utils/index.spec.js */
+const Utils = require('./index');  
+
+describe('utils', function () {     
+    it('it should do stuff', () => { 
+        expect(Utils).to.do.something;
+    });
+});
+```
+
+#### Exclude Spec Files in Coverage Report
+We ignore `*.spec.js` files from coverage details using the `nyc.exclude` configuration in `package.json`:
+
+```javascript
+ "nyc": {     
+    "exclude": ["src/**/*.spec.js", "test/run_unit.js"]    
+}, 
+```
+
+-----
+
 # FAQ
 
 #### What if I make a mistake entering my github username?
