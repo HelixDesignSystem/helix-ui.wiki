@@ -7,18 +7,22 @@ Please review ["Building Components"](https://developers.google.com/web/fundamen
 
 _SEEK_
 * **Use semantic HTML elements as much as possible**
-	* Most HTML elements have accessibility features baked into their 
-	  implementation that cannot be imitated by custom elements.
+  * Most HTML elements have accessibility features baked into their implementation that cannot be imitated by custom elements.
 * **Create a custom element if**
-	* you need to define behavior that isn't available in semantic HTML elements
-		* e.g., Tabs, Menus, Popovers, Modals, etc.
-	* you need to decorate Light DOM content with static markup
-	    * e.g., `<hx-error>`
+  * you need to define behavior that isn't available in semantic HTML elements
+    * e.g., Tabs, Menus, Popovers, Modals, etc.
+  * you need to decorate Light DOM content with static markup
+    * e.g., `<hx-error>`
 
 _AVOID_
 * **Avoid creating empty custom elements**
-	* (i.e., no JavaScript prototype, no `customElements.define()`).
-	* The lack of documentation for these elements is confusing to consumers.
+  * (i.e., no JavaScript prototype, no `customElements.define()`).
+  * The lack of documentation for these elements is confusing to consumers.
+* **Avoid creating custom elements for form inputs**
+  * browser APIs currently have no way to hook into form submission logic
+    * if you need styled controls:
+      * if possible, prioritize styling elements directly with CSS
+      * otherwise, wrap native `<input>`, `<select>`, and `<textarea>` elements for styling via Shadow DOM
 
 
 # Styling
