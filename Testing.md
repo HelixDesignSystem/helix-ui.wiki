@@ -4,7 +4,6 @@
 * [Sauce Labs](#sauce-labs)
 * [Unit Testing](#unit-testing)
 * [FAQ](#faq)
-* [Old Notes](#old-notes)
 
 -----
 
