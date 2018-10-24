@@ -1,3 +1,14 @@
+* [Quick Start](#quick-start)
+* [Visual Regression](#visual-regression)
+* [DOM Snapshots](#dom-snapshots)
+* [Sauce Labs](#sauce-labs)
+* [Unit Testing](#unit-testing)
+* [FAQ](#faq)
+* [Old Notes](#old-notes)
+
+-----
+
+
 ## Prerequisites
 Please make sure you [[install the necessary requirements|Setup#testing-requirements]] before continuing.
 
