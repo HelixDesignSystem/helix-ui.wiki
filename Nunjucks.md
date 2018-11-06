@@ -10,7 +10,6 @@ You can read more about Nunjucks functionality in their [documentation](http://m
 # Variables
 Variable | Description | Type
 ----- | ----- | -----
-**_** | Lodash | Lodash
 **site** | [Site Context](#site-context) | Object
 **data** | [Data Context](#data-context) | Object
 **page** | [Page Context](#page-context) | Object
