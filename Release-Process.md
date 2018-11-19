@@ -87,9 +87,25 @@ npm view helix-ui version versions
 # 5. Publish Documentation
 Documentation is published separately from npm assets. This command can be run independently of the above steps to push updated documentation without the need to publish new NPM assets.
 
+## Stable Documentation
+URL: https://rackerlabs.github.io/helix-ui/
+
+### Steps
+From the root of the project, run the following command:
+
 ```bash
 npm run ghpages
 ```
+
+## Pre-Release Documentation
+URL: https://helix-ui.netlify.com
+
+### Steps
+1. Log in to https://app.netlify.com/
+2. Open the **"helix-ui"** site
+3. Navigate to **"Deploys"**
+4. From the **"Trigger Deploy"** dropdown menu, click **"Deploy Site"**.
+5. Wait for Netlify to report status
 
 # 6. Sync master with updated version number
 
