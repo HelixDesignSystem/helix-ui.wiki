@@ -65,14 +65,7 @@ npm version prerelease # 1.0.0-1
 npm version major      # 1.0.0
 ```
 
-# 4. Amend Version Bump Commit
-The default commit message used by `npm version` is lacking. It doesn't follow our commit message format, and it will also trigger a TravisCI build on push to origin.
-
-1. Amend the commit via `git commit --amend`
-2. Update the message in the format of `chore(release): vX.Y.Z [skip ci]`
-
-
-# 5. Publish Assets to NPM
+# 4. Publish Assets to NPM
 **NOTE:** This step requires `npm whoami` to be set up correctly.
 
 To publish new assets to NPM, just run:
@@ -91,14 +84,14 @@ Check the output of:
 npm view helix-ui version versions
 ```
 
-# 6. Publish Documentation
+# 5. Publish Documentation
 Documentation is published separately from npm assets. This command can be run independently of the above steps to push updated documentation without the need to publish new NPM assets.
 
 ```bash
 npm run ghpages
 ```
 
-# 7. Sync master with updated version number
+# 6. Sync master with updated version number
 
 1. Submit a PR against master
 2. Verify that all checks pass
