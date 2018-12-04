@@ -1,7 +1,14 @@
 # Getting Started
 Please review ["Building Components"](https://developers.google.com/web/fundamentals/web-components/) from Google.
 
+# Best Practices
+
+## Avoid Watching Attributes That Don't Affect Element JavaScript
+For every watched attribute, a handler should be defined that reacts to changes of the attribute value.
+
+
 # When to create a Custom Element
+*Needs Reviewed*
 
 [Add flowchart here]
 
