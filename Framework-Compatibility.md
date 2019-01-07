@@ -61,6 +61,38 @@ export class AppModule { }
   * It is a "known and intentional deviation".
   * See [facebook/react#12786](https://github.com/facebook/react/issues/12786) and [facebook/react#6410](https://github.com/facebook/react/issues/6410) for information.
 
+### Component Lifecycle
+All `HTMLElement` (custom element) lifecycle methods are executed in `render()`
+
+#### Mount Phase
+1. `React.Component` - **constructor**
+2. `React.Component` - **componentWillMount()**
+3. `React.Component` - **render()**
+    1. `HTMLElement` - create/connect
+        1. **constructor**
+        2. **attributeChangedCallback()**
+        3. **connectedCallback()**
+4. `React.Component` - **componentDidMount()**
+
+#### Unmount Phase
+1. `React.Component` - **componentWillUnmount()**
+2. `React.Component` - **render()**
+    1. `HTMLElement` - _disconnect_
+        2. **disconnectedCallback()**
+
+#### Upate Phase
+1. `React.Component` - **componentWillUpdate()**
+2. `React.Component` - **render()**
+    1. `HTMLElement` - _disconnect_
+        1. **disconnectedCallback()**
+    1. `HTMLElement` - _create/connect_
+        1. **constructor**
+        2. **attributeChangedCallback()**
+        3. **connectedCallback()**
+
+
+
+
 ## Vue 2.x
 * **FYI**: nesting a `<div>` within a `<p>` seems to break data binding in VueJS 2.5 
   * ([codepen example](https://codepen.io/CITguy/pen/gKWVBE))
