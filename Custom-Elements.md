@@ -1,3 +1,5 @@
+[Add TOC Here]
+
 # Best Practices
 Please review ["Building Components"](https://developers.google.com/web/fundamentals/web-components/) from Google before continuing.
 
