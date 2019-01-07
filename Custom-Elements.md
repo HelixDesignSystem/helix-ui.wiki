@@ -69,7 +69,7 @@ overall application state.
 	  attribute
 
 
-### Configure State via Properties
+### Configure element state via properties
 Using methods to modify state adds unnecessary complexity to both implementation 
 and consumption.
 
@@ -144,7 +144,7 @@ Let's start by defining some terms:
   * Vanilla control behavior _remains in LightDOM_
 
 
-### Avoid Custom Controls
+### Avoid custom controls
 **Keep all submittable controls in the LightDOM.**
 
 Currently, no APIs exist to tap into the hardcoded behavior of `<form>`. 
@@ -193,7 +193,7 @@ appearance, and behavior).
 -----
 
 # When to create a Custom Element
-*Needs Reviewed*
+*NEEDS REVIEW*
 
 [Add flowchart here]
 
@@ -215,14 +215,6 @@ _AVOID_
     * if you need styled controls:
       * if possible, prioritize styling elements directly with CSS
       * otherwise, wrap native `<input>`, `<select>`, and `<textarea>` elements for styling via Shadow DOM
-
-
-
-
-
-
-
-
 
 
 # Reference
