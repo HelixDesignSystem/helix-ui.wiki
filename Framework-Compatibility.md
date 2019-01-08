@@ -61,7 +61,7 @@ export class AppModule { }
   * It is a "known and intentional deviation".
   * See [facebook/react#12786](https://github.com/facebook/react/issues/12786) and [facebook/react#6410](https://github.com/facebook/react/issues/6410) for information.
 
-### Component Lifecycle
+### React Component Lifecycle
 All `HTMLElement` (custom element) lifecycle methods are executed in `render()`
 
 #### Mount Phase
