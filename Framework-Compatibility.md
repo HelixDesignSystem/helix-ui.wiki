@@ -16,6 +16,11 @@ _(a.k.a. No framework)_
   * [Node](https://developer.mozilla.org/en-US/docs/Web/API/Node) &larr;
     [Element](https://developer.mozilla.org/en-US/docs/Web/API/Element) &larr;
     [HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement)
+* **WARNING**: Be aware that `autocomplete` for forms has browser compatibility issues.
+  * [caniuse (autocomplete)](https://caniuse.com/#search=autocomplete)
+  * [chromium bug (ignores autocomplete)](https://bugs.chromium.org/p/chromium/issues/detail?id=468153#c164) - _wontfix_
+  * [chromium bug (valid use cases for autocomplete)](https://bugs.chromium.org/p/chromium/issues/detail?id=587466)
+  * [whatwg (autofill)](https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#autofill)
 
 ## Angular 1.x
 TBD
