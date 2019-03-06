@@ -35,12 +35,9 @@ We must prefix all definitions with `hx` or `Hx` to avoid namespace conflicts an
 Based on observation, consumers find it more natural to type `<hx-parent-child>` rather than `<hx-parentchild>`.
 
 * Strive to name custom elements after applicable ARIA roles, if possible.
-  * e.g. `<hx-tablist>` is named after the `tablist` ARIA role.
-* Be consistent across elements within the same component.
-  * For example:
-    * `<hx-tabcontent>` and `<hx-tabset>` don't match any ARIA role
-    * `<hx-tab>`, `<hx-tablist>`, and `<hx-tabpanel>` match `tab`, `tablist`, and `tabpanel` roles (respectively)
-    * Staying consistent with the non-kebabcase format across Tab elements reduces cognitive overhead.
+  * e.g. `<hx-tab-list>` is named after the `tablist` ARIA role.
+* Avoid abbreviations
+  * e.g., `<hx-foobar-control>` is preferred over `<hx-foobar-ctrl>`
 
 _Recommended:_
 ```html
