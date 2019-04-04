@@ -52,16 +52,16 @@ npm version (major | minor | patch | premajor | preminor | prepatch | prerelease
 Say we're currently at `0.0.1` of HelixUI.
 
 ```bash
-npm version prepatch   # 0.0.2-0
-npm version prerelease # 0.0.2-1
+npm version prepatch   # 0.0.2-rc.0
+npm version prerelease # 0.0.2-rc.1
 npm version patch      # 0.0.2
 
-npm version preminor   # 0.1.0-0
-npm version prerelease # 0.1.0-1
+npm version preminor   # 0.1.0-rc.0
+npm version prerelease # 0.1.0-rc.1
 npm version minor      # 0.1.0
 
-npm version premajor   # 1.0.0-0
-npm version prerelease # 1.0.0-1
+npm version premajor   # 1.0.0-rc.0
+npm version prerelease # 1.0.0-rc.1
 npm version major      # 1.0.0
 ```
 
