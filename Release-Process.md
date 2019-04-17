@@ -17,7 +17,7 @@ The `npm` command will package up everything in `dist/` and publish to npmjs.org
 
 ```bash
 # Clean up development files
-rm -rf dist/
+rm -rf dist public
 
 # Update working copy to latest changes in master
 git checkout master
