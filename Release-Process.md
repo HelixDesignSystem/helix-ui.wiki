@@ -16,7 +16,7 @@ Ask a HelixUI dev for help, before you continue.
 The `npm` command will package up everything in `dist/` and publish to npmjs.org, so you want to make sure that it's as clean as possible. 
 
 ```bash
-# Clean up development files
+# Clean up generated files
 rm -rf dist public
 
 # Update working copy to latest changes in master
