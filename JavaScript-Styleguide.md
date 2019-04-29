@@ -3,7 +3,7 @@ You have access to modern JavaScript language features, because we use
 webpack/rollup + babel to compile assets to ES2015/ES5 syntax.
 
 ## Alphabetize whenever possible
-To ensure that definitions are defined in a logical way, take every opportunity to arrange definitions alphabetically whenever possible.
+To ensure that definitions are defined in a logical way, take every opportunity to arrange definitions alphanumerically, based on ASCII character values (excluding surrounding syntax) whenever possible.
 
 * `$observedAttributes`
 * `case` statements within a `switch` structure
@@ -18,7 +18,8 @@ class Foobar {
       'another-thing',
       'bang', 
       'bar', 
-      'foo', 
+      'foo',
+      'foo-bar', 
     ];
   }
 
@@ -43,7 +44,8 @@ class Foobar {
 class Foobar {
   static get $observedAttributes () {
     return [
-      'foo', 
+      'foo-bar',
+      'foo',
       'bar', 
       'bang', 
       'another-thing',
