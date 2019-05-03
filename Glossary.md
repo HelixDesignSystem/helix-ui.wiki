@@ -24,7 +24,7 @@ This is likely what folks are referring to when they say "custom element". Auton
 This type of custom element is similar to:
 * React Components
 * VueJS Components
-* Angular 1.x Element Directives
+* AngularJS Element Directives
 
 _Example_
 ```html
