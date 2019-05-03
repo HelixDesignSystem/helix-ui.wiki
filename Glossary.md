@@ -16,7 +16,10 @@ Mixed
 * [Upgrade](#upgrade)
 
 ## Anchor
-An anchor (`<a>`) can be used to define an anchor point in an HTML document. Without the `href` attribute, an anchor behaves like a normal inline element. An anchor is not added to the tab focus order.
+An anchor (`<a>`) can be used to define an anchor point in an HTML document. 
+
+* Without the `href` attribute, an anchor behaves like a normal inline element. 
+* An anchor is not added to the tab focus order.
 
 ## Autonomous Custom Element
 This is likely what folks are referring to when they say "custom element". Autonomous custom elements implement behavior "from scratch".
