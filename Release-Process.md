@@ -1,5 +1,9 @@
-# Prerequisites
-The `npm whoami` command should respond with "helix-ui".
+# Release to NPM
+
+## 0. Preparation
+
+### 0.0 Verify NPM authentication
+`npm whoami` command should respond with "helix-ui"
 
 ```bash
 $ npm whoami
@@ -10,21 +14,31 @@ If a different value or no value comes back, **STOP!**
 
 Ask a HelixUI dev for help, before you continue.
 
-------
+### 0.1 Verify local dev servers are stopped
 
-# 1. Prepare Files
+Stop all `yarn start` or `yarn serve` commands.
+
+### 0.2 Update working copy to latest changes in `master`
+```bash
+git checkout master
+git pull
+```
+
+### 0.3 Clean up generated assets
 The `npm` command will package up everything in `dist/` and publish to npmjs.org, so you want to make sure that it's as clean as possible. 
 
 ```bash
 # Clean up generated files
 rm -rf dist public
-
-# Update working copy to latest changes in master
-git checkout master
-git pull
 ```
+_The `prepublish` script will handle recompiling assets before things get sent to NPM._
 
-_The `prepublish` script will handle recompiling before things get sent to NPM._
+### 0.4 Install fresh dependencies
+Development dependencies should be reinstalled to minimize the chances for unexpected errors.
+
+```bash
+yarn install:clean
+```
 
 
 # 2. Create Release Branch
@@ -84,7 +98,18 @@ Check the output of:
 npm view helix-ui version versions
 ```
 
-# 5. Publish Documentation
+# 6. Sync master with updated version number
+
+1. Submit a PR against master
+2. Verify that all checks pass
+3. Merge PR
+4. Delete version branch
+
+
+=====
+
+
+# Publish Documentation
 Documentation is published separately from npm assets. This command can be run independently of the above steps to push updated documentation without the need to publish new NPM assets.
 
 ## Stable Documentation
@@ -106,10 +131,3 @@ URL: https://helix-ui.netlify.com
 3. Navigate to **"Deploys"**
 4. From the **"Trigger Deploy"** dropdown menu, click **"Deploy Site"**.
 5. Wait for Netlify to report status
-
-# 6. Sync master with updated version number
-
-1. Submit a PR against master
-2. Verify that all checks pass
-3. Merge PR
-4. Delete version branch
