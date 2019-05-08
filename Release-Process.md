@@ -1,6 +1,6 @@
+* [Preparation](#preparation)
 * [Releasing to NPM](#releasing-to-npm)
   * [Prerequisites](#prerequisites)
-  * [Preparation](#preparation)
   * [Create Release Branch](#create-release-branch)
   * [Bump Version](#bump-version)
   * [Publish Assets](#publish-assets)
@@ -10,6 +10,37 @@
   * [Pre-release Docs](#pre-release-docs)
 
 -----
+# Preparation
+
+## Stop Local Dev Servers
+Stop all `yarn start` or `yarn serve` commands.
+
+## Update working copy to latest changes in `master`
+To release the latest code, you'll need the latest code 😄.
+
+```bash
+git checkout master
+git pull
+```
+
+## Clean up generated assets
+To ensure a clean release, you'll want to make sure that generated assets are created as cleanly as possible.
+
+* The `npm publish` command will package up everything in `dist/` and publish to [NPM](npmjs.org).
+* The `npm run ghpages` command will push files in `public/`.
+
+```bash
+# Clean up generated files
+rm -rf dist public
+```
+_The `prepublish` script will handle recompiling assets before things get sent to NPM._
+
+## Install fresh dependencies
+Development dependencies should be reinstalled to minimize the chances for unexpected errors.
+
+```bash
+yarn install:clean
+```
 
 # Releasing to NPM
 
@@ -25,39 +56,7 @@ If a different value or no value comes back, **STOP!**
 
 Ask a HelixUI dev for help, before you continue.
 
-## 1. Preparation
-
-### 1.1 Stop Local Dev Servers
-Stop all `yarn start` or `yarn serve` commands.
-
-### 1.2 Update working copy to latest changes in `master`
-To release the latest code, you'll need the latest code 😄.
-
-```bash
-git checkout master
-git pull
-```
-
-### 1.3 Clean up generated assets
-To ensure a clean release, you'll want to make sure that generated assets are created as cleanly as possible.
-
-* The `npm publish` command will package up everything in `dist/` and publish to [NPM](npmjs.org).
-* The `npm run ghpages` command will push files in `public/`.
-
-```bash
-# Clean up generated files
-rm -rf dist public
-```
-_The `prepublish` script will handle recompiling assets before things get sent to NPM._
-
-### 1.4 Install fresh dependencies
-Development dependencies should be reinstalled to minimize the chances for unexpected errors.
-
-```bash
-yarn install:clean
-```
-
-## 2. Create Release Branch
+## 1. Create Release Branch
 Given that the release tasks will update `package.json`, we want to make sure we stick to a feature branch workflow so that we can merge the version changes back into `master`. 
 
 The name of this branch doesn't matter, but it does need to be based off `master`.
@@ -68,7 +67,7 @@ A good naming convention to follow is `release-{VERSION}` (e.g., `release-v0.16.
 git checkout -t -b release-{VERSION}
 ```
 
-## 3. Bump Version
+## 2. Bump Version
 npm already has logic built-in to bump the version number. 
 Run `npm help version` for more information.
 
@@ -96,7 +95,7 @@ npm version prerelease # 1.0.0-rc.1
 npm version major      # 1.0.0
 ```
 
-## 4. Publish Assets
+## 3. Publish Assets
 **NOTE:** This step requires `npm whoami` to be set up correctly.
 
 To publish new assets to NPM, just run:
@@ -115,16 +114,13 @@ Check the output of:
 npm view helix-ui version versions
 ```
 
-## 5. Update Master
+## 4. Update Master
 Because `npm version` uses and modifies `package.json`, you'll need to merge changes back into master so that future releases will start with the correct version.
 
 1. Push your branch to github
 2. Submit a PR against the `master` branch
 3. Merge the PR
-  * It's a one-line change to a non-functional file, so there's no chance it'll break functionality of distributed assets.
 4. Delete version branch
-5. ???
-6. Profit!!!
 
 
 -----
