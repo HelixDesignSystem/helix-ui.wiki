@@ -140,8 +140,17 @@ Documentation for functionality that is available on NPM.
 URL: https://rackerlabs.github.io/helix-ui/
 
 ### Steps
-From the root of the project, run the following command:
 
+#### 1. Update working copy to latest changes in `master`
+Publish the latest docs, you'll need the latest code.
+
+```bash
+git checkout master
+git pull
+```
+
+#### 2. Publish to GitHub
+ 
 ```bash
 npm run ghpages
 ```
