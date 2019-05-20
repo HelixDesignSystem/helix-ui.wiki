@@ -1,15 +1,19 @@
 Even though HelixUI strives to remain platform-agnostic, we also want to build functionality in a way that provides the least resistance for integration into a consumer's technology stack. As such, you should avoid implementing any business logic into new functionality (no API calls, no permission/authorization logic, no URLs, etc.).
 
-The frameworks we aim for the most compatibility are:
+Click one of the links below to read about HelixUI compatibility for various frameworks.
 
-* [Vanilla HTML](#vanilla-html) (i.e., no framework)
-* [Angular 1.x](#angular-1x)
-* [React 16+](#react-16)
-* [VueJS 2.x](#vuejs-2x)
+| Framework | Versions | Supported? |
+| ----- | ----- | ----- |
+| [Vanilla HTML / No Framework](#vanilla-html) | n/a | **YES** |
+| [AngularJS](#angularjs-1x) | `0.x - 1.x` | _no_ |
+| [Angular](#angular-2)* | `2.0+` | **YES** |
+| [React 15](#react-15) | `15.x` | _no_ |
+| [React 16+](#react-16) | `16.0+` | **YES** |
+| [VueJS 2.x](#vuejs-2x) | `2.x` | **YES** |
 
 Keep reading to learn more about framework compatibility issues and strategies to correct or work around them.
 
-## Vanilla HTML
+# Vanilla HTML
 _(a.k.a. No framework)_
 
 * Be aware of built-in methods and properties of HTMLElement and its prototype chain.
@@ -22,12 +26,17 @@ _(a.k.a. No framework)_
   * [chromium bug (valid use cases for autocomplete)](https://bugs.chromium.org/p/chromium/issues/detail?id=587466)
   * [whatwg (autofill)](https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#autofill)
 
-## Angular 1.x
-TBD
+# AngularJS 1.x
+**AngularJS (0.x - 1.x) is not supported.**
 
-## Angular 2+
+However, according to [custom-elements-everywhere.com](https://custom-elements-everywhere.com/#angularjs), AngularJS 1.7.8 has perfect compatibility with custom elements.  Compatibility with earlier versions of AngularJS 1.x are unknown, though.
 
-### @angular/cli
+If you are using AngularJS, you might want to consider upgrading or porting to a modern framework.  As [announced by the AngularJS team](https://blog.angular.io/stable-angularjs-and-long-term-support-7e077635ee9c), AngularJS 1.7 is the last feature release and will remain in a 3-year Long Term Support period.  On June 30, 2021, AngularJS will reach the end of its support.
+
+
+# Angular 2+
+
+## @angular/cli
 If you want use [`@angular/cli`](https://www.npmjs.com/package/@angular/cli) to bootstrap your application, you'll need to make sure to do the following to ensure maximum compatibility with HelixUI.
 
 1. copy `node_modules/helix-ui/` assets to `src/assets/helix-ui/`
@@ -60,13 +69,7 @@ import { AppComponent } from './app.component';
 export class AppModule { }
 ```
 
-## React 16+
-* _TODO:_ Using `ref` to attach event listeners
-* **Warning**: React's synthetic events violate non-bubbling specifications.
-  * It is a "known and intentional deviation".
-  * See [facebook/react#12786](https://github.com/facebook/react/issues/12786) and [facebook/react#6410](https://github.com/facebook/react/issues/6410) for information.
-
-### What about React 15?
+# React 15
 **React 15 is not supported.** 
 
 It lacks support for the `slot` attribute, which is required in order to take advantage of Light DOM redistribution into Shadow DOM slots.  For this redistribution to happen, the `slot` attribute needs to be present in the rendered markup.
@@ -104,10 +107,16 @@ _React 16+ Renders the following:_ (the `slot` attribute is still present)
 </hx-custom-element>
 ```
 
-### React Component Lifecycle
+# React 16+
+* _TODO:_ Using `ref` to attach event listeners
+* **Warning**: React's synthetic events violate non-bubbling specifications.
+  * It is a "known and intentional deviation".
+  * See [facebook/react#12786](https://github.com/facebook/react/issues/12786) and [facebook/react#6410](https://github.com/facebook/react/issues/6410) for information.
+
+## React Component Lifecycle
 All `HTMLElement` (custom element) lifecycle methods are executed in `render()`
 
-#### Mount Phase
+### Mount Phase
 1. `React.Component` - **constructor**
 2. `React.Component` - **componentWillMount()**
 3. `React.Component` - **render()**
@@ -117,13 +126,13 @@ All `HTMLElement` (custom element) lifecycle methods are executed in `render()`
         3. **connectedCallback()**
 4. `React.Component` - **componentDidMount()**
 
-#### Unmount Phase
+### Unmount Phase
 1. `React.Component` - **componentWillUnmount()**
 2. `React.Component` - **render()**
     1. `HTMLElement` - _disconnect_
         2. **disconnectedCallback()**
 
-#### Upate Phase
+### Update Phase
 1. `React.Component` - **componentWillUpdate()**
 2. `React.Component` - **render()**
     1. `HTMLElement` - _disconnect_
@@ -134,14 +143,13 @@ All `HTMLElement` (custom element) lifecycle methods are executed in `render()`
         3. **connectedCallback()**
 
 
-
-
-## Vue 2.x
+# Vue 2.x
 * **FYI**: nesting a `<div>` within a `<p>` seems to break data binding in VueJS 2.5 
   * ([codepen example](https://codepen.io/CITguy/pen/gKWVBE))
   * trying to track down the reason why this breaks
   * To be continued...
 
-## Resources
+# Resources
 * [Custom Elements Everywhere](https://custom-elements-everywhere.com/)
-* [Bypass synthetic event system for Web Component events](https://github.com/facebook/react/issues/7901)  (facebook/react#7901)
+* [Bypass synthetic event system for Web Component events (React)](https://github.com/facebook/react/issues/7901)  (facebook/react#7901)
+* [Stable AngularJS and Long Term Support](https://blog.angular.io/stable-angularjs-and-long-term-support-7e077635ee9c)
