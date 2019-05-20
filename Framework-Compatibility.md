@@ -4,7 +4,7 @@ The frameworks we aim for the most compatibility are:
 
 * [Vanilla HTML](#vanilla-html) (i.e., no framework)
 * [Angular 1.x](#angular-1x)
-* [React 15+](#react-15)
+* [React 16+](#react-16)
 * [VueJS 2.x](#vuejs-2x)
 
 Keep reading to learn more about framework compatibility issues and strategies to correct or work around them.
@@ -60,12 +60,49 @@ import { AppComponent } from './app.component';
 export class AppModule { }
 ```
 
-## React 15+
+## React 16+
 * _TODO:_ Using `ref` to attach event listeners
-* (React 15, only) ... the `slot` attribute 🤦‍♂️
 * **Warning**: React's synthetic events violate non-bubbling specifications.
   * It is a "known and intentional deviation".
   * See [facebook/react#12786](https://github.com/facebook/react/issues/12786) and [facebook/react#6410](https://github.com/facebook/react/issues/6410) for information.
+
+### What about React 15?
+**React 15 is not supported.** 
+
+It lacks support for the `slot` attribute, which is required in order to take advantage of Light DOM redistribution into Shadow DOM slots.  For this redistribution to happen, the `slot` attribute needs to be present in the rendered markup.
+
+React 15 ignores unknown attributes and `slot` isn't a known attribute, so it's missing from the rendered markup. This results in Light DOM elements being redistributed into the wrong Shadow DOM slots.
+
+_Assume the following React/JSX Template:_
+```html
+<hx-custom-element>
+  <p id="first">
+    I will be redistributed into the default, unnamed slot in Shadow DOM.
+  </p>
+
+  <p id="second" slot="extra">
+    I should be redistributed into the "extra" slot in Shadow DOM.
+    React 15 doesn't include [slot="extra"], so I get redistributed 
+    into the default, unnamed slot instead.
+  </p>
+</hx-custom-element>
+```
+
+_React 15 Renders the following:_ (notice how `slot` is missing from `<p id="second">`)
+```html
+<hx-custom-element>
+  <p id="first">...</p>
+  <p id="second">...</p>
+</hx-custom-element>
+```
+
+_React 16+ Renders the following:_ (the `slot` attribute is still present)
+```html
+<hx-custom-element>
+  <p id="first">...</p>
+  <p id="second" slot="extra">...</p>
+</hx-custom-element>
+```
 
 ### React Component Lifecycle
 All `HTMLElement` (custom element) lifecycle methods are executed in `render()`
