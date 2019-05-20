@@ -6,7 +6,7 @@ Click one of the links below to read about HelixUI compatibility for various fra
 | ----- | ----- | ----- |
 | [Vanilla HTML / No Framework](#vanilla-html) | n/a | **YES** |
 | [AngularJS](#angularjs-1x) | `0.x - 1.x` | _no_ |
-| [Angular](#angular-2)* | `2.0+` | **YES** |
+| [Angular](#angular-2) | `2.0+` | **YES** |
 | [React 15](#react-15) | `15.x` | _no_ |
 | [React 16+](#react-16) | `16.0+` | **YES** |
 | [VueJS 2.x](#vuejs-2x) | `2.x` | **YES** |
