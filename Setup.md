@@ -21,11 +21,6 @@
     * [Mac](https://gist.github.com/JeOam/a926dbb5145c4d0789c1)
     * [CentOS](https://gist.github.com/rjurney/7c855a0afa48777755d2)
 
-# Designer Setup
-0. Clone the `art` branch
-    * `git clone -b art git@github.com:rackerlabs/helix-ui.git`
-1. Install [Sketch](https://sketchapp.com/) version 47 or later
-
 # Accessibility
 ## Configuring Firefox on Mac for Keyboard Navigation
 Certain browsers (Firefox) use the Mac OS system settings to apply keyboard navigation accessibility. To enable full keyboard navigation, enable the Keyboard setting shown in the image below.
