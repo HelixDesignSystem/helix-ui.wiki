@@ -1,3 +1,5 @@
+**TODO: move to API docs**
+
 The `HXElement` class provides some syntactic sugar on top of native web component APIs to help reduce the boilerplate needed to build new custom elements.
 
 * [`static get is()`](#static-get-is)
