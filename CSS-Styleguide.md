@@ -140,30 +140,61 @@ extremely limited). This layer is where you'd add such styling.
 
 
 ## Theming API
-**draft**
 
-### ProMo
-* **Pro**perty
-  * `--borderColor`
-* **Mo**difier
-  * `--borderColor--hover`
+### Custom Property Naming Convention
+**E**lement + **P**roperty + **M**odifier (EPM)
 
-### Guidelines
-* Use lowerCamelCase of CSS property name
-  * `backgroundColor` not `background-color`
-* Use Modifier for different states
-  * Omit for default state
-  * `--backgroundColor--hover`, `--backgroundColor--focus`, `--backgroundColor--active`
+Naming should follow one of the following formats:
 
+```sh
+--hxPropName: value;
+--hxPropName--modifier: value;
+--hxElementName-propName: value;
+--hxElementName-propName--modifier: value;
+```
 
-```less
+1. **Prefix**
+    * always use `--hx` prefix to avoid naming conflicts with 3rd party CSS
+2. _Element_ (optional)
+    * always `UpperCamelCase`
+    * always followed by a single hyphen (`-`) to separate from Property
+3. **Property**
+    * `lowerCamelCase` when Element present
+        * e.g., `backgroundColor`, `borderColor`, `boxShadow`, etc.
+    * otherwise `UpperCamelCase`
+        * e.g., `BackgroundColor`, `BorderColor`, `BoxShadow`, etc.
+4. _Modifier_ (optional)
+    * always lead with double hyphen (`--`)
+    * always `lowerCamelCase`
+    * useful to differentiate states
+        * omit for default state
+        * e.g., `--hover`, `--focus`, `--active`, etc.
+
+**SEEK:** 👍 
+
+```css
 :root {
-  --backgroundColor: black;
-  --backgroundColor--hover: blue;
-  --backgroundColor--active: navy;
-  --backgroundColor--active-focus: cyan;
+  --hxBackgroundColor: black;
+  --hxBackgroundColor--hover: blue;
+  --hxBackgroundColor--active: navy;
+  --hxBackgroundColor--active-focus: cyan;
 }
 ```
+
+**AVOID:** 👎 
+```css
+hx-thing {
+  /* may conflict with 3rd party CSS */
+  --backgroundColor: black; 
+
+  /* confusing prefix + prop capitalization */
+  --hxbackgroundColor--hover: blue; 
+
+  /* too BEM-like and doesn't adhere to '-' delimiter */
+  --hxThing__backgroundColor: white;
+}
+```
+
 
 # OTHER
 * [Mobile First Media Queries](https://css-tricks.com/logic-in-media-queries/#article-header-id-6)
