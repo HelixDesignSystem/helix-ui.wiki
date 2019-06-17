@@ -66,7 +66,9 @@ The absolute first thing you should define is the `lang` HTML attribute on the `
 There are two pieces to keyboard interaction: Navigation and Activation.
 
 #### Keyboard Navigation
-Keyboard navigation is added via the `tabindex` HTML attribute, if the element doesn't have native tab ordering (see [Native Focusable Elements](#native-focusable-elements)).
+Keyboard navigation is _added_ via the `tabindex` HTML attribute or the `tabIndex` element property, if the element doesn't have native tab ordering (see [Native Focusable Elements](#native-focusable-elements)).
+
+* Keyboard navigation should never escape open dialog widgets (popovers, modals, etc.).
 
 value | result
 ----- | ------
@@ -78,6 +80,7 @@ The following CSS should be applied to prevent the visual focus outline for item
 
 ```less
 [tabindex="-1"] {
+  box-shadow: none;
   outline: none;
 }
 ```
@@ -92,12 +95,12 @@ property | description
 ----- | -----
 `role` | Describes behavior of an element
 `aria-label` | Sets the text to be spoken by the screen reader.
-`aria-labeled-by` | Points to one or more elements that describe the current element.
+`aria-labeledby` | Points to one or more elements that describe the current element.
 
 
 ### Native Focusable Elements
-* Buttons (`<button>`, `<input type="button">`)
-* Inputs (`<input>`, `<textarea>`)
+* Buttons (`<button>`, `<input type="button">`, `<input type="reset">`)
+* Inputs (`<input>`, `<textarea>`, `<select>`)
 * [[Links|Glossary#link]] (`<a href="...">`)
 
 Link | Anchor
