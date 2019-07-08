@@ -5,8 +5,6 @@
 - [ ] TODO: separate each bullet point into its own section
 
 * 2 spaces per indent. No tabs.
-* Avoid shorthand properties
-  * `background: lime;` isn't the same as `background-color: lime;`
 * CSS imports before all other content in stylesheet (including banner comments)
 * Always quote URLs and attribute values.
 * Use double-quote (matches HTML)
@@ -19,6 +17,12 @@
 * one space after colon. no space before.
 * one space after comma. no space before.
 * alphabetize property names
+
+## Use Shorthand Properties with Caution
+Although CSS shorthand properties are useful to reduce the size of compiled assets, related properties may get defaulted to a value that is not desirable. 
+
+* Double-check expanded properties being set by CSS shorthand
+  * `background: lime;` isn't the same as `background-color: lime;`
 
 ## Custom Properties
 (_a.k.a. CSS Variables_) Not all browser support custom properties, so you'll need to make sure you have a fallback property for legacy browsers.
