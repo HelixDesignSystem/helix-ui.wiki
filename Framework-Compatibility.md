@@ -130,7 +130,7 @@ All `HTMLElement` (custom element) lifecycle methods are executed in `render()`
 1. `React.Component` - **componentWillUnmount()**
 2. `React.Component` - **render()**
     1. `HTMLElement` - _disconnect_
-        2. **disconnectedCallback()**
+        1. **disconnectedCallback()**
 
 ### Update Phase
 1. `React.Component` - **componentWillUpdate()**
