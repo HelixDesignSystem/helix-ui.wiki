@@ -1,5 +1,5 @@
 * [Licensing](#licensing)
-* [Git Flow](git-flow)
+* [Git Flow](github-flow)
 * [Commit Message Format](commit-message-format)
 
 ---
