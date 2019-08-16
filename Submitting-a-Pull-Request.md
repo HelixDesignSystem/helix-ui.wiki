@@ -1,4 +1,9 @@
-**!! IN PROGRESS !!**
+* [Licensing](#licensing)
+* [Git Flow](git-flow)
+* [Commit Message Format](commit-message-format)
+
+---
+Contributions to HelixUI are submitted through Pull Requests using the Github Flow workflow.
 
 ## Licensing
 Pull requests that violate [[licensing rules|Home#licensing]] will not be accepted.
