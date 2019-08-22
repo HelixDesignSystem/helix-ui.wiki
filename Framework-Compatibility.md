@@ -153,3 +153,4 @@ All `HTMLElement` (custom element) lifecycle methods are executed in `render()`
 * [Custom Elements Everywhere](https://custom-elements-everywhere.com/)
 * [Bypass synthetic event system for Web Component events (React)](https://github.com/facebook/react/issues/7901)  (facebook/react#7901)
 * [Stable AngularJS and Long Term Support](https://blog.angular.io/stable-angularjs-and-long-term-support-7e077635ee9c)
+* [ECMAScript Feature Compatibility Table](https://kangax.github.io/compat-table/)
