@@ -28,7 +28,7 @@ _Quick Start:_
 
 * [[Custom Elements]]
 * [[Nunjucks]]
-* [[Testing]]
+* [[Testing Guidelines]]
 * [[Release Process]]
 
 ## Licensing
