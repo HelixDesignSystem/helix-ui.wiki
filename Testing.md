@@ -129,8 +129,6 @@ Tunnel is a queue that runs all our selenium tests, and all traffic from each of
     ```
 0. Go to the password safe and request permission to access the credentials for Sauce Labs: 
 
-   [[https://passwordsafe.corp.rackspace.com/]]
-
    After successful login to password safe, the credentials `username and access key` are located under the folder `helix-ui`.
 
 0. Download Sauce Connect from:
