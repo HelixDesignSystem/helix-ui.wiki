@@ -17,6 +17,7 @@
 * one space after colon. no space before.
 * one space after comma. no space before.
 * alphabetize property names
+* Always prefix classes with `hx` using `hxLowerCamelCase` notation
 
 ## Use Shorthand Properties with Caution
 Although CSS shorthand properties are useful to reduce the size of compiled assets, related properties may get defaulted to a value that is not desirable. 
