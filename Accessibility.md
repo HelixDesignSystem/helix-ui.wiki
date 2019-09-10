@@ -113,3 +113,4 @@ Receives focus in tab order. | No focus given.
 * [ARIA Techniques](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques) (MDN)
 * [Web Component Checklist](https://www.paciellogroup.com/blog/2014/09/web-components-punch-list/) (The Paciello Group)
 * [Accessibility according to actual people with disabilities](https://axesslab.com/accessibility-according-to-pwd/) (axess lab)
+* [Research: Accessible Paragraph Widths](https://codepen.io/CITguy/pen/yomwRN) (CodePen: [@CITguy](https://codepen.io/CITguy/))
