@@ -109,6 +109,7 @@ Link | Anchor
 Receives focus in tab order. | No focus given.
 
 ## Resources
-* [WAI-ARIA Authoring Practices (W3C)](https://www.w3.org/TR/wai-aria-practices/)
-* [ARIA Techniques (MDN)](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques)
-* [Web Component Checklist (The Paciello Group)](https://www.paciellogroup.com/blog/2014/09/web-components-punch-list/)
+* [WAI-ARIA Authoring Practices](https://www.w3.org/TR/wai-aria-practices/) (W3C)
+* [ARIA Techniques](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques) (MDN)
+* [Web Component Checklist](https://www.paciellogroup.com/blog/2014/09/web-components-punch-list/) (The Paciello Group)
+* [Accessibility according to actual people with disabilities](https://axesslab.com/accessibility-according-to-pwd/) (axess lab)
