@@ -1,6 +1,7 @@
 *draft*
 
-## Submitting a PR
+## Pull Requests
+Please read the following guidelines before submitting a pull request (PR).
 
 ### LGTMs
 Keep all of the LGTM's in the PR comment
