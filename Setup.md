@@ -10,6 +10,9 @@
         * **nvm**: `nvm install $(cat .node-version)`
 3. [Install `yarn`](https://yarnpkg.com/en/docs/install)
 4. `yarn install`
+5. Setup git hooks
+    * From the root of the project, run...
+        * `./scripts/setup-git-hooks.sh`
 
 
 # QE Setup
