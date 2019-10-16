@@ -34,7 +34,7 @@ Expands on Single-Line message rules with the addition of an optional `<body>` a
 
 [<footers>]
 ```
-* If the commit includes breaking changes, add the `"!"` to the header in addition to providing a `BREAKING CHANGE` footer to add more details about the breaking changes. 
+If the commit includes breaking changes, always add the exclamation point `"!"` to the header _in addition to_ providing a `BREAKING CHANGE` footer to add more details about the breaking changes.  This allows for quick scanning of `git log` output for commits that introduce breaking changes, in addition to providing details in the multi-line message.
 
 ## Commit Types
 * **build**
