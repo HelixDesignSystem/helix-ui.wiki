@@ -91,7 +91,7 @@ BREAKING CHANGE: Remove deprecated `<hx-thingamabob>`
 
 ### Issue References
 ```
-fix: issue 5678
+fix(css): issue 5678
 
 Fixes #5678
 ```
