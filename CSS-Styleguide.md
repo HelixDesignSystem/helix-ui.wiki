@@ -7,7 +7,7 @@
 * 2 spaces per indent. No tabs.
 * CSS imports before all other content in stylesheet (including banner comments)
 * Always quote URLs and attribute values.
-* Use double-quote (matches HTML)
+* Always use double-quotes (matches HTML)
 * No unit for `0` values.
 * one selector per line
 * one property per line
@@ -20,8 +20,9 @@
 * Always prefix classes with `hx` using `hxLowerCamelCase` notation
 
 ## Use Shorthand Properties with Caution
-Although CSS shorthand properties are useful to reduce the size of compiled assets, related properties may get defaulted to a value that is not desirable. 
+Although CSS shorthand properties are useful to reduce the size of compiled assets, related properties may get defaulted to a value that is not desirable.
 
+* [Shorthands have long effects](https://mxb.dev/blog/the-css-mindset/#h-shorthands-have-long-effects)
 * Double-check expanded properties being set by CSS shorthand
   * `background: lime;` isn't the same as `background-color: lime;`
 
@@ -34,10 +35,29 @@ n/a   | 15+   | 49+    | 9.1+   | 31+     | 36+
 
 ```less
 .hxFoobar {
-  /* legacy browsers */
+  /* Fallback Styles (legacy browsers) */
   background-color: gray;
-  /* modern browsers - overrides above, legacy browsers ignore it */
+
+  /* Modern Styles (modern browsers) */
+  /* overrides above, legacy browsers ignore it */
   background-color: var(--background-color, gray);
+}
+```
+
+Alternatively, you could start with the fallback and use a `@supports` query to apply CSS Custom Properties.
+_(The custom property and value used in the query just needs to be valid CSS and doesn't need to match the exact custom property and value.)_
+
+```css
+/* Fallback Styles */
+.hxFoobar {
+  background-color: gray;
+}
+
+/* Modern Styles */
+@supports (--modern: true) {
+  .hxFoobar {
+    background-color: var(--background-color, gray);
+  }
 }
 ```
 
