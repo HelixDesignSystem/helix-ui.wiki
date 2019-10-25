@@ -1,132 +1,294 @@
 **!! IN PROGRESS !!**
 
-## Quick Reference
-_(the most useful things to know)_
+* [Quick Reference](#quick-reference)
+* [Standards](#standards)
+* [Best Practices](#best-practices)
 
-TBD
+## Quick Reference
+
+### REQUIRED
+1. Spaces, not tabs
+2. Two (2) spaces per indent
+3. Unix line breaks (`\n`)
+4. Max line length: `120`
+5. Always double-quote strings
+6. Anything that _can_ be quoted _should_ be quoted
+7. Always write case-insensitive syntax in lowercase
+    * selectors, declarations, keywords, hex colors, units, etc.
+8. No inline blocks
+    1. Open block on _same_ line as the last selector
+    2. Close block on line _after_ last declaration
+9. One (1) declaration/rule per line
+    * Never on the same line as a selector
+10. One (1) selector per line
+11. Exclude unit for `0` values
+12. Always prefix helper classes with `hx` using `hxLowerCamelCase` notation
+13. One (1) space _after_ colon (no space _before_)
+14. One (1) space _after_ comma (no space _before_)
+15. No trailing space at end of lines
+16. Always include final newline at end of source
+17. Never begin source files with a blank line
+
+### Recommended
+1. Alphabetize declarations within each block
+2. Avoid inlining multiple selectors in a selector list
+3. Arrange `@import` statements before _all_ other content in generated CSS
+4. Use shorthand properties with caution
+
+<!--
+[1][2] 
+    indentation
+[7]
+    at-rule-name-case
+    color-hex-case
+    function-name-case
+    media-feature-name-case
+    property-case
+    selector-type-case
+    unit-case
+    value-keyword-case
+[8]    
+    [8.1]
+        block-opening-brace-newline-after
+        block-opening-brace-space-after
+        block-opening-brace-space-before
+    [8.2]
+        block-closing-brace-newline-after
+        block-closing-brace-newline-before
+        block-closing-brace-space-before
+[9]
+    declaration-block-semicolon-space-after
+    declaration-block-semicolon-space-before
+-->
 
 ## Standards
+<!-- TODO: Standards TOC -->
 
-### General
+### Colon Spacing
+1. no space _before_ colon
+2. one (1) space _after_ colon
 
-#### Lowercase Syntax
-Use lowercase spelling where character casing is flexible.  Strings and values may require specific casing in certain circumstances, but the vast majority of syntax should be lowercase. 
+<!--
+[1] media-feature-colon-space-before
+[2] media-feature-colon-space-after
+-->
 
-* at-rule-name-case
-* color-hex-case
-* function-name-case
-* media-feature-name-case
-* property-case
-* selector-type-case
-* unit-case
-* value-keyword-case
+_Example:_
 
-(
-[at-rule-name-case](https://stylelint.io/user-guide/rules/at-rule-name-case),
-[](https://stylelint.io/user-guide/rules/),
-[](https://stylelint.io/user-guide/rules/),
-[](https://stylelint.io/user-guide/rules/),
-[](https://stylelint.io/user-guide/rules/),
-[](https://stylelint.io/user-guide/rules/),
-[](https://stylelint.io/user-guide/rules/),
-)
+```css
+/* PASS */
+@media (min-width: 900px) { }
+:root {
+    --hxCustom-prop1: foobar;
+    font-size: 16px;
+}
 
-#### 2 spaces per indent
-Use 2 spaces per soft "tab". Leading spaces at the beginning of lines should never be an odd number.
+/* FAIL */
+@media (min-width:900px) { }
+@media (min-width :900px) { }
+@media (min-width : 900px) { }
+:root {
+    --hxCustom-prop1:foobar;
+    --hxCustom-prop2 :foobar;
+    --hxCustom-prop3 : foobar;
+    font-size:16px;
+    font-size :16px;
+    font-size : 16px;
+}
+```
 
-([indentation](https://stylelint.io/user-guide/rules/indentation))
+### Operator Spacing
+1. one (1) space _before_ operator
+2. one (1) space _after_ operator
+3. Attribute selector operators should never have space around them
 
-#### TBD
+<!--
+[1]
+    media-feature-range-operator-space-before
+    function-calc-no-unspaced-operator
+    declaration-colon-space-before
+[2]
+    media-feature-range-operator-space-after
+    declaration-colon-space-after
+[3]
+    selector-attribute-operator-space-after
+    selector-attribute-operator-space-before
+-->
 
-* length-zero-no-unit
-* linebreaks
-* max-empty-lines
-* max-line-length
-* no-empty-first-line
-* no-empty-source
-* no-eol-whitespace
-* no-extra-semicolons
-* no-missing-end-of-source-newline
-* property-no-unknown
-* rule-empty-line-before
-* shorthand-property-no-redundant-values
-* string-no-newline
-* string-quotes
-* unit-blacklist
-* unit-no-unknown
+_Example:_
+
+```css
+/* PASS */
+@media (width >= 600px) { }
+input[type="number"] { }
+
+/* FAIL */
+@media (width>=600px) { }
+@media (width >=600px) { }
+@media (width>= 600px) { }
+
+input[type= "number"] { }
+input[type ="number"] { }
+input[type = "number"] { }
+```
 
 
-### Blocks
-* block-closing-brace-empty-line-before
-* block-closing-brace-newline-after
-* block-closing-brace-newline-before
-* block-closing-brace-space-before
-* block-opening-brace-newline-after
-* block-opening-brace-space-after
-* block-opening-brace-space-before
+### List Spacing
+1. no space _before_ comma
+2. one (1) space _after_ comma
 
-### Selectors
-* selector-attribute-brackets-space-inside
-* selector-attribute-operator-space-after
-* selector-attribute-operator-space-before
-* selector-attribute-quotes
-* selector-list-comma-newline-after
-* selector-list-comma-newline-before
-* selector-list-comma-space-after
-* selector-list-comma-space-before
-* selector-max-empty-lines
-* selector-type-no-unknown (with the exception of `hx-*` elements)
+<!--
+[1]
+    function-comma-space-before
+    selector-list-comma-space-before
+    value-list-comma-space-before
+    media-query-list-comma-space-before
+    function-comma-newline-before
+    selector-list-comma-newline-before
+    value-list-comma-newline-before
+    media-query-list-comma-newline-before
+[2]
+    function-comma-space-after
+    selector-list-comma-space-after
+    value-list-comma-space-after
+    media-query-list-comma-space-after
+    function-comma-newline-after
+    selector-list-comma-newline-after
+    value-list-comma-newline-after
+    media-query-list-comma-newline-after
+-->
 
-### Values
-* value-list-comma-newline-after
-* value-list-comma-newline-before
-* value-list-comma-space-after
-* value-list-comma-space-before
-* value-list-max-empty-lines
+_Example:_
 
-### at-rules
-* at-rule-empty-line-before
-* at-rule-semicolon-newline-after
-* no-duplicate-at-import-rules
+```css
+/* PASS */
+.foo {
+    background-image: linear-gradient(90deg, transparent, #ffffff);
+}
 
-#### @keyframes
-* keyframe-declaration-no-important
-* keyframe-name-pattern (must be prefixed with "hx-" to avoid conflicts)
+/* FAIL */
+.foo {
+    background-image: linear-gradient(90deg,transparent,#ffffff);
+    background-image: linear-gradient(90deg ,transparent ,#ffffff);
+    background-image: linear-gradient(90deg , transparent , #ffffff);
+}
+```
 
-#### @media
-* media-feature-colon-space-after
-* media-feature-colon-space-before
-* media-feature-name-blacklist (encourages mobile-first media queries)
-* media-feature-name-no-unknown
-* media-feature-name-no-vendor-prefix
-* media-feature-parentheses-space-inside
-* media-feature-range-operator-space-after
-* media-feature-range-operator-space-before
-* media-query-list-comma-newline-after
-* media-query-list-comma-newline-before
-* media-query-list-comma-space-after
-* media-query-list-comma-space-before
 
-### Colors
-* color-hex-length
-* color-named
-* color-no-invalid-hex
+#### Quotes and Strings
+1. All quoted values should use double-quotes
+2. Anything that _can_ be quoted _should_ be quoted
+    * e.g., url() paths, attribute selector values, non-keyword font families, etc.
+3. Strings should never be multi-line
 
-### Comments
-* comment-empty-line-before
-* comment-no-empty
-* comment-whitespace-inside
+<!--
+[1]
+    string-quotes
+[2]
+    font-family-name-quotes
+    function-url-quotes
+    selector-attribute-quotes
+[3]
+    string-no-newline
+-->
+
+_Example:_
+
+```css
+/* PASS */
+@import url("https://example.com/styles.css");
+input[type="number"] { 
+    font-family: "Helvetica", sans-serif;
+}
+.foobar::before {
+  content: "Foobar: ";
+}
+
+/* FAIL - no quotes */
+@import url(https://example.com/styles.css);
+input[type=number] {
+    font-family: Helvetica, sans-serif;
+}
+.foobar {
+    grid-template-areas: foo bar;
+}
+.foobar::before {
+  content: Foobar: ;
+}
+
+/* FAIL - wrong quotes */
+@import url('https://example.com/styles.css');
+input[type='number'] {
+    font-family: 'Helvetica', sans-serif;
+}
+.foobar {
+    grid-template-areas: 'foo' 'bar';
+}
+.foobar::before {
+  content: 'Foobar: ';
+}
+
+/* FAIL - multi-line string */
+.foobar::before {
+  content: "Foo\nBar:";
+}
+```
+
+### @keyframes
+1. do not use `!important` within keyframes
+    * restricts reuse
+    * not supported in all browsers
+    * can result in unexpected behavior
+2. prefix keyframe names with `hx-`
+    * avoids conflicts with 3rd-party styles
+
+<!--
+[1]
+    keyframe-declaration-no-important
+[2]
+    keyframe-name-pattern
+-->
+
+_Example:_
+
+```css
+/* PASS */
+@keyframes hx-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* FAIL */
+@keyframes spin {
+  0% {
+    transform: rotate(0deg) !important;
+  }
+  100% {
+    transform: rotate(360deg) !important;
+  }
+}
+```
+
+#### @media Queries
+1. do not use `max-width` in media queries
+    * encourages mobile-first development
+2. do not use vendor-prefixed features
+    * prevents incompatibilities from browser updates 
+
+
 
 ### Custom Properties
-* custom-property-empty-line-before
-
 (_a.k.a. CSS Variables_) Not all browsers support custom properties, so you'll need to make sure you have a fallback property for legacy browsers.
 
 IE    | Edge  | Chrome | Safari | Firefox | Opera
 ----- | ----- | ------ | ------ | ------- | -----
 n/a   | 15+   | 49+    | 9.1+   | 31+     | 36+
 
-```less
+```css
 .hxFoobar {
   /* Fallback Styles (legacy browsers) */
   background-color: gray;
@@ -154,271 +316,93 @@ _(The custom property and value used in the query just needs to be valid CSS and
 }
 ```
 
-### Declarations
-* declaration-bang-space-after
-* declaration-bang-space-before
-* declaration-block-no-duplicate-properties
-* declaration-block-no-shorthand-property-overrides
-* declaration-block-semicolon-newline-after
-* declaration-block-semicolon-newline-before
-* declaration-block-semicolon-space-after
-* declaration-block-semicolon-space-before
-* declaration-block-single-line-max-declarations
-* declaration-block-trailing-semicolon
-* declaration-colon-newline-after
-* declaration-colon-space-after
-* declaration-colon-space-before
-* declaration-empty-line-before
-
-### Fonts
-* font-family-name-quotes
-* font-family-no-duplicate-names
-* font-family-no-missing-generic-family-keyword
-* font-weight-notation
-
-### Functions
-* function-calc-no-invalid
-* function-calc-no-unspaced-operator
-* function-comma-newline-after
-* function-comma-newline-before
-* function-comma-space-after
-* function-comma-space-before
-* function-linear-gradient-no-nonstandard-direction
-* function-max-empty-lines
-* function-parentheses-newline-inside
-* function-parentheses-space-inside
-* function-url-quotes
-* function-whitespace-after
-
 ### Numbers
-* number-leading-zero
-* number-max-precision
-* number-no-trailing-zeros
+1. Exclude leading zeros
+2. Exclude trailing zeros
+3. Maximum precision in the thousandths
+    * Pass: `1.125em`
+    * Fail: `1.1245em`
 
 
+### Blacklisted Units
+The following units are blacklisted and shouldn't be used.
 
---------------------
+* `cm`
+* `ex`
+* `in`
+* `mm`
+* `pc`
+* `pt`
 
 
-## Standards
-- [ ] TODO: separate each bullet point into its own section
+<!-- ### Colors -->
+<!--
+color-hex-length
+color-named
+color-no-invalid-hex
+-->
 
-* 2 spaces per indent. No tabs.
-* CSS imports before all other content in stylesheet (including banner comments)
-* Always quote URLs and attribute values.
-* Always use double-quotes (matches HTML)
-* No unit for `0` values.
-* one selector per line
-* one property per line
-  * never on same line as a selector
-* open block on same line as last selector
-* close block on line after last property in block
-* one space after colon. no space before.
-* one space after comma. no space before.
-* alphabetize property names
-* Always prefix classes with `hx` using `hxLowerCamelCase` notation
+<!-- ### Comments -->
+<!--
+comment-no-empty
+comment-whitespace-inside
+-->
 
-## Use Shorthand Properties with Caution
-Although CSS shorthand properties are useful to reduce the size of compiled assets, related properties may get defaulted to a value that is not desirable.
+<!-- ### Declarations -->
+<!--
+declaration-bang-space-after
+declaration-bang-space-before
+declaration-block-no-duplicate-properties
+declaration-block-no-shorthand-property-overrides
+declaration-block-semicolon-newline-after
+declaration-block-semicolon-newline-before
+declaration-block-single-line-max-declarations
+declaration-block-trailing-semicolon
+declaration-colon-newline-after
+-->
+
+<!-- ### Fonts -->
+<!--
+font-family-no-duplicate-names
+font-family-no-missing-generic-family-keyword
+font-weight-notation
+-->
+
+<!-- ### Functions -->
+<!--
+function-whitespace-after
+-->
+
+<!-- #### Avoid Unnecessary Blank Lines -->
+<!--
+at-rule-empty-line-before
+block-closing-brace-empty-line-before
+comment-empty-line-before
+custom-property-empty-line-before
+declaration-empty-line-before
+function-max-empty-lines
+max-empty-lines
+no-empty-first-line
+rule-empty-line-before
+selector-max-empty-lines
+value-list-max-empty-lines
+-->
+
+<!-- ### Selector Spacing -->
+<!--
+selector-attribute-brackets-space-inside
+-->
+
+
+## Best Practices
+The following guidelines are not required but are highly recommended.
+
+<!-- TODO: TOC -->
+
+### Use Shorthand Properties with Caution
+Although CSS shorthand properties are useful to reduce the size of compiled assets, 
+related properties may get defaulted to a value that is undesirable.
 
 * [Shorthands have long effects](https://mxb.dev/blog/the-css-mindset/#h-shorthands-have-long-effects)
 * Double-check expanded properties being set by CSS shorthand
-  * `background: lime;` isn't the same as `background-color: lime;`
-
-## Custom Properties
-
-
-## Modified ITCSS
-**draft**
-
-[[https://github.com/rackerlabs/helix-ui/blob/wiki-assets/ITCSS-Cheatsheet.png|alt=ITCSS Cheatsheet]]
-
-The design of this structure is to allow for CSS specificity to gradually 
-increase as you read the CSS from top to bottom.
-
-### 1. Configuration
-* **CSS Imports**
-  * Must be at the very top of the file to work properly across browsers.
-* **Global Variables** (LESS or CSS variables)
-  * Color Palette
-  * Fonts
-  * Spacing
-  * etc.
-
-_example:_
-```less
-/* LESS Variables */
-@border-radius: 2px;
-@font-size: 16px;
-@red-900: #d32f2f;
-/* ... */
-
-/* CSS Variables */
-:root {
-  --red-900: @red-900; // Generated CSS: "--red-900: #d32f2f;"
-  /* ... */
-}
-```
-
-### 2. Mixins
-Declared immediately after variables to provide quick creation of CSS styles.
-
-_example:_
-```less
-.rounded-top() {
-  border-top-left-radius: @border-radius;
-  border-top-right-radius: @border-radius;
-}
-```
-
-### 3. Resets
-Levels the playing field across browsers.
-
-_example:_
-```less
-html {
-  box-sizing: border-box;
-}
-*,
-*::before,
-*::after {
-  box-sizing: inherit;
-}
-```
-
-### 4. Base
-CSS to define basic appearance of unclassified elements to come.
-
-* **Element Selectors ONLY**
-* **No Class Selectors**
-
-_example:_
-```
-html {
-  font-family: 'Roboto', sans-serif;
-  font-size: @font-size;
-}
-```
-
-### 5. Components
-Though much of the styling for many custom elements will be embedded into their
-individual ShadowDOM, LightDOM styling may still be necessary.
-
-Components that will not be made into custom elements will still have CSS defined
-using the BEM naming convention in this layer.
-
-* **Class Selectors ONLY**
-* **NO Element Selectors**
-
-### 6. Helpers
-CSS classes to aid consumers in building their site.
-
-* **Class Selectors ONLY**
-* **NO Element Selectors**
-
-_example:_
-```less
-.text-left { text-align: left; }
-.text-right { text-align: right; }
-.text-center { text-align: center; }
-```
-
-### 7. Overrides
-There will be times where we'll need to use `!important` (though it should be 
-extremely limited). This layer is where you'd add such styling.
-
-* This is the **ONLY** level where `!important` should be seen.
-
-
-## Theming API
-
-### Custom Property Naming Convention
-**E**lement + **P**roperty + **M**odifier (EPM)
-
-Naming should follow one of the following formats:
-
-```sh
---hxPropName: value;
---hxPropName--modifier: value;
---hxElementName-propName: value;
---hxElementName-propName--modifier: value;
-```
-
-1. **Prefix**
-    * always use `--hx` prefix to avoid naming conflicts with 3rd party CSS
-2. _Element_ (optional)
-    * always `UpperCamelCase`
-    * always followed by a single hyphen (`-`) to separate from Property
-3. **Property**
-    * `lowerCamelCase` when Element present
-        * e.g., `backgroundColor`, `borderColor`, `boxShadow`, etc.
-    * otherwise `UpperCamelCase`
-        * e.g., `BackgroundColor`, `BorderColor`, `BoxShadow`, etc.
-4. _Modifier_ (optional)
-    * always lead with double hyphen (`--`)
-    * always `lowerCamelCase`
-    * useful to differentiate states
-        * omit for default state
-        * e.g., `--hover`, `--focus`, `--active`, etc.
-
-**SEEK:** 👍 
-
-```css
-:root {
-  --hxBackgroundColor: black;
-  --hxBackgroundColor--hover: blue;
-  --hxBackgroundColor--active: navy;
-  --hxBackgroundColor--active-focus: cyan;
-}
-```
-
-**AVOID:** 👎 
-```css
-hx-thing {
-  /* may conflict with 3rd party CSS */
-  --backgroundColor: black; 
-
-  /* confusing prefix + prop capitalization */
-  --hxbackgroundColor--hover: blue; 
-
-  /* too BEM-like and doesn't adhere to '-' delimiter */
-  --hxThing__backgroundColor: white;
-}
-```
-
-
-# OTHER
-* [Mobile First Media Queries](https://css-tricks.com/logic-in-media-queries/#article-header-id-6)
-
-**DO**
-```less
-hx-custom-element { 
-  // No other way around this. This is vanilla CSS. ^_^
-}
-
-.hxModifier { 
-  /* 
-    All CSS classes should act as modifiers to their applied element. 
-    If you need something to differentiate a modifier from a block, 
-    chances are you need to create a custom element.
-  */ 
-}
-```
-
-**DON'T**
-```less
-.hx-block-element { 
-  // Too similar to kebab-case-element selector
-}
-
-.hxBlockElement { 
-  // You likely need a custom element.
-}
-
-.hxBlockElement--modifierClass { 
-  /* 
-    Class is too verbose, bloats HTML 
-  */
-}
-```
-
+    * `background: lime;` isn't the same as `background-color: lime;`
