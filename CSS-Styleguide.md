@@ -1,33 +1,126 @@
 **!! IN PROGRESS !!**
 
+## Quick Reference
+_(the most useful things to know)_
+
+TBD
 
 ## Standards
-- [ ] TODO: separate each bullet point into its own section
 
-* 2 spaces per indent. No tabs.
-* CSS imports before all other content in stylesheet (including banner comments)
-* Always quote URLs and attribute values.
-* Always use double-quotes (matches HTML)
-* No unit for `0` values.
-* one selector per line
-* one property per line
-  * never on same line as a selector
-* open block on same line as last selector
-* close block on line after last property in block
-* one space after colon. no space before.
-* one space after comma. no space before.
-* alphabetize property names
-* Always prefix classes with `hx` using `hxLowerCamelCase` notation
+### General
 
-## Use Shorthand Properties with Caution
-Although CSS shorthand properties are useful to reduce the size of compiled assets, related properties may get defaulted to a value that is not desirable.
+#### Lowercase Syntax
+Use lowercase spelling where character casing is flexible.  Strings and values may require specific casing in certain circumstances, but the vast majority of syntax should be lowercase. 
 
-* [Shorthands have long effects](https://mxb.dev/blog/the-css-mindset/#h-shorthands-have-long-effects)
-* Double-check expanded properties being set by CSS shorthand
-  * `background: lime;` isn't the same as `background-color: lime;`
+* at-rule-name-case
+* color-hex-case
+* function-name-case
+* media-feature-name-case
+* property-case
+* selector-type-case
+* unit-case
+* value-keyword-case
 
-## Custom Properties
-(_a.k.a. CSS Variables_) Not all browser support custom properties, so you'll need to make sure you have a fallback property for legacy browsers.
+(
+[at-rule-name-case](https://stylelint.io/user-guide/rules/at-rule-name-case),
+[](https://stylelint.io/user-guide/rules/),
+[](https://stylelint.io/user-guide/rules/),
+[](https://stylelint.io/user-guide/rules/),
+[](https://stylelint.io/user-guide/rules/),
+[](https://stylelint.io/user-guide/rules/),
+[](https://stylelint.io/user-guide/rules/),
+)
+
+#### 2 spaces per indent
+Use 2 spaces per soft "tab". Leading spaces at the beginning of lines should never be an odd number.
+
+([indentation](https://stylelint.io/user-guide/rules/indentation))
+
+#### TBD
+
+* length-zero-no-unit
+* linebreaks
+* max-empty-lines
+* max-line-length
+* no-empty-first-line
+* no-empty-source
+* no-eol-whitespace
+* no-extra-semicolons
+* no-missing-end-of-source-newline
+* property-no-unknown
+* rule-empty-line-before
+* shorthand-property-no-redundant-values
+* string-no-newline
+* string-quotes
+* unit-blacklist
+* unit-no-unknown
+
+
+### Blocks
+* block-closing-brace-empty-line-before
+* block-closing-brace-newline-after
+* block-closing-brace-newline-before
+* block-closing-brace-space-before
+* block-opening-brace-newline-after
+* block-opening-brace-space-after
+* block-opening-brace-space-before
+
+### Selectors
+* selector-attribute-brackets-space-inside
+* selector-attribute-operator-space-after
+* selector-attribute-operator-space-before
+* selector-attribute-quotes
+* selector-list-comma-newline-after
+* selector-list-comma-newline-before
+* selector-list-comma-space-after
+* selector-list-comma-space-before
+* selector-max-empty-lines
+* selector-type-no-unknown (with the exception of `hx-*` elements)
+
+### Values
+* value-list-comma-newline-after
+* value-list-comma-newline-before
+* value-list-comma-space-after
+* value-list-comma-space-before
+* value-list-max-empty-lines
+
+### at-rules
+* at-rule-empty-line-before
+* at-rule-semicolon-newline-after
+* no-duplicate-at-import-rules
+
+#### @keyframes
+* keyframe-declaration-no-important
+* keyframe-name-pattern (must be prefixed with "hx-" to avoid conflicts)
+
+#### @media
+* media-feature-colon-space-after
+* media-feature-colon-space-before
+* media-feature-name-blacklist (encourages mobile-first media queries)
+* media-feature-name-no-unknown
+* media-feature-name-no-vendor-prefix
+* media-feature-parentheses-space-inside
+* media-feature-range-operator-space-after
+* media-feature-range-operator-space-before
+* media-query-list-comma-newline-after
+* media-query-list-comma-newline-before
+* media-query-list-comma-space-after
+* media-query-list-comma-space-before
+
+### Colors
+* color-hex-length
+* color-named
+* color-no-invalid-hex
+
+### Comments
+* comment-empty-line-before
+* comment-no-empty
+* comment-whitespace-inside
+
+### Custom Properties
+* custom-property-empty-line-before
+
+(_a.k.a. CSS Variables_) Not all browsers support custom properties, so you'll need to make sure you have a fallback property for legacy browsers.
 
 IE    | Edge  | Chrome | Safari | Firefox | Opera
 ----- | ----- | ------ | ------ | ------- | -----
@@ -60,6 +153,79 @@ _(The custom property and value used in the query just needs to be valid CSS and
   }
 }
 ```
+
+### Declarations
+* declaration-bang-space-after
+* declaration-bang-space-before
+* declaration-block-no-duplicate-properties
+* declaration-block-no-shorthand-property-overrides
+* declaration-block-semicolon-newline-after
+* declaration-block-semicolon-newline-before
+* declaration-block-semicolon-space-after
+* declaration-block-semicolon-space-before
+* declaration-block-single-line-max-declarations
+* declaration-block-trailing-semicolon
+* declaration-colon-newline-after
+* declaration-colon-space-after
+* declaration-colon-space-before
+* declaration-empty-line-before
+
+### Fonts
+* font-family-name-quotes
+* font-family-no-duplicate-names
+* font-family-no-missing-generic-family-keyword
+* font-weight-notation
+
+### Functions
+* function-calc-no-invalid
+* function-calc-no-unspaced-operator
+* function-comma-newline-after
+* function-comma-newline-before
+* function-comma-space-after
+* function-comma-space-before
+* function-linear-gradient-no-nonstandard-direction
+* function-max-empty-lines
+* function-parentheses-newline-inside
+* function-parentheses-space-inside
+* function-url-quotes
+* function-whitespace-after
+
+### Numbers
+* number-leading-zero
+* number-max-precision
+* number-no-trailing-zeros
+
+
+
+--------------------
+
+
+## Standards
+- [ ] TODO: separate each bullet point into its own section
+
+* 2 spaces per indent. No tabs.
+* CSS imports before all other content in stylesheet (including banner comments)
+* Always quote URLs and attribute values.
+* Always use double-quotes (matches HTML)
+* No unit for `0` values.
+* one selector per line
+* one property per line
+  * never on same line as a selector
+* open block on same line as last selector
+* close block on line after last property in block
+* one space after colon. no space before.
+* one space after comma. no space before.
+* alphabetize property names
+* Always prefix classes with `hx` using `hxLowerCamelCase` notation
+
+## Use Shorthand Properties with Caution
+Although CSS shorthand properties are useful to reduce the size of compiled assets, related properties may get defaulted to a value that is not desirable.
+
+* [Shorthands have long effects](https://mxb.dev/blog/the-css-mindset/#h-shorthands-have-long-effects)
+* Double-check expanded properties being set by CSS shorthand
+  * `background: lime;` isn't the same as `background-color: lime;`
+
+## Custom Properties
 
 
 ## Modified ITCSS
