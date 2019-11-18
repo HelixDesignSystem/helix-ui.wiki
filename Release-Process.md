@@ -45,6 +45,19 @@ yarn install:clean
 # Releasing to NPM
 
 ## Prerequisites
+
+### Public NPM Registry
+The `npm get registry` command should respond with the public NPM registry (`https://registry.npmjs.org/` at the time of writing this document).
+
+```bash
+$ npm get registry
+https://registry.npmjs.org/
+```
+
+This _should_ be handled by the project `.npmrc` configuration, but different versions of the `npm` command may respond differently.
+
+
+### NPM Authentication
 The `npm whoami` command should respond with "helix-ui".
 
 ```bash
@@ -52,7 +65,7 @@ $ npm whoami
 helix-ui
 ```
 
-If a different value or no value comes back, **STOP!**
+If `npm whoami` returns a _different_ value or _no_ value, **STOP!**
 
 Ask a HelixUI dev for help, before you continue.
 
