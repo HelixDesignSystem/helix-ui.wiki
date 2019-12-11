@@ -31,7 +31,7 @@ To ensure a clean release, you'll want to make sure that generated assets are cr
 
 ```bash
 # Clean up generated files
-rm -rf dist public
+rm -rf dist public _tmp
 ```
 _The `prepublish` script will handle recompiling assets before things get sent to NPM._
 
