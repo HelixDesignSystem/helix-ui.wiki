@@ -23,13 +23,17 @@ Preferred | Maximum
 
 
 ### Entity Naming Conventions
-We must prefix all definitions with `hx` or `Hx` to avoid namespace conflicts and to ensure maximum compatibility with 3rd party libraries.
+We must prefix all Element and CSS definitions with `hx` or `HX` to avoid namespace conflicts and to ensure maximum compatibility with 3rd party libraries.
 
-&nbsp;            | Format                | Example
------------------ | --------------------- | -----
-**Element Name**  | `hx-kebab-case`       | `hx-checkbox`, `hx-icon`, etc.
-**Element Class** | `HXUpperCamelElement` | `HXCheckboxElement`, `HXIconElement`, etc.
-**CSS Class**     | `.hxLowerCamelCase`   | `.hxSuccess`, `.hxSpan-12`, `.hxFilled`, etc.
+&nbsp;                     | Format                | Example
+-------------------------- | --------------------- | -----
+**Element Name**           | `hx-kebab-case`       | `hx-checkbox`, `hx-icon`, etc.
+**Element Class**          | `HXUpperCamelElement` | `HXCheckboxElement`, `HXIconElement`, etc.
+**CSS Class**              | `.hxLowerCamelCase`   | `.hxSuccess`, `.hxSpan-12`, etc.
+**Custom Event (public)**\*  |`lowereventname` | `open`, `dismiss`, `panelchange`, etc.
+**Custom Event (private)**\* |`hxlowereventname` | `hxchange`, `hxdirty`, `hxtouch`, etc.
+
+_\* TODO: should ALL custom events be `hx` prefixed?_
 
 #### Custom Element Names
 Based on observation, consumers find it more natural to type `<hx-parent-child>` rather than `<hx-parentchild>`.
@@ -54,13 +58,16 @@ _Avoid:_
 ```
 
 ### Filename Conventions
-All custom element assets should follow the Custom Element Class naming format, followed by the file extension.
+All custom element assets should conform to the following file structure.
 
-&nbsp;         | Format                     | Example
--------------- | -------------------------- | -----
-**Appearance** | `HXUpperCamelElement.less` | `HXCheckboxElement.less`, `HXRevealElement.less`, etc.
-**Behavior**   | `HXUpperCamelElement.js`   | `HXCheckboxElement.js`, `HXRevealElement.js`, etc.
-**Structure**  | `HXUpperCamelElement.html` | `HXCheckboxElement.html`, `HXRevealElement.html`, etc.
+```sh
+.
+└ hx-{element-name}/  # e.g., hx-accordion/, hx-accordion-panel/, etc.
+  ├ _shadow.html  # Shadow Markup
+  ├ _shadow.scss  # Shadow Styles
+  ├ index.js      # HXElementName class def
+  └ index.spec.js # HXElementName unit tests
+```
 
 ## CSS Standards
 [[Read the CSS Styleguide|CSS Styleguide]]
