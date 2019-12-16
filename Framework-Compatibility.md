@@ -144,6 +144,8 @@ All `HTMLElement` (custom element) lifecycle methods are executed in `render()`
 
 
 # Vue 2.x
+* Ignore HelixUI custom elements via:
+  * `Vue.config.ignoredElements = [ /^hx-/ ];`
 * **FYI**: nesting a `<div>` within a `<p>` seems to break data binding in VueJS 2.5 
   * ([codepen example](https://codepen.io/CITguy/pen/gKWVBE))
   * trying to track down the reason why this breaks
