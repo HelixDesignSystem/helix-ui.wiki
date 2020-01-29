@@ -38,7 +38,11 @@ _Example_
 ## Customized Built-in Element
 These elements extend functionality of native elements, like `<button>`. 
 
-**NOTE: There is currently no support for these types of custom elements in ANY browser.**
+IE    | Edge (Legacy) | Edge  | Chrome | Firefox | Safari
+----- | ------------- | ----- | ------ | ------- | ------
+❌    | ❌           | ✅    | ✅     | ✅      | ❌ 
+
+_(2020-01-29; https://caniuse.com/#feat=custom-elementsv1)_
 
 _Example_
 ```html
