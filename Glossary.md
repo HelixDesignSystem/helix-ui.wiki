@@ -14,6 +14,7 @@ Mixed
 * [Link](#link)
 * [Persistent State](#persistent-state)
 * [Upgrade](#upgrade)
+* [User Agent](#user-agent)
 
 ## Anchor
 An anchor (`<a>`) can be used to define an anchor point in an HTML document. 
@@ -67,16 +68,16 @@ However, disabled elements also prevent background functionality.
 ## Field
 A grouping for a single piece of data (e.g., "name", "street address", "cc number", etc.) and is composed of the following: 
 
-* **Name** - _(0..*)_ Optional text used to identify the data being captured in the Field.
-* **Prefix** - _(0..*)_ Optional inline content appearing before all Controls.
-* **Control** - _(1..*)_ Interactive element used to assign a whole or partial value to a Field.
-* **Infix** - _(0..*)_ Optional inline content appearaing between Controls of a Field.
-* **Suffix** - _(0..*)_ Optional inline content appearaing after all Controls within a Field.
+* **Name** - _(0..*)_ Optional text used to identify the data being collected in the Field.
+  * If a Name is not displayed, a visually hidden label should be defined to support accessible [user agents](#-user-agent).
+* **Prefix** - _(0..*)_ Optional inline content appearing before the Control.
+* **Control** - _(1)_ Interactive element used to assign a value to a Field.
+* **Suffix** - _(0..*)_ Optional inline content appearing after the Control.
 * **Help Text** - _(0..*)_ Optional, supplemental text used to describe the data or its expected value.
 * **Error Text** - _(0..*)_ Optional, supplemental text used to communicate invalid user input.
 
 ## FOUC
-"Flash of Unstyled Content" - Before custom elements are upgraded, they have very basic styles applied to them (typically styled as inline elements with no frills). After upgrade, an element's style is fully defined and all should be well. Before upgrading, the browser displays a flash of unstyled content.
+"Flash of Unstyled Content" - Before custom elements are upgraded, they have very basic styles applied to them (typically styled as inline elements with no frills). After upgrade, an element's style is fully defined and all should be well.  Before upgrading, the browser displays a flash of unstyled content.
 
 ## Inert
 Inert elements prevent interactive states (i.e., can't be focused, clicked, etc.), 
@@ -93,12 +94,12 @@ background should be made inert, per
 
 Interactive states require user interaction and are styled using pseudo classes.
 
-State | Selector | Events
------ | ----- | -----
-**Blurred** | n/a | `blur`
-**Focused** | `:focus` | `focus`
-**Hovered** | `:hover` | `mouseover`, etc.
-**Pressed** | `:active` | `mousedown`, `keydown`, `touchstart`, etc.
+State       | Selector       | Events
+----------- | -------------- | ------
+**Blurred** | `:not(:focus)` | `blur`
+**Focused** | `:focus`       | `focus`
+**Hovered** | `:hover`       | `mouseover`, etc.
+**Pressed** | `:active`      | `mousedown`, `keydown`, `touchstart`, etc.
 
 
 ## Link
@@ -107,14 +108,24 @@ State | Selector | Events
 ## Persistent State
 Persistent states exist without user interaction. These states typically are configured through HTML attributes. Sometimes it makes sense to apply an associated JavaScript property to the element, as well.
 
-State | Attribute | Property
------ | ----- | -----
-**Default** | n/a | n/a
-**Disabled** | `<hx-foo disabled>` | `elFoo.disabled = {Boolean}`
-**Indeterminate** | `<hx-foo indeterminate>` | `elFoo.indeterminate = {Boolean}`
-**Invalid** | `<hx-foo invalid>` | `elFoo.invalid = {Boolean}`
-**Selected** | `<hx-foo checked>` | `elFoo.checked = {Boolean}`
+State             | Selector                    | JS Property
+----------------- | --------------------------- | -----------
+**Default**       | n/a                         | n/a
+**Disabled**\*    | `:disabled` or `[disabled]` | `elFoo.disabled = {Boolean}`
+**Indeterminate** | `:indeterminate`            | `elFoo.indeterminate = {Boolean}`
+**Invalid**       | `:invalid`                  | _(depends on HTML validity algorithms)_
+**Selected**\**   | `:checked`                  | `el.checked`
+
+\* `[disabled]` should only be used for custom elements, otherwise use `:disabled`.
+
+\** `:checked` only matches for natively selectable HTML widgets (i.e., `<option checked>`, `<input type="checkbox" checked>`, `<input type="radio" checked>`, etc.)
 
 
 ## Upgrade
 Browsers treat any unknown tags as a generic ["unknown" element](https://developer.mozilla.org/en-US/docs/Web/API/HTMLUnknownElement). Once the custom element registry is made aware that the element is a custom element, it will be upgraded to its custom behavior and appearance.
+
+
+## User Agent
+A User Agent (UA) is software that acts on behalf of the user, such as a web browser or screen reader.
+
+* see https://en.wikipedia.org/wiki/User_agent
