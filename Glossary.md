@@ -126,6 +126,4 @@ Browsers treat any unknown tags as a generic ["unknown" element](https://develop
 
 
 ## User Agent
-A User Agent (UA) is software that acts on behalf of the user, such as a web browser or screen reader.
-
-* see https://en.wikipedia.org/wiki/User_agent
+A [User Agent](https://en.wikipedia.org/wiki/User_agent) (UA) is software that acts on behalf of the user, such as a web browser or screen reader.
