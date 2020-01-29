@@ -69,7 +69,7 @@ However, disabled elements also prevent background functionality.
 A grouping for a single piece of data (e.g., "name", "street address", "cc number", etc.) and is composed of the following: 
 
 * **Name** - _(0..*)_ Optional text used to identify the data being collected in the Field.
-  * If a Name is not displayed, a visually hidden label should be defined to support accessible [user agents](#-user-agent).
+  * If a Name is not displayed, a visually hidden label should be defined to support accessible [user agents](#user-agent).
 * **Prefix** - _(0..*)_ Optional inline content appearing before the Control.
 * **Control** - _(1)_ Interactive element used to assign a value to a Field.
 * **Suffix** - _(0..*)_ Optional inline content appearing after the Control.
