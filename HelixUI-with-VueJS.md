@@ -102,5 +102,13 @@ HelixUI.initialize().then(() => {
 })
 ```
 
+## Compatibility
+
+* **FYI**: nesting a `<div>` within a `<p>` seems to break data binding in VueJS 2.5 
+  * ([codepen example](https://codepen.io/CITguy/pen/gKWVBE))
+  * trying to track down the reason why this breaks
+  * To be continued...
+
+
 ## Other Notes
 TBD...
