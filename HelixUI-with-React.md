@@ -160,6 +160,4 @@ _React 16+ Renders the following:_ (the `slot` attribute is still present)
 
 
 ## Other Notes
-In addition to items listed below, please read the ["React Compatibility"](https://helixdesignsystem.github.io/helix-ui/guides/react-compatibility/) guide for more information.
-
 TBD...
