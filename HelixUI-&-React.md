@@ -8,8 +8,9 @@
 
 _(all paths are relative to the root of the project directory)_
 
-1. Your app was bootstrapped via `create-react-app` or a derivative like `create-react-app-ts`.
-2. Vendor assets live in `public/vendor/` (coded by 3rd party)
+1. Your app was bootstrapped via [`create-react-app`](https://create-react-app.dev/)
+2. Your app is a greenfield app (brand new codebase)
+3. Vendor assets live in `public/vendor/` (coded by 3rd party)
 
 ### Instructions
 
