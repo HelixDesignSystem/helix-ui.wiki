@@ -5,10 +5,10 @@ Click one of the links below to read about HelixUI compatibility for various fra
 | Framework | Versions | Supported? |
 | ----- | ----- | ----- |
 | [Vanilla HTML / No Framework](#vanilla-html) | - | **YES** |
-| [AngularJS](#angularjs-1x) | `0.x - 1.x` | _no_ |
-| [Angular](#angular-2) | `2.0+` | **YES** |
+| [AngularJS](#angularjs-1x) | `1.x and earlier` | _no_ |
+| [Angular](#angular-2) | `2.x and later` | **YES** |
 | [React 15](#react-15) | `15.x` | _no_ |
-| [React 16+](#react-16) | `16.0+` | **YES** |
+| [React 16+](#react-16) | `16.x and later` | **YES** |
 | [VueJS 2.x](#vuejs-2x) | `2.x` | **YES** |
 
 Keep reading to learn more about framework compatibility issues and strategies to correct or work around them.
