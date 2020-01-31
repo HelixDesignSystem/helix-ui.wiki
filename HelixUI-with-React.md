@@ -128,7 +128,7 @@ All `HTMLElement` (custom element) lifecycle methods are executed in `render()`
 
 
 ## React 15
-**React 15 is not supported.** 
+**React 15 is not supported by HelixUI.** 
 
 It lacks support for the `slot` attribute, which is required in order to take advantage of Light DOM redistribution into Shadow DOM slots.  For this redistribution to happen, the `slot` attribute needs to be present in the rendered markup.
 
