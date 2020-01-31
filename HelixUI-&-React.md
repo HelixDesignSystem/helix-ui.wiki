@@ -53,7 +53,7 @@ Run the following to copy files configured via the `vendorCopy` configuration, a
 npx vendor-copy
 ```
 
-_NOTE: You may also want to run `npm install` to verify that your `postinstall` script is working as expected._
+_NOTE: You may also want to verify that your `postinstall` script is working as expected, by running `npm install`._
 
 #### 3. Consuming Assets in your App
 
