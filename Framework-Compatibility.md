@@ -32,7 +32,6 @@ See [[HelixUI with Angular]] for more details.
 
 It lacks support for the `slot` attribute, which is required in order to take advantage of Light DOM redistribution into Shadow DOM slots.  For this redistribution to happen, the `slot` attribute needs to be present in the rendered markup.  React 15 ignores unknown attributes and `slot` isn't a known attribute, so it's missing from the rendered markup. This results in Light DOM elements being redistributed into the wrong Shadow DOM slots.
 
-
 # React 16+
 See [[HelixUI with React]] for more details.
 
@@ -41,6 +40,5 @@ See [[HelixUI with VueJS]] for more details.
 
 # Resources
 * [Custom Elements Everywhere](https://custom-elements-everywhere.com/)
-* [Bypass synthetic event system for Web Component events (React)](https://github.com/facebook/react/issues/7901)  (facebook/react#7901)
 * [Stable AngularJS and Long Term Support](https://blog.angular.io/stable-angularjs-and-long-term-support-7e077635ee9c)
 * [ECMAScript Feature Compatibility Table](https://kangax.github.io/compat-table/)
