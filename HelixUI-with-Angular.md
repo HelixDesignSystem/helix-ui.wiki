@@ -1,3 +1,5 @@
+**NOTE:** I'm not familiar enough with the "correct" way to bring in 3rd party, static assets, so this guide may not contain the _best_ solution, but id does provide _a_ solution.
+
 ## Installing
 
 ### Prerequisites
