@@ -166,5 +166,5 @@ _React 16+ Renders the following:_ (the `slot` attribute is still present)
 ```
 
 
-## Other Notes
-TBD...
+## Resources
+* [Bypass synthetic event system for Web Component events (React)](https://github.com/facebook/react/issues/7901)  (facebook/react#7901)
