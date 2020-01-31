@@ -2,7 +2,7 @@
 ## Installing
 ### Prerequisites
 
-1. Latest stable NodeJS (for the `npm` command-line utility)
+1. Latest stable NodeJS (for the `npm` and `npx` command-line utilities)
 
 ### Assumptions
 
@@ -14,22 +14,18 @@ _(all paths are relative to the root of the project directory)_
 
 ### Instructions
 
-#### 1. Install HelixUI
+#### 1. Install NPM Assets
 
 ```shell
-npm install helix-ui
+npm install helix-ui vendor-copy
 ```
 
-#### 2. Install vendor-copy
+* [`vendor-copy`](https://www.npmjs.com/package/vendor-copy) allows you to automatically copy bundled assets to your project after `npm install`.
 
-[`vendor-copy`](https://www.npmjs.com/package/vendor-copy) allows you to automatically copy bundled assets to your project after `npm install`.
+#### 2. Configure package.json
 
-```
-npm install vendor-copy
-```
-
-#### 3. Configure vendor-copy
-Update your `package.json` to include the following configurations:
+##### 2.1 - Modify package.json
+Include the following configurations:
 
 ```javascript
 {
@@ -61,7 +57,16 @@ Update your `package.json` to include the following configurations:
 }
 ```
 
-#### 4. Consuming Assets in your App
+##### 2.2 - Copy Vendor Assets
+Run the following to copy files configured via the `vendorCopy` configuration, above.
+
+```shell
+npx vendor-copy
+```
+
+_NOTE: You may also want to verify that your `postinstall` script is working as expected, by running `npm install`._
+
+#### 3. Consuming Assets in your App
 
 Follow the instructions in the "Getting Started" guide, starting from ["Consuming Assets"](https://helixdesignsystem.github.io/helix-ui/guides/getting-started/#consuming-assets) 
 _(we've already handled steps 1 and 2 in the instructions above)._
