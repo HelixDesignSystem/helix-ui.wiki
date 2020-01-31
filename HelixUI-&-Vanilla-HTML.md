@@ -1,3 +1,6 @@
+_(a.k.a. No framework)_
+
+
 
 ## Installing
 ### Prerequisites
@@ -71,6 +74,17 @@ _NOTE: You may also want to verify that your `postinstall` script is working as 
 Follow the instructions in the "Getting Started" guide, starting from ["Consuming Assets"](https://helixdesignsystem.github.io/helix-ui/guides/getting-started/#consuming-assets) 
 _(we've already handled steps 1 and 2 in the instructions above)._
 
+
+## Compatibility
+* Be aware of built-in methods and properties of HTMLElement and its prototype chain.
+  * [Node](https://developer.mozilla.org/en-US/docs/Web/API/Node) &larr;
+    [Element](https://developer.mozilla.org/en-US/docs/Web/API/Element) &larr;
+    [HTMLElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement)
+* **WARNING**: Be aware that `autocomplete` for forms has browser compatibility issues.
+  * [caniuse (autocomplete)](https://caniuse.com/#search=autocomplete)
+  * [chromium bug (ignores autocomplete)](https://bugs.chromium.org/p/chromium/issues/detail?id=468153#c164) - _wontfix_
+  * [chromium bug (valid use cases for autocomplete)](https://bugs.chromium.org/p/chromium/issues/detail?id=587466)
+  * [whatwg (autofill)](https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#autofill)
 
 ## Other Notes
 TBD...
