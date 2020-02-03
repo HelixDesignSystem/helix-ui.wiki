@@ -1,15 +1,9 @@
-<!--
-TODO:
-
-- React Version support for custom elements (15: no, 16: yes-ish)
--->
-
-
 ## Installing
 
 ### Prerequisites
 
 1. Latest stable NodeJS (for the `npm` and `npx` command-line utilities)
+2. `helix-ui` v0.18.0 or later
 
 ### Assumptions
 
