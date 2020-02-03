@@ -6,6 +6,7 @@ _(a.k.a. No framework)_
 ### Prerequisites
 
 1. Latest stable NodeJS (for the `npm` and `npx` command-line utilities)
+2. `helix-ui` v0.18.0 or later
 
 ### Assumptions
 
