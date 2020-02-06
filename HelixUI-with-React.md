@@ -1,3 +1,7 @@
+React can consume Web Components with some known workarounds.  
+
+Please read ["React: Web Components"](https://reactjs.org/docs/web-components.html) for more information.
+
 ## Installing
 
 ### Prerequisites
