@@ -98,7 +98,11 @@ HelixUI.initialize()
 
 ##### 3.3 - Modify `src/app/app.module.ts`
 
-Add `CUSTOM_ELEMENTS_SCHEMA` to the list of schemas in `src/app/app.module.ts`
+By default, Angular doesn't configure your app to support custom elements and you'll see an error similar to the following.
+
+![Angular missing CUSTOM_ELEMENTS_SCHEMA](https://raw.githubusercontent.com/HelixDesignSystem/helix-ui/wiki-assets/Angular-missing-CUSTOM_ELEMENTS_SCHEMA.png)
+
+To correct this issue, add `CUSTOM_ELEMENTS_SCHEMA` to the list of schemas in `src/app/app.module.ts`
 _(configures angular to allow 3rd-party custom elements)._
 
 ```typescript
