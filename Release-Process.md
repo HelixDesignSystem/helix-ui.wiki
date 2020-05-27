@@ -150,7 +150,7 @@ There are two types of documentation:
 ## Production Docs
 Documentation for functionality that is available on NPM.
 
-URL: https://rackerlabs.github.io/helix-ui/
+URL: https://helixdesignsystem.github.io/helix-ui/
 
 ### Steps
 
